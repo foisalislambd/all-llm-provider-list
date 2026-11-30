@@ -5375,9 +5375,7 @@
       "inkling-2-small-uncensored",
       "inkling-2-mini-uncensored",
       "kimi-k3.1-pro-uncensored"
-    ]
-  }
-},
+    ],
     "openuncensored": [
       "abliterated-large-flash",
       "abliterated-large-v2",
@@ -5437,9 +5435,7 @@
       "inkling-2-small-uncensored",
       "inkling-2-mini-uncensored",
       "kimi-k3.1-pro-uncensored"
-    ]
-  }
-}
+    ],
     "openuncensored": [
       "abliterated-large-flash",
       "abliterated-large-v2",
@@ -5499,10 +5495,7 @@
       "inkling-2-small-uncensored",
       "inkling-2-mini-uncensored",
       "kimi-k3.1-pro-uncensored"
-    ]
-  }
-},
-
+    ],
     "openuncensored": [
       "abliterated-large-flash",
       "abliterated-large-v2",
@@ -5562,16 +5555,15 @@
       "inkling-2-small-uncensored",
       "inkling-2-mini-uncensored",
       "kimi-k3.1-pro-uncensored"
-    ]
-  }
-},
-
-  "Seb AI": [
+    ],
+    "seb-ai": [
       "seb-ai-s1",
       "seb-ai-s1-pro",
       "seb-ai-s2",
-    "seb-ai-coder",
-    "seb-ai-s3",
-    "seb-ai-s4",
-    "seb-ai-s4-1"
-    ],
+      "seb-ai-coder",
+      "seb-ai-s3",
+      "seb-ai-s4",
+      "seb-ai-s4.1"
+    ]
+  }
+}
