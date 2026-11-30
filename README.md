@@ -1,8 +1,8 @@
 # All LLM providers
 
-**502 providers** · 4,723 model IDs · API URLs, env vars, and model names in one place.
+**503 providers** · 4,724 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-11-26.
+Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-11-30.
 
 ## Quick start
 
@@ -94,10 +94,10 @@ print(client.chat.completions.create(
 | [Image and video](#image-and-video) | 20 |
 | [Cloud agents](#cloud-agents) | 3 |
 | [Embeddings](#embeddings) | 5 |
-| [Specialized](#specialized) | 6 |
+| [Specialized](#specialized) | 7 |
 | [Local and self-hosted](#local-and-self-hosted) | 27 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **502** |
+| **Total** | **503** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -632,6 +632,7 @@ Task-specific APIs that do not fit the groups above.
 | [Dify](https://dify.ai) | `https://api.dify.ai` | auto | `DIFY_API_KEY` |
 | [Jev API Pro](https://jevapi.pro) | `https://jevapi.pro/api/v1` | typesafe/jev-1.13 | `JEV_API_PRO_API_KEY` |
 | [Jev Agent](https://jev-agent.com/api-access) | `https://jev-agent.com/api/v1` | jev-latest, jev-1.13.0, jev-preview | `JEV_AGENT_KEY` |
+| [Unchain](https://unchain-ai.com) | `https://unchain-ai.com/v1` | unchain-ai | `UNCHAIN_AI_API_KEY` |
 
 ## Local and self-hosted
 
