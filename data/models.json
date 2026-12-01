@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-23T17:34:36.239068+00:00",
-  "total_providers": 494,
-  "total_models": 5677,
+  "total_providers": 495,
+  "total_models": 5678,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -11442,6 +11442,19 @@
         "inkling-2-small-uncensored",
         "inkling-2-mini-uncensored",
         "kimi-k3.1-pro-uncensored"
+      ]
+    },
+    "unchain-ai": {
+      "provider_id": 504,
+      "provider_name": "Unchain",
+      "category": "Specialized",
+      "api_base_url": "https://unchain-ai.com/v1",
+      "models_endpoint": "https://unchain-ai.com/v1/models",
+      "count": 1,
+      "source": "static",
+      "updated_at": "2026-11-30T19:36:58.995982+00:00",
+      "models": [
+        "unchain-ai"
       ]
     }
   }
