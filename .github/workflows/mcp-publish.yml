@@ -162,7 +162,12 @@ jobs:
           prev="$(git tag -l 'mcp-v*' --sort=v:refname | grep -Fvx "$TAG" | tail -n 1 || true)"
 
           if [ "$NEED_RELEASE" = true ]; then
-            args=(--title "MCP v${VER}" --generate-notes --target "${GITHUB_SHA}")
+            args=(--title "MCP v${VER}" --generate-notes)
+            # Only set --target when the tag does not already exist, so an
+            # existing tag (e.g. a backfill) is not given a misleading SHA.
+            if ! git ls-remote --exit-code --tags origin "refs/tags/${TAG}" >/dev/null 2>&1; then
+              args+=(--target "${GITHUB_SHA}")
+            fi
             if [ -n "$prev" ]; then
               args+=(--notes-start-tag "$prev")
             fi
