@@ -1,0 +1,35 @@
+name: Auto-merge provider PR
+
+# Runs on the default branch after "Check provider PR" finishes.
+# Never checks out or executes the pull request's code (forks included).
+# File allowlist and authorship come from the GitHub API; merge is gated on
+# the validate check for the exact head SHA.
+on:
+  workflow_run:
+    workflows: ["Check provider PR"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+  checks: read
+
+jobs:
+  auto-merge:
+    if: >
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out default branch only
+        uses: actions/checkout@v4
+        # workflow_run already starts from the default branch. Do not pass the
+        # PR ref or head SHA; this checkout is only for scripts/ on main.
+
+      - name: Maybe squash-merge the provider PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: bash scripts/auto_merge_provider_pr.sh
