@@ -57,6 +57,10 @@ PRs that only add new files under `data/providers/*.json`, and that pass the val
 
 New providers receive the next numeric `id` (`max + 1`) and are appended at the end of `data/providers.json`. In the README they appear at the end of their category table, not at the bottom of the page.
 
+## MCP server
+
+The MCP server lives in [`mcp/`](../mcp/). It reads the generated `data/*.json` from `main`, so a merged provider appears in the MCP tools without a new npm release. The MCP section of the README comes from `scripts/templates/mcp_section.md`. Edit that file, not `README.md`. Changes under `mcp/` are checked by the **MCP server CI** workflow and are never auto-merged.
+
 ## PR checklist
 
 - Official website and a verified `api_base_url`

@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PROVIDERS_FILE = ROOT / "data" / "providers.json"
 STATIC_FILE = ROOT / "data" / "static_models.json"
 README_FILE = ROOT / "README.md"
+MCP_SECTION_FILE = ROOT / "scripts" / "templates" / "mcp_section.md"
+MCP_TOOL_COUNT = 13
 
 PLACEHOLDER_URLS = {
     "",
@@ -97,6 +99,14 @@ def render_category_table(providers: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def load_mcp_section() -> str:
+    """The MCP server section lives in a plain Markdown template (no f-string escaping)."""
+    if not MCP_SECTION_FILE.exists():
+        return ""
+    text = MCP_SECTION_FILE.read_text(encoding="utf-8").strip()
+    return text.replace("{{TOOL_COUNT}}", str(MCP_TOOL_COUNT)) + "\n\n"
+
+
 def generate_readme(providers: list[dict], model_count: int) -> str:
     counts: dict[str, int] = defaultdict(int)
     by_cat: dict[str, list[dict]] = defaultdict(list)
@@ -132,6 +142,7 @@ def generate_readme(providers: list[dict], model_count: int) -> str:
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     models_bit = f"{model_count:,} model IDs · " if model_count else ""
+    mcp_section = load_mcp_section()
 
     return f"""# All LLM providers
 
@@ -139,7 +150,9 @@ def generate_readme(providers: list[dict], model_count: int) -> str:
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated {now}.
 
-## Quick start
+**New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-llm-provider-list-mcp`.
+
+{mcp_section}## Quick start
 
 Most APIs are OpenAI-compatible. You only change `base_url` and `api_key`:
 
