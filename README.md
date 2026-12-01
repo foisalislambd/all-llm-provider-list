@@ -1,6 +1,6 @@
 # All LLM providers
 
-**505 providers** · 4,735 model IDs · API URLs, env vars, and model names in one place.
+**719 providers** · 7,630 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-01.
 
@@ -82,22 +82,22 @@ print(client.chat.completions.create(
 
 | Category | Count |
 |----------|-------|
-| [Frontier labs](#frontier-labs) | 74 |
-| [Inference platforms](#inference-platforms) | 65 |
-| [Cloud and enterprise](#cloud-and-enterprise) | 43 |
-| [Gateways and routers](#gateways-and-routers) | 139 |
-| [Aggregators](#aggregators) | 22 |
+| [Frontier labs](#frontier-labs) | 82 |
+| [Inference platforms](#inference-platforms) | 107 |
+| [Cloud and enterprise](#cloud-and-enterprise) | 61 |
+| [Gateways and routers](#gateways-and-routers) | 206 |
+| [Aggregators](#aggregators) | 27 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
-| [Search APIs](#search-apis) | 19 |
-| [Audio](#audio) | 15 |
-| [Image and video](#image-and-video) | 20 |
+| [Search APIs](#search-apis) | 23 |
+| [Audio](#audio) | 25 |
+| [Image and video](#image-and-video) | 39 |
 | [Cloud agents](#cloud-agents) | 3 |
-| [Embeddings](#embeddings) | 5 |
-| [Specialized](#specialized) | 7 |
-| [Local and self-hosted](#local-and-self-hosted) | 27 |
+| [Embeddings](#embeddings) | 6 |
+| [Specialized](#specialized) | 31 |
+| [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **505** |
+| **Total** | **719** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -181,6 +181,14 @@ Companies that train their own foundation models.
 | [Aleph Alpha](https://docs.aleph-alpha.com) | Custom Pharia deployment | luminous-supreme-control, luminous-extended-control, Pharia-1-LLM-7B-control-aligned | `ALEPH_ALPHA_API_KEY` |
 | [WebWright](https://webwright.ai) | `https://webwright.ai/v1` | Wren R1 | `WEBWRIGHT_API_KEY` |
 | [Seb AI](https://sebaioffical.lovable.app) | `https://sebaioffical.lovable.app/api/sebaiapi` | seb-ai-s1, seb-ai-s1-pro, seb-ai-s2 | `SEB_AI_API_KEY` |
+| [ASI:One](https://asi1.ai) | `https://api.asi1.ai/v1` | asi1 | `ASI_ONE_API_KEY` |
+| [HUMAIN](https://www.humain.com) | `https://api.node.humainaic.com/v1` | humain-m3-preview, humain-m3-research-preview | `HUMAIN_API_KEY` |
+| [LucidQuery](https://lucidquery.com) | `https://api.lucidquery.com/v1` | lucidquery-agi-01-swift, lucidquery-agi-01-frontier, lucidnova-rf1-100b | `LUCIDQUERY_API_KEY` |
+| [Rayline](https://rayline.ai) | `https://api.rayline.ai/v1` | arc-swift-1.0, arc-sage-1.0 | `RAYLINE_API_KEY` |
+| [Reflection](https://reflection.ai) | `https://api.reflection.ai/openai/v1` | Beam-1.0-501B-A23B | `REFLECTION_API_KEY` |
+| [StreamLake (Kuaishou Vanchin)](https://www.streamlake.ai) | `https://vanchin.streamlake.ai/api/gateway/v1/endpoints` | kat-coder-pro-v2.5 | `STREAMLAKE_API_KEY` |
+| [Tencent Coding Plan (China)](https://cloud.tencent.com) | `https://api.lkeap.cloud.tencent.com/coding/v3` | tc-code-latest | `TENCENT_CODING_PLAN_API_KEY` |
+| [Tencent Token Plan (International)](https://intl.cloud.tencent.com) | `https://tokenhub-intl.tencentcloudmaas.com/plan/v3` | hy4-flash, minimax-m3, kimi-k3.1-pro | `TENCENT_TOKEN_PLAN_API_KEY` |
 
 ## Inference platforms
 
@@ -253,6 +261,48 @@ Hosted open-weight models — usually cheaper and faster.
 | [CloudRift](https://www.cloudrift.ai) | `https://inference.cloudrift.ai/v1` | Qwen/Qwen3.8-27B-FP8 | `CLOUDRIFT_API_KEY` |
 | [Powerspring](https://powerspring.eu) | `https://api.powerspring.eu/v1` | deepseek-v4.1-flash, glm-5.3-flash, gpt-oss-120b | `POWERSPRING_API_KEY` |
 | [Morse](https://trymorse.ai/inference) | `https://inference.trymorse.ai/v1` | deepseek-ai/deepseek-v4.1-flash-1017-abliterated, moonshotai/kimi-k3.1-pro, z-ai/glm-5.3 | `MORSE_API_KEY` |
+| [Adaption](https://adaptionlabs.ai) | `https://api.prod.adaptionlabs.ai/api/v1` | gemma-4-31b-it, qwen3.5-397b, qwen3.8-27b | `ADAPTION_API_KEY` |
+| [AI Power Grid](https://aipowergrid.io) | `https://api.aipowergrid.io/v1` | qwen38-flash-next-nvfp4, gpt-oss-120b | `AIPG_API_KEY` |
+| [ArliAI](https://www.arliai.com) | `https://api.arliai.com/v1` | Qwen3.8-27B-Derestricted | `ARLIAI_API_KEY` |
+| [Avian](https://avian.io) | `https://api.avian.io/v1` | deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4-flash, deepseek/deepseek-v4-pro | `AVIAN_API_KEY` |
+| [Blue Claw](https://blueclaw.network) | `https://openai.blueclaw.network/v1` | Qwen3.8-27B | `BLUECLAW_API_KEY` |
+| [CedarLLM](https://cedarllm.com) | `https://api.cedarllm.com/v1` | qwen3.8-27b | `CEDARLLM_API_KEY` |
+| [cheapllm.shop](https://cheapllm.shop) | `https://cheapllm.shop/v1` | deepseek-v4.1-flash-1017 | `CHEAPLLM_API_KEY` |
+| [Cirrascale AI Inference Suite](https://www.cirrascale.com) | `https://aisuite.cirrascale.com/apis/v2` | Llama-3.1-8B | `CIRRASCALE_API_KEY` |
+| [Confidential AI](https://confidential.ai) | `https://api.confidential.ai/v1` | deepseek-ai/DeepSeek-V4-Flash-0731 | `CONFIDENTIAL_API_KEY` |
+| [Doubleword](https://doubleword.ai) | `https://api.doubleword.ai/v1` | nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4, deepseek-ai/DeepSeek-V4.1-Flash-1017, deepseek-ai/DeepSeek-V4-Flash-0731 | `DOUBLEWORD_API_KEY` |
+| [Entrim](https://entrim.ai) | `https://api.entrim.ai/v1` | deepseek-ai/DeepSeek-V4.1-Flash-1017, zai-org/GLM-5.3, zai-org/GLM-5.3-Flash | `ENTRIM_API_KEY` |
+| [50X](https://ai.50x.energy) | `https://api.ai.50x.energy/v1` | deepseek-ai/DeepSeek-V4.1-Flash-1017 | `FIFTYX_API_KEY` |
+| [Fortytwo](https://fortytwo.network) | `https://api.fortytwo.network/v1` | nvidia/nemotron-3.5-super-vl, qwen/qwen3.8-27b | `FORTYTWO_API_KEY` |
+| [GraphN](https://graphn.ai) | `https://model.graphn.ai/v1` | qwen3.8-27b, glm-5.3, qwen3-80b | `GRAPHN_API_KEY` |
+| [HPC-AI](https://hpc-ai.com) | `https://api.hpc-ai.com/inference/v1` | openai/gpt-5.5, zai-org/glm-5.2, anthropic/claude-opus-4.7 | `HPC_AI_API_KEY` |
+| [InferAll](https://inferall.ai) | `https://api.inferall.ai/v1` | nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-super-vl-120b-a12b, nvidia/nemotron-3.5-lightning-30b-a3b | `INFERALL_API_KEY` |
+| [Inference APIs](https://inferenceapis.com) | `https://api.inferenceapis.com/v1` | meta-llama/Llama-3.3-70B-Instruct-Turbo, openai/gpt-oss-20b, openai/gpt-oss-120b | `INFERENCEAPIS_API_KEY` |
+| [Isoquant](https://isoquant.ai) | `https://api.isoquant.ai/v1` | deepseek-v4.1-flash-1017-fast, glm-5.3-flash | `ISOQUANT_API_KEY` |
+| [JoinGonka](https://gate.joingonka.ai) | `https://gate.joingonka.ai/v1` | deepseek-ai/DeepSeek-V4-Flash-0731, zai-org/GLM-5.3-Flash, MiniMaxAI/MiniMax-M2.7 | `JOINGONKA_API_KEY` |
+| [Keln](https://keln.ai) | `https://api.keln.ai/v1` | openai/gpt-oss-120b, nvidia/nemotron-3-ultra-550b-a55b, deepseek-ai/deepseek-v4-pro-0813 | `KELN_API_KEY` |
+| [Kitani](https://kitani.ai) | `https://api.kitani.ai/v1` | meta-llama/llama-3.1-8b-instruct, deepseek/deepseek-v4-pro-0813, deepseek/deepseek-v4.1-flash-1017-thinking | `KITANI_API_KEY` |
+| [Kosmik Compute](https://koscompute.com) | `https://api.koscompute.com/v1` | qwen/qwen3.8-27b | `KOSMIK_API_KEY` |
+| [LithosAI](https://lithosai.com) | `https://api.lithosai.cloud/v1` | deepseek-ai/DeepSeek-V4.1-Flash-fast, deepseek-ai/DeepSeek-V4.1-Flash, deepseek-ai/DeepSeek-V4.1-Flash-ultra | `LITHOSAI_API_KEY` |
+| [Logits](https://logits.com) | `https://api.logits.com/v1` | deepseek/deepseek-v4.1-flash, moonshotai/kimi-k3.1-pro | `LOGITS_API_KEY` |
+| [Mallard AI](https://mallardai.co.uk) | `https://api.mallardai.co.uk/v1` | qwen/qwen3.6-35b-a3b | `MALLARD_API_KEY` |
+| [Melious](https://melious.ai) | `https://api.melious.ai/v1` | glm-5.3, deepseek-v4.1-flash, deepseek-v4-flash-0731 | `MELIOUS_API_KEY` |
+| [Modular](https://modular.com) | `https://api.modular.com/v1` | nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B, zai-org/glm-5.3, meta-models/Muse-Glimmer-30B | `MODULAR_API_KEY` |
+| [Morpheus](https://mor.org) | `https://api.mor.org/api/v1` | Abliterated Large Flash, Abliterated Large V2, Aion 3.0 | `MORPHEUS_API_KEY` |
+| [Neuralwatt](https://neuralwatt.com) | `https://api.neuralwatt.com/v1` | nw-large, qwen-3.8-27b, kimi-k3.1-pro-flex | `NEURALWATT_API_KEY` |
+| [OpenReason](https://openreason.app) | `https://api.openreason.app/v1` | openai/gpt-oss-120b, deepseek-ai/deepseek-v4-flash-0731, moonshotai/kimi-k2.7-code | `OPENREASON_API_KEY` |
+| [ParalonCloud](https://paraloncloud.com) | `https://paraloncloud.com/v1` | qwen3.8-27b | `PARALONCLOUD_API_KEY` |
+| [Pareto Inference](https://paretoinference.com) | `https://api.paretoinference.com/v1` | deepseek/deepseek-v4.1-flash, z-ai/glm-5.3-flash | `PARETO_API_KEY` |
+| [PrimaLabs](https://primalabs.ai) | `https://api.primalabs.ai/v1` | primalabs-ai/DeepSeek-V4.1-Flash-1017, primalabs-ai/Nemotron-3.5-Super-VL-NVFP4, primalabs-ai/Kimi-K3.1-Pro | `PRIMALABS_API_KEY` |
+| [Prime Intellect Inference](https://primeintellect.ai) | `https://api.pinference.ai/api/v1` | meta-llama/llama-3.3-70b-instruct, openai/gpt-5.4-mini, openai/gpt-4.1-mini | `PRIME_API_KEY` |
+| [Runcrate](https://runcrate.ai) | `https://api.runcrate.ai/v1` | meta-llama/Llama-3.3-70B-Instruct-Turbo, openai/gpt-oss-120b, deepseek-ai/DeepSeek-V4.1-Flash-1017 | `RUNCRATE_API_KEY` |
+| [submodel](https://submodel.gitbook.io) | `https://llm.submodel.ai/v1` | openai/gpt-oss-120b, deepseek-ai/DeepSeek-R1-0528, deepseek-ai/DeepSeek-V3-0324 | `SUBMODEL_INSTAGEN_ACCESS_KEY` |
+| [Tenstorrent](https://console.tenstorrent.com) | `https://console.tenstorrent.com/v1` | zai-org/GLM-5.3, zai-org/GLM-5.3-Flash, MiniMaxAI/MiniMax-M3.1-Flash | `TENSTORRENT_API_KEY` |
+| [TokenWatt](https://tokenwatt.io) | `https://api.tokenwatt.io/v1` | qwen/qwen3.8-27b | `TOKENWATT_API_KEY` |
+| [Verda](https://verda.com) | `https://inference.verda.com/v1` | deepseek-4-1-flash-1017, kimi-k3-1-pro | `VERDA_INFERENCE_API_KEY` |
+| [Wally](https://runanywhere.ai) | `https://inference.runanywhere.ai/v1` | minimax-m3, glm-5.3-fast, deepseek-v4.1-flash | `WALLY_API_KEY` |
+| [Watt Cloud](https://watt-cloud.com) | `https://api.watt-cloud.com/v1` | GLM-5.3, DeepSeek-V4.1-Flash-1017, GLM-5.1 | `WATT_API_KEY` |
+| [ZeroGPU](https://zerogpu.ai) | `https://api.zerogpu.ai/v1` | gpt-4.1-mini, qwen3-30b-a3b-fp8, llama-3.1-8b-instruct-fast | `ZEROGPU_API_KEY` |
 
 ## Cloud and enterprise
 
@@ -303,6 +353,24 @@ Azure, Bedrock, Vertex, and regional clouds.
 | [IONOS AI Model Hub](https://docs.ionos.com/cloud/ai/ai-model-hub/how-tos/tool-integration) | `https://openai.inference.de-txl.ionos.com/v1` | meta-llama/Meta-Llama-3.1-8B-Instruct, openGPT-X/Teuken-7B-instruct-commercial | `IONOS_API_TOKEN` |
 | [Infomaniak AI Services](https://www.infomaniak.com/en/hosting/ai-services/open-source-models) | `https://api.infomaniak.com/2/ai/{product_id}/openai/v1` | mini_lm_l12_v2, bge_multilingual_gemma2, swiss-ai/Apertus-v1.5-70B | `INFOMANIAK_API_KEY` |
 | [Yandex Cloud AI Studio](https://yandex.cloud/en/docs/ai-studio/) | `https://ai.api.cloud.yandex.net/v1` | gpt://<folder_ID>/yandexgpt/latest, gpt://<folder_ID>/yandexgpt-lite/latest, gpt://<folder_ID>/qwen3-235b-a22b-fp8/latest | `YANDEX_API_KEY` |
+| [Ant Digital MaaS](https://maas.antdigital.com) | `https://maas-api.antdigital.com/v1` | qwen3.6-plus | `ANTDIGITAL_MAAS_API_KEY` |
+| [Augure](https://augureai.ca) | `https://api.augureai.ca/v1` | tofino-3, open-qwen-3.8-flash-next, ossington-5 | `AUGURE_API_KEY` |
+| [Core42 Compass](https://www.core42.ai/compass) | `https://api.core42.ai/v1` | gpt-5.5, gpt-4.1, gpt-oss-120b-core42 | `CORE42_API_KEY` |
+| [Deka LLM (Cloudeka)](https://www.cloudeka.id/products/deka-llm/) | `https://dekallm.cloudeka.ai/v1` | meta/llama-4-maverick-instruct | `DEKA_API_KEY` |
+| [FPT AI Marketplace](https://marketplace.fptcloud.com) | `https://mkp-api.fptcloud.com/v1` | DeepSeek-V4-Flash, DeepSeek-V4.1-Flash, Qwen3.6-27B | `FPT_API_KEY` |
+| [Huawei Cloud MAAS](https://support.huaweicloud.com) | `https://api.modelarts-maas.com/openai/v1` | openpangu-2.0-flash, glm-5.1, deepseek-v4-flash | `MAAS_API_KEY` |
+| [Infini-AI GenStudio](https://cloud.infini-ai.com) | `https://cloud.infini-ai.com/maas/v1` | kimi-k2.6 | `INFINI_API_KEY` |
+| [KT Token Factory](https://tokenfactory.kt.com) | `https://api.tokenfactory.kt.com/v1` | kt/midm-k-3.0-pro | `KT_TOKEN_FACTORY_API_KEY` |
+| [KUAE Cloud Coding Plan](https://mthreads.com) | `https://coding-plan-endpoint.kuaecloud.net/v1` | GLM-4.7 | `KUAE_API_KEY` |
+| [Langdock](https://langdock.com) | `https://api.langdock.com/openai/eu/v1` | gpt-5-mini | `LANGDOCK_API_KEY` |
+| [Lanyun MaaS](https://maas.lanyun.net) | `https://maas-api.lanyun.net/v1` | automodel, kimi-k3.1-pro, kimi-k3 | `LANYUN_API_KEY` |
+| [Moark](https://moark.com) | `https://moark.com/v1` | GLM-5.3, MiniMax-M2.7, DeepSeek-V4-Flash | `MOARK_API_KEY` |
+| [Munito AI](https://munito.ai) | `https://api.munito.ai/inference/v1` | deepseek-ai/deepseek-v4-flash, deepseek-ai/deepseek-v4.1-flash-1017, zai-org/glm-5.3-flash | `MUNITO_API_KEY` |
+| [PPIO](https://ppio.com) | `https://api.ppinfra.com/v3/openai` | tencent/hy4-flash, tencent/hy4, moonshotai/kimi-k3.1-pro-highspeed | `PPIO_API_KEY` |
+| [SophNet](https://www.sophnet.com) | `https://www.sophnet.com/api/open-apis/v1` | DeepSeek-v3, DeepSeek-R1-0528 | `SOPHNET_API_KEY` |
+| [stepping stone AG](https://stepping-stone.ch) | `https://llm.stoney-cloud.com/v1` | openai/gpt-oss-120b, deepseek-ai/DeepSeek-V4-Flash-0731, NVIDIA/NVIDIA-Nemotron-3-Super-120B-A12B | `STONEY_API_KEY` |
+| [T-Systems AI Foundation Services](https://docs.llmhub.t-systems.net) | `https://llm-server.llmhub.t-systems.net/v2` | GLM-5.3, DeepSeek-V4.1-Flash, GLM-5.3-Flash | `T_SYSTEMS_LLMHUB_API_KEY` |
+| [TrustedTokens](https://trustedtokens.eu) | `https://api.trustedtokens.eu/v1` | openai/gpt-oss-120b, nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B, deepseek-ai/DeepSeek-V4.1-Flash-1017 | `TRUSTEDTOKENS_API_KEY` |
 
 ## Gateways and routers
 
@@ -449,6 +517,73 @@ One key, many upstream providers.
 | [Plugsky](https://plugsky.com) | `https://api.plugsky.com/v1` | plugsky-pro, plugsky-max, plugsky-coder | `PLUGSKY_API_KEY` |
 | [OpenUncensored](https://openuncensored.com) | `https://api.openuncensored.com/v1` | deepseek-v4.1-flash-1017-uncensored, glm-5.3-flash-uncensored, kimi-k3.1-pro-uncensored | `OPENUNCENSORED_API_KEY` |
 | [OpenCheap](https://opencheap.si) | `https://api.opencheap.si/v1` | gpt-5-mini, deepseek-v4.1-flash-1017, claude-haiku-4.5 | `OPENCHEAP_API_KEY` |
+| [above.dev](https://above.dev) | `https://api.above.dev/v1` | qwen3.8-max, deepseek-v4-flash, deepseek-v4.1-flash | `ABOVE_API_KEY` |
+| [Adzuki AI](https://adzukiai.com) | `https://adzukiai.com/v1` | qwen3.8-max, mimo-v2.5-pro, doubao-seed-2.1-pro | `ADZUKI_API_KEY` |
+| [AI-ROUTER](https://ai-router.dev) | `https://api.ai-router.dev/v1` | gpt-5.5, gpt-5.6-sol, gpt-5.6-luna | `AI_ROUTER_API_KEY` |
+| [AIGROW](https://aigrow.gg) | `https://aigrow.gg/v1` | claude-sonnet-5.5, claude-opus-5.5, grok-4.7 | `AIGROW_API_KEY` |
+| [ainetcafe](https://ainetcafe.com) | `https://microquickjs.com/v1` | Kimi-K3 | `AINETCAFE_API_KEY` |
+| [AI Stupid Level](https://aistupidlevel.info) | `https://aistupidlevel.info/v1` | auto-fastest-quality, auto-coding, auto-value-coding | `AISTUPIDLEVEL_API_KEY` |
+| [Aixy](https://aixy-gateway.com) | `https://api.aixy-gateway.com/v1` | openai/gpt-6-luna, openai/gpt-6-astra, openai/gpt-6.1-sol | `AIXY_API_KEY` |
+| [AnonRouter](https://anonrouter.ai) | `https://api.anonrouter.ai/v1` | deepseek/deepseek-v3, google/gemma-3-27b-it, google/gemma-3-12b-it | `ANONROUTER_API_KEY` |
+| [APIKO](https://apiko.app) | `https://api.apiko.app/v1` | claude-opus-5-5, deepseek-v4-pro, claude-sonnet-5-5 | `APIKO_API_KEY` |
+| [Bothub](https://bothub.ru) | `https://openai.bothub.ru/v1` | deepseek-v4-pro-0813, glm-5.3, gemma-4-31b-it:free | `BOTHUB_API_KEY` |
+| [Boundless](https://inference.boundless.network) | `https://api.inference.boundless.network/v1` | claude-opus-5, gpt-6-luna, deepseek-v4-pro-0813 | `BOUNDLESS_API_KEY` |
+| [Bumo Router](https://bumo.ai) | `https://router.bumo.ai/v1` | gpt-6-luna, gpt-5.5, claude-sonnet-4-6 | `BUMO_API_KEY` |
+| [cheapaimodel](https://cheapaimodel.ai) | `https://api.cheapaimodel.ai/v1` | glm-5.3, deepseek-v4-1-flash, grok-4.7 | `CHEAPAIMODEL_API_KEY` |
+| [CheapestToken](https://cheapest-token.com) | `https://api.cheapest-token.com/v1` | gpt-6-luna, qwen3.8-max, gpt-5.5 | `CHEAPEST_TOKEN_API_KEY` |
+| [Concentrate](https://concentrate.ai) | `https://api.concentrate.ai/v1` | gpt-oss-safeguard-20b, grok-4.5, qwen3.7-plus | `CONCENTRATE_API_KEY` |
+| [DaoXE](https://daoxe.com) | `https://daoxe.com/v1` | grok-4.5, gpt-5.5, claude-sonnet-4-6 | `DAOXE_API_KEY` |
+| [DotHoosh](https://gateway.dothoosh.com) | `https://gateway.dothoosh.com/v1` | gpt-6-luna, gemini-3.5-flash-lite, gemini-3.8-flash | `DOTHOOSH_API_KEY` |
+| [engy](https://engy.ai) | `https://api.engy.ai/v1` | qwen3.8-27b, glm-5.3, kimi-k3.1-pro | `ENGY_API_KEY` |
+| [Ezkielyna](https://ezkielyna.store) | `https://api.ezkielyna.store/v1` | glm-5.3, deepseek-v4.1-flash, step-5-preview | `EZKIELYNA_API_KEY` |
+| [Gisoo](https://gisoo.pro) | `https://gisoo.pro/api/v1` | gemini-3.5-flash-lite, gpt-4.1, gemini-3.8-flash | `GISOO_API_KEY` |
+| [Glama Gateway](https://glama.ai) | `https://glama.ai/api/gateway/openai/v1` | stepfun/step-5, inclusionai/lingsante-3.1-air-vl, inclusionai/ling-3.2-air | `GLAMA_API_KEY` |
+| [Hostinger Router](https://hostinger.com) | `https://router.hostinger.com/v1` | claude-opus-5, claude-haiku-4.5, deepseek-v4.1-flash | `HOSTINGER_ROUTER_API_KEY` |
+| [Hubris](https://hubris.pro) | `https://api.hubris.pw/v1` | anthropic/claude-opus-5, anthropic/claude-sonnet-5.5, anthropic/claude-opus-4.7 | `HUBRIS_API_KEY` |
+| [Impossibl](https://impossibl.com) | `https://api.impossibl.com/v1` | openai/gpt-5-codex, openai/gpt-5.4-mini, openai/gpt-4.1-mini | `IMPOSSIBL_API_KEY` |
+| [Infer by Flow7](https://infer.flow7.org) | `https://infer.flow7.org/v1` | infer/claude-fable-5-1:low-cost, infer/gpt-6.1-sol:low-cost, infer/gpt-5.6-sol:official | `INFER_API_KEY` |
+| [Inference Cooperative](https://inference.coop) | `https://gateway.inference.coop/v1` | tinfoil/glm-5.3, tinfoil/deepseek-v4-1-flash, tinfoil/gpt-oss-120b | `INFERENCE_COOP_API_KEY` |
+| [Inferris](https://inferris.ai) | `https://api.inferris.ai/v1` | glm-5.3, kimi-k3.1-pro, kimi-k3 | `INFERRIS_API_KEY` |
+| [Infersia](https://infersia.com) | `https://api.infersia.com/v1` | reflection/beam-1.0-501b-a23b, tencent/hy4-preview, deepseek/deepseek-v4.1-flash-1017 | `INFERSIA_API_KEY` |
+| [JZSTOKEN](https://jzstoken.com) | `https://jzstoken.com/api/v1` | claude-opus-5, claude-sonnet-5.5, qwen3.8-max | `JZSTOKEN_API_KEY` |
+| [Klavo AI](https://ai.klavo.ru) | `https://api.klavo.ru/v1` | openai/gpt-oss-120b, deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4-flash-0731 | `KLAVO_API_KEY` |
+| [KoRouter](https://korouter.ai) | `https://korouter.ai/v1` | claude-opus-5, claude-opus-4-6, glm-5.3 | `KOROUTER_API_KEY` |
+| [Kunavo](https://kunavo.com) | `https://api.kunavo.com/v1` | claude-opus-5, gpt-5-5, gpt-6-luna | `KUNAVO_API_KEY` |
+| [LowRouter](https://lowrouter.ai) | `https://api.lowrouter.ai/v1` | auto/openai/gpt-oss-safeguard-20b, auto/openai/gpt-5.4-mini, auto/openai/gpt-4.1-mini | `LOWROUTER_API_KEY` |
+| [Model Oracle AI](https://modeloracle.com) | `https://api.modeloracle.com/api/v1` | gpt-5.4-mini, gpt-4.1-mini, gpt-5.5 | `MODEL_ORACLE_API_KEY` |
+| [Modelis](https://modelishub.com) | `https://modelishub.com/v1` | gemini-2.5-pro, claude-sonnet-4-6, deepseek-v4-flash | `MODELIS_API_KEY` |
+| [Moneo](https://moneo.one) | `https://api.moneo.one/v1` | z-ai-glm-5-3-flash, qwen3-235b:web, kimi-k2.7-code:web | `MONEO_API_KEY` |
+| [NaN](https://nan.builders) | `https://api.nan.builders/v1` | gemma4, qwen3.8-max, deepseek-v4-flash | `NAN_API_KEY` |
+| [Not Diamond](https://www.notdiamond.ai) | `https://api.notdiamond.ai` | openai/gpt-5.2, openai/gpt-5.2-2025-12-11, openai/gpt-5.2-pro | `NOTDIAMOND_API_KEY` |
+| [Obscurify.ai](https://obscurify.ai) | `https://obscurify.ai/v1` | meta-llama/llama-3.3-70b-instruct, openai/gpt-6-luna, openai/gpt-5.5 | `OBSCURIFY_API_KEY` |
+| [Outer Labs](https://outerlabs.ai) | `https://api.outerlabs.ai/v1` | claude-opus-5, gpt-6-luna, claude-sonnet-4-6 | `OUTERLABS_API_KEY` |
+| [Phase Router](https://router.phase.xyz) | `https://router.phase.xyz/v1` | qwen3-coder-480b, gpt-oss-120b | `PHASE_API_KEY` |
+| [ProxyStacks Relay](https://proxystacks.com) | `https://proxystacks.com/v1` | glm-5.3, kimi-k3.1-pro, deepseek-v4.1-flash | `RELAY_API_KEY` |
+| [QiHang](https://www.qhaigc.net) | `https://api.qhaigc.net/v1` | gpt-5-mini, gemini-3-pro-preview, gemini-3-flash-preview | `QIHANG_API_KEY` |
+| [Respan (Keywords AI)](https://www.respan.ai) | `https://gateway.respan.ai/v1` | gpt-5.5 | `RESPAN_API_KEY` |
+| [RuAPI](https://ruapi.ai) | `https://www.ruapi.ai/v1` | gpt-5.4-mini, gpt-6-luna, gpt-5.5 | `RUAPI_API_KEY` |
+| [SandBase](https://sandbase.ai) | `https://api.sandbase.ai/v1` | openai/gpt-5.6-sol, openai/gpt-5.6-luna, openai/gpt-5.6-terra | `SANDBASE_API_KEY` |
+| [SOKKAN Router](https://router.sokkan.ch) | `https://router.sokkan.ch/v1` | openai/gpt-oss-120b, qwen/qwen3.8-27b, qwen/qwen3.5-397b-a17b | `SOKKAN_API_KEY` |
+| [SparrowCodes](https://sparrowcodes.com) | `https://api.sparrowcodes.com/v1` | sparrow/auto, openai/gpt-6-luna, openai/gpt-6-astra | `SPARROWCODES_API_KEY` |
+| [Standard Compute](https://standardcompute.com) | `https://api.stdcmpt.com/v1` | standardcompute, openai/gpt-6-luna, openai/gpt-6-astra | `STANDARDCOMPUTE_API_KEY` |
+| [SteadyRouter](https://steadyrouter.com) | `https://api.steadyrouter.com/v1` | gpt-5.4-mini, qwen3.8-max, deepseek-v4-flash | `STEADYROUTER_API_KEY` |
+| [Synthorai](https://synthorai.io) | `https://synthorai.io/v1` | claude-opus-5, gpt-6-luna, glm-5.3 | `SYNTHORAI_API_KEY` |
+| [TeamoRouter](https://teamorouter.com) | `https://api.teamorouter.com/v1` | qwen3.8-max, deepseek-v4-flash, glm-5.3 | `TEAMOROUTER_API_KEY` |
+| [Teapot Router](https://teapotrouter.com) | `https://api.teapotrouter.com/v1` | claude-opus-5, gpt-6-astra, claude-haiku-4-5 | `TEAPOT_ROUTER_API_KEY` |
+| [TheRouter](https://therouter.ai) | `https://api.therouter.ai/v1` | openai/gpt-4o-mini | `THEROUTER_API_KEY` |
+| [ToAPIs](https://toapis.com) | `https://toapis.com/v1` | gpt-5.6-sol, gpt-5.6-luna, gpt-5.6-terra | `TOAPIS_API_KEY` |
+| [TokenGo](https://tokengo.com) | `https://api.tokengo.com/v1` | deepseek/deepseek-v4-flash, deepseek/deepseek-v3.1, deepseek/deepseek-v4-pro | `TOKENGO_API_KEY` |
+| [Tokenify](https://tokenify.dev) | `https://api.tokenify.dev/v1` | deepseek/deepseek-v4-flash, deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4-pro | `TOKENIFY_API_KEY` |
+| [TokenLab](https://tokenlab.sh) | `https://api.tokenlab.sh/v1` | grok-4.20-non-reasoning | `TOKENLAB_API_KEY` |
+| [TrustedRouter](https://trustedrouter.com) | `https://api.trustedrouter.com/v1` | trustedrouter/auto, trustedrouter/synth, trustedrouter/zdr | `TRUSTEDROUTER_API_KEY` |
+| [Umans AI](https://umans.ai) | `https://api.code.umans.ai/v1` | umans-coder, umans-kimi-k3, umans-deepseek-v4.1-flash-1017 | `UMANS_AI_API_KEY` |
+| [UplinkSwitch](https://uplinkswitch.ai) | `https://api.uplinkswitch.com/v1` | gpt-6-luna, gpt-5.5, gemini-3.5-flash-lite | `UPLINKSWITCH_API_KEY` |
+| [Vancine](https://vancine.com) | `https://vancine.com/v1` | qwen3.8-max, glm-5.3, deepseek-v4.1-flash | `VANCINE_API_KEY` |
+| [Vivgrid](https://vivgrid.com) | `https://api.vivgrid.com/v1` | hy4-flash, claude-opus-5, gpt-6-luna | `VIVGRID_API_KEY` |
+| [Wallaby](https://wallabytoken.com) | `https://api.wallabytoken.com/v1` | moonshotai/kimi-k3.1-pro, moonshotai/kimi-k3.1-pro-highspeed, moonshotai/kimi-k3 | `WALLABY_API_KEY` |
+| [xxapi](https://xxapi.ai) | `https://xxapi.ai/v1` | claude-opus-5, gpt-6-astra, claude-haiku-4-5 | `XXAPI_API_KEY` |
+| [Zenifra](https://zenifra.com) | `https://ai.zenifra.com/v1` | zenifra/qwen3.7-plus, zenifra/glm-5.1, zenifra/qwen3.8-max | `ZENIFRA_AI_API_KEY` |
+| [Zro](https://zro.moonmath.ai) | `https://zro.moonmath.ai/v1` | dolly1-security, glm-5.3, deepseek-v4.1-flash | `ZRO_API_KEY` |
 
 ## Aggregators
 
@@ -478,6 +613,11 @@ Multi-vendor catalogs under one bill.
 | [Computorail](https://computorail.com) | `https://api.computorail.net/v1` | gpt-5.5, claude-sonnet-4-6 | `COMPUTORAIL_API_KEY` |
 | [Suanliqiao](https://suanliqiao.cn) | `https://suanliqiao.cn/v1` | kimi-k3, glm-5.3 | `SUANLIQIAO_API_KEY` |
 | [QCode.cc](https://qcode.cc) | `https://api.qcode.cc/openai/v1` | gpt-6.2-sol, glm-5.3, kimi-k3 | `QCODE_API_KEY` |
+| [API2D](https://api2d.com) | `https://oa.api2d.net/v1` | dall-e-3, whisper-1, gpt-4o | `API2D_API_KEY` |
+| [CloseAI](https://www.closeai-asia.com) | `https://api.openai-proxy.org/v1` | gpt-4o | `CLOSEAI_API_KEY` |
+| [DMXAPI](https://www.dmxapi.cn) | `https://www.dmxapi.cn/v1` | gpt-5-mini | `DMXAPI_API_KEY` |
+| [Mammouth AI](https://mammouth.ai) | `https://api.mammouth.ai/v1` | mammouth-recommended, gpt-6-luna, claude-sonnet-5-5 | `MAMMOUTH_API_KEY` |
+| [OhMyGPT](https://www.ohmygpt.com) | `https://api.ohmygpt.com/v1` | anthropic/claude-fable-5, anthropic/claude-fable-5-1, anthropic/claude-fable-5-2 | `OHMYGPT_API_KEY` |
 
 ## OAuth and IDE
 
@@ -550,6 +690,10 @@ Web search, fetch, and crawl.
 | [Context7 (library docs)](https://context7.com) | `https://context7.com` | — | `CONTEXT7_API_KEY` |
 | [Jina Reader (r.jina.ai)](https://jina.ai/reader) | `https://r.jina.ai` | — | `JINA_READER_API_KEY` |
 | [TinyFish Fetch](https://docs.tinyfish.ai/fetch-api) | `https://api.tinyfish.ai` | — | `TINYFISH_API_KEY` |
+| [Kagi API](https://kagi.com) | `https://kagi.com/api/v0` | — | `KAGI_API_KEY` |
+| [Parallel](https://parallel.ai) | `https://api.parallel.ai` | speed | `PARALLEL_API_KEY` |
+| [SerpApi](https://serpapi.com) | `https://serpapi.com` | — | `SERPAPI_API_KEY` |
+| [Valyu](https://www.valyu.ai) | `https://api.valyu.ai/v1` | — | `VALYU_API_KEY` |
 
 ## Audio
 
@@ -572,6 +716,16 @@ Speech-to-text and text-to-speech.
 | [Hume AI](https://dev.hume.ai/docs/text-to-speech-tts/overview) | `https://api.hume.ai` | octave | `HUME_API_KEY` |
 | [Rime](https://docs.rime.ai) | `https://users.rime.ai/v1` | arcana, mistv2 | `RIME_API_KEY` |
 | [Resemble AI](https://docs.resemble.ai/welcome) | `https://app.resemble.ai/api/v2` | — | `RESEMBLE_API_KEY` |
+| [Lemonfox.ai](https://www.lemonfox.ai) | `https://api.lemonfox.ai/v1` | deepseek-v4-flash, mimo-v2.5-pro | `LEMONFOX_API_KEY` |
+| [LMNT](https://lmnt.com) | `https://api.lmnt.com/v1` | blizzard | `LMNT_API_KEY` |
+| [Murf AI](https://murf.ai) | `https://api.murf.ai/v1` | GEN2, falcon-2.1 | `MURF_API_KEY` |
+| [Neuphonic](https://www.neuphonic.com) | `https://api.neuphonic.com` | NeuTTS-Max | `NEUPHONIC_API_KEY` |
+| [Smallest.ai Waves](https://smallest.ai) | `https://api.smallest.ai/waves/v1` | lightning_v3.1_pro | `SMALLEST_API_KEY` |
+| [Speechify API](https://speechify.ai) | `https://api.speechify.ai/v1` | simba-3.2, simba-3.5 | `SPEECHIFY_API_KEY` |
+| [Spitch](https://spitch.app) | `https://api.spitch.app/v1` | — | `SPITCH_API_KEY` |
+| [Typecast](https://typecast.ai) | `https://api.typecast.ai/v1` | ssfm-v31, ssfm-v30, ssfm-v21 | `TYPECAST_API_KEY` |
+| [Ultravox](https://www.ultravox.ai) | `https://api.ultravox.ai/api` | fixie-ai/ultravox, ultravox-v0.7, ultravox-v0.6 | `ULTRAVOX_API_KEY` |
+| [WellSaid Labs](https://wellsaidlabs.com) | `https://api.wellsaidlabs.com/v1` | caruso | `WELLSAID_API_KEY` |
 
 ## Image and video
 
@@ -599,6 +753,25 @@ Image and video generation APIs.
 | [Luma AI](https://docs.lumalabs.ai/docs/api) | `https://api.lumalabs.ai/dream-machine/v1` | ray-2, ray-flash-2 | `LUMA_API_KEY` |
 | [Bria AI](https://docs.bria.ai/image-generation) | `https://engine.prod.bria-api.com/v1` | fibo | `BRIA_API_KEY` |
 | [Runware](https://docs.runware.ai) | `https://api.runware.ai/v1` | runware:100@1 | `RUNWARE_API_KEY` |
+| [D-ID](https://www.d-id.com) | `https://api.d-id.com` | — | `DID_API_KEY` |
+| [Decart](https://decart.ai) | `https://api.decart.ai/v1` | lucy-pro-t2v | `DECART_API_KEY` |
+| [Hedra](https://www.hedra.com) | `https://api.hedra.com/v3` | hedra-character-3 | `HEDRA_API_KEY` |
+| [HeyGen](https://www.heygen.com) | `https://api.heygen.com/v3` | avatar_iv | `HEYGEN_API_KEY` |
+| [ImageRouter](https://imagerouter.io) | `https://api.imagerouter.io/v1/openai` | black-forest-labs/FLUX-1.1-pro, black-forest-labs/FLUX-1-schnell, black-forest-labs/FLUX-1-schnell:free | `IMAGEROUTER_API_KEY` |
+| [Kling AI](https://klingai.com) | `https://api-singapore.klingai.com/v1` | kling-v3, kling-v2-6, kling-v2-5-turbo | `KLING_ACCESS_KEY` |
+| [Krea](https://www.krea.ai) | `https://api.krea.ai` | krea/krea-3 | `KREA_API_KEY` |
+| [LTX API](https://ltx.io) | `https://api.ltx.io/v2` | ltx-2-5-pro, ltx-2-5-fast, ltx-2-3-pro | `LTX_API_KEY` |
+| [Meshy](https://www.meshy.ai) | `https://api.meshy.ai/openapi/v2` | meshy-6-lite | `MESHY_API_KEY` |
+| [ModelsLab](https://modelslab.com) | `https://modelslab.com/api/v6` | — | `MODELSLAB_API_KEY` |
+| [PixVerse](https://pixverse.ai) | `https://app-api.pixverse.ai/openapi/v2` | v5 | `PIXVERSE_API_KEY` |
+| [Prodia](https://prodia.com) | `https://inference.prodia.com/v2` | inference.flux.dev.txt2img.v2, inference.flux.schnell.txt2img.v2, inference.flux.dev.img2img.v2 | `PRODIA_API_KEY` |
+| [sync.](https://sync.so) | `https://api.sync.so/v2` | lipsync-2-pro, lipsync-2 | `SYNC_API_KEY` |
+| [Synthesia](https://www.synthesia.io) | `https://api.synthesia.io/v2` | — | `SYNTHESIA_API_KEY` |
+| [Tavus](https://www.tavus.io) | `https://tavusapi.com/v2` | — | `TAVUS_API_KEY` |
+| [Tripo AI](https://www.tripo3d.ai) | `https://api.tripo3d.ai/v2/openapi` | v3.1-20260211, v3.0-20250812 | `TRIPO_API_KEY` |
+| [TwelveLabs](https://www.twelvelabs.io) | `https://api.twelvelabs.io/v1.3` | marengo3.0, pegasus1.6 | `TWELVELABS_API_KEY` |
+| [Vidu](https://www.vidu.com) | `https://api.vidu.com/ent/v2` | viduq2, viduq1 | `VIDU_API_KEY` |
+| [WaveSpeedAI](https://wavespeed.ai) | `https://api.wavespeed.ai/api/v3` | wavespeed-ai/z-image/turbo, minimax/speech-2.6-hd | `WAVESPEED_API_KEY` |
 
 ## Cloud agents
 
@@ -621,6 +794,7 @@ Retrieval embeddings and rerankers.
 | [Nomic](https://nomic.ai) | `https://api-atlas.nomic.ai/v1` | — | `NOMIC_API_KEY` |
 | [Mixedbread AI](https://www.mixedbread.com) | `https://api.mixedbread.com/v1` | — | `MIXEDBREAD_API_KEY` |
 | [Pinecone Inference](https://docs.pinecone.io/guides/index-data/indexing-overview) | `https://api.pinecone.io` | pinecone-sparse-english-v0 | `PINECONE_API_KEY` |
+| [ZeroEntropy](https://www.zeroentropy.dev) | `https://api.zeroentropy.dev/v1` | zerank-2 | `ZEROENTROPY_API_KEY` |
 
 ## Specialized
 
@@ -635,6 +809,30 @@ Task-specific APIs that do not fit the groups above.
 | [Jev API Pro](https://jevapi.pro) | `https://jevapi.pro/api/v1` | typesafe/jev-1.13 | `JEV_API_PRO_API_KEY` |
 | [Jev Agent](https://jev-agent.com/api-access) | `https://jev-agent.com/api/v1` | jev-latest, jev-1.13.0, jev-preview | `JEV_AGENT_KEY` |
 | [Unchain](https://unchain-ai.com) | `https://unchain-ai.com/v1` | unchain-ai | `UNCHAIN_AI_API_KEY` |
+| [AbliteratedLLM](https://abliteratedllm.dev) | `https://api.abliteratedllm.dev/v1` | qwen3.8-max, ember-1, glm-5.3 | `ABLITERATEDLLM_API_KEY` |
+| [abliteration.ai](https://abliteration.ai) | `https://api.abliteration.ai/v1` | abliterated-model, abliterated-model-large-v2, abliterated-model-large-flash | `ABLIT_KEY` |
+| [Autarcho](https://autarcho.com) | `https://api.autarcho.com/v1` | llama-32-3b-uncensored | `AUTARCHO_API_KEY` |
+| [Bee by HEOSSI](https://bee.heossi.com) | `https://api.bee.heossi.com/bee` | bee-buzz, bee-cell, bee-brood | `BEE_API_KEY` |
+| [Contextual AI](https://contextual.ai) | `https://api.contextual.ai/v1` | ctxl-rerank-v1-instruct, v1 | `CONTEXTUAL_API_KEY` |
+| [Diffbot LLM](https://www.diffbot.com) | `https://llm.diffbot.com/rag/v1` | gpt-3.5, gpt-4, diffbot-tiny | `DIFFBOT_API_TOKEN` |
+| [Echo](https://tracerml.ai) | `https://echo.tracerml.ai/v1` | echo | `ECHO_API_KEY` |
+| [Hopper](https://withhopper.com) | `https://api.withhopper.com/v1` | deepseek-v4.1-flash-1017-abliterated, deepseek-v4.1-flash-1017 | `HOPPER_API_KEY` |
+| [klokintegration.se](https://klokintegration.se) | `https://api-gw.klok.ipaas.se/proxy/kloker-key/v1` | Kloker-Integration-Developer, Kloker-Integration-Architect, Kloker | `KLOKINTEGRATION_API_KEY` |
+| [meraGPT](https://meragpt.com) | `https://meragpt.com/v1` | restyler-1 | `MERAGPT_API_KEY` |
+| [Moondream Cloud](https://moondream.ai) | `https://api.moondream.ai/v1` | moondream3.1-9B-A2B | `MOONDREAM_API_KEY` |
+| [Nodecode](https://nodecode.ai) | `https://api.nodecode.ai/v1` | nodecode-cyber-v1 | `NODECODE_API_KEY` |
+| [nokeep](https://nokeep.ai) | `https://nokeep.ai/v1` | deepseek-v4.1-flash-uncensored, glm-5.3-flash-uncensored, deepseek-v4.1-flash-1017-uncensored | `NOKEEP_API_KEY` |
+| [Oathbreaker AI](https://oathbreaker.ai) | `https://oathbreaker.ai/v1` | oathbreaker-deepseek-v4.1-flash-fast, oathbreaker-glm-5.3-flash, oathbreaker-deepseek-v4.1-flash | `OATHBREAKER_API_KEY` |
+| [Refuseless](https://refuseless.com) | `https://api.refuseless.com/v1` | minimax-m3.1-flash, deepseek-v4.1-flash-fast, deepseek-v4.1-flash-abliterated | `REFUSELESS_API_KEY` |
+| [Subconscious](https://subconscious.dev) | `https://api.subconscious.dev/v1` | subconscious/deepseek-v4.1-flash-marathon, subconscious/glm-5.3-marathon | `SUBCONSCIOUS_API_KEY` |
+| [superbot](https://superbot.gg) | `https://api.superbot.gg/v1` | superbot, superbot-fast | `SUPERBOT_API_KEY` |
+| [The Grid AI](https://thegrid.ai) | `https://api.thegrid.ai/v1` | agent-prime, agent-max, bytedance-pro-latest | `THEGRID_API_KEY` |
+| [Pareto by Unbiased](https://unbiased.ai) | `https://api.unbiased.ai/v1` | pareto | `UNBIASED_API_KEY` |
+| [UncensuredAI](https://uncensuredai.com) | `https://uncensuredai.com/v1` | deepseek-v4.1-flash-abliterated, glm-5.3-abliterated, glm-5.3-flash-abliterated | `UNCENSURED_API_KEY` |
+| [Unrestricted](https://unrestricted.sh) | `https://api.unrestricted.sh/v1` | qwen3.8-27b-uncensored, deepseek-v4.1-flash-uncensored, glm-5.3-flash-uncensored | `UNRESTRICTED_API_KEY` |
+| [Vispark](https://lab.vispark.in) | `https://api.lab.vispark.in/v1` | vispark/vision-large, vispark/vision-medium, vispark/vision-small | `VISPARK_LAB_API_KEY` |
+| [Xpersona](https://xpersona.co) | `https://www.xpersona.co/v1` | xpersona-frieren-coder, gpt-5.4-mini, gpt-5.5 | `XPERSONA_API_KEY` |
+| [Zeldoc](https://zeldoc.ai) | `https://api.zeldoc.ai/v1` | zdev | `ZELDOC_API_KEY` |
 
 ## Local and self-hosted
 
@@ -669,6 +867,22 @@ Run models on your own machine.
 | [OpenVINO Model Server](https://docs.openvino.ai) | `http://localhost:8000/v1` | — | — |
 | [MLX-LM](https://github.com/ml-explore/mlx-lm) | `http://localhost:8080/v1` | — | — |
 | [Privatemode AI](https://docs.privatemode.ai) | `http://localhost:8080/v1` | glm-flash-latest, glm-5.3-flash, kimi-k2.6 | `PRIVATEMODE_API_KEY` |
+| [AnythingLLM](https://anythingllm.com) | `http://localhost:3001/api/v1/openai` | — | — |
+| [exo](https://github.com/exo-explore/exo) | `http://localhost:52415/v1` | — | — |
+| [FastChat](https://github.com/lm-sys/FastChat) | `http://localhost:8000/v1` | — | — |
+| [Foundry Local](https://foundrylocal.ai) | `http://localhost:5273/v1` | — | — |
+| [GPUStack](https://gpustack.ai) | `http://localhost/v1` | — | — |
+| [Infinity](https://github.com/michaelfeil/infinity) | `http://localhost:7997` | — | — |
+| [Llama Stack](https://github.com/llamastack/llama-stack) | `http://localhost:8321/v1` | — | — |
+| [LlamaEdge](https://llamaedge.com) | `http://localhost:8080/v1` | — | — |
+| [mistral.rs](https://github.com/EricLBuehler/mistral.rs) | `http://localhost:1234/v1` | — | — |
+| [MLC LLM](https://llm.mlc.ai) | `http://127.0.0.1:8000/v1` | — | — |
+| [Nexa SDK](https://nexa.ai) | `http://127.0.0.1:18181/v1` | — | — |
+| [OpenLLM](https://github.com/bentoml/OpenLLM) | `http://localhost:3000/v1` | — | — |
+| [RamaLama](https://ramalama.ai) | `http://localhost:8080/v1` | — | — |
+| [Text Embeddings Inference (TEI)](https://huggingface.co/docs/text-embeddings-inference) | `http://localhost:8080/v1` | — | — |
+| [Text Generation Inference (TGI)](https://huggingface.co/docs/text-generation-inference) | `http://localhost:8080/v1` | — | — |
+| [TensorRT-LLM (trtllm-serve)](https://nvidia.github.io/TensorRT-LLM) | `http://localhost:8000/v1` | — | — |
 
 ## Pick a provider
 

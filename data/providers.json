@@ -8915,5 +8915,3453 @@
     "env_variable": "SEB_AI_API_KEY",
     "openai_compatible": true,
     "notes": "Seb AI's OpenAI-compatible API providing access to its AI models."
+  },
+  {
+    "id": 506,
+    "name": "AbliteratedLLM",
+    "slug": "abliteratedllm",
+    "category": "Specialized",
+    "website": "https://abliteratedllm.dev",
+    "api_base_url": "https://api.abliteratedllm.dev/v1",
+    "popular_models": [
+      "qwen3.8-max",
+      "ember-1",
+      "glm-5.3",
+      "minimax-m3"
+    ],
+    "env_variable": "ABLITERATEDLLM_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://abliteratedllm.dev/docs/models"
+  },
+  {
+    "id": 507,
+    "name": "abliteration.ai",
+    "slug": "abliteration-ai",
+    "category": "Specialized",
+    "website": "https://abliteration.ai",
+    "api_base_url": "https://api.abliteration.ai/v1",
+    "popular_models": [
+      "abliterated-model",
+      "abliterated-model-large-v2",
+      "abliterated-model-large-flash",
+      "abliterated-model-large"
+    ],
+    "env_variable": "ABLIT_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://docs.abliteration.ai/models"
+  },
+  {
+    "id": 508,
+    "name": "above.dev",
+    "slug": "above",
+    "category": "Gateway",
+    "website": "https://above.dev",
+    "api_base_url": "https://api.above.dev/v1",
+    "popular_models": [
+      "qwen3.8-max",
+      "deepseek-v4-flash",
+      "deepseek-v4.1-flash",
+      "mimo-v2.6-pro"
+    ],
+    "env_variable": "ABOVE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://above.dev/docs"
+  },
+  {
+    "id": 509,
+    "name": "Adaption",
+    "slug": "adaption",
+    "category": "IaaS",
+    "website": "https://adaptionlabs.ai",
+    "api_base_url": "https://api.prod.adaptionlabs.ai/api/v1",
+    "popular_models": [
+      "gemma-4-31b-it",
+      "qwen3.5-397b",
+      "qwen3.8-27b",
+      "deepseek-v4-flash"
+    ],
+    "env_variable": "ADAPTION_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.adaptionlabs.ai"
+  },
+  {
+    "id": 510,
+    "name": "Adzuki AI",
+    "slug": "adzuki",
+    "category": "Gateway",
+    "website": "https://adzukiai.com",
+    "api_base_url": "https://adzukiai.com/v1",
+    "popular_models": [
+      "qwen3.8-max",
+      "mimo-v2.5-pro",
+      "doubao-seed-2.1-pro",
+      "glm-5.3"
+    ],
+    "env_variable": "ADZUKI_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://adzukiai.com/docs"
+  },
+  {
+    "id": 511,
+    "name": "AI-ROUTER",
+    "slug": "ai-router",
+    "category": "Gateway",
+    "website": "https://ai-router.dev",
+    "api_base_url": "https://api.ai-router.dev/v1",
+    "popular_models": [
+      "gpt-5.5",
+      "gpt-5.6-sol",
+      "gpt-5.6-luna",
+      "gpt-5.6-terra"
+    ],
+    "env_variable": "AI_ROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ai-router.dev/openai-compatible-api-gateway/"
+  },
+  {
+    "id": 512,
+    "name": "AIGROW",
+    "slug": "aigrow",
+    "category": "Gateway",
+    "website": "https://aigrow.gg",
+    "api_base_url": "https://aigrow.gg/v1",
+    "popular_models": [
+      "claude-sonnet-5.5",
+      "claude-opus-5.5",
+      "grok-4.7",
+      "gpt-6-astra"
+    ],
+    "env_variable": "AIGROW_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://aigrow.gg/ai-api/guide"
+  },
+  {
+    "id": 513,
+    "name": "ainetcafe",
+    "slug": "ainetcafe",
+    "category": "Gateway",
+    "website": "https://ainetcafe.com",
+    "api_base_url": "https://microquickjs.com/v1",
+    "popular_models": [
+      "Kimi-K3"
+    ],
+    "env_variable": "AINETCAFE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ainetcafe.com/k3/guides/"
+  },
+  {
+    "id": 514,
+    "name": "AI Power Grid",
+    "slug": "aipg",
+    "category": "IaaS",
+    "website": "https://aipowergrid.io",
+    "api_base_url": "https://api.aipowergrid.io/v1",
+    "popular_models": [
+      "qwen38-flash-next-nvfp4",
+      "gpt-oss-120b"
+    ],
+    "env_variable": "AIPG_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://aipowergrid.io/docs/integrations"
+  },
+  {
+    "id": 515,
+    "name": "AI Stupid Level",
+    "slug": "aistupidlevel",
+    "category": "Gateway",
+    "website": "https://aistupidlevel.info",
+    "api_base_url": "https://aistupidlevel.info/v1",
+    "popular_models": [
+      "auto-fastest-quality",
+      "auto-coding",
+      "auto-value-coding",
+      "auto-tooling"
+    ],
+    "env_variable": "AISTUPIDLEVEL_API_KEY",
+    "openai_compatible": true,
+    "notes": "Benchmark-driven auto router. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://aistupidlevel.info/router/docs"
+  },
+  {
+    "id": 516,
+    "name": "Aixy",
+    "slug": "aixy",
+    "category": "Gateway",
+    "website": "https://aixy-gateway.com",
+    "api_base_url": "https://api.aixy-gateway.com/v1",
+    "popular_models": [
+      "openai/gpt-6-luna",
+      "openai/gpt-6-astra",
+      "openai/gpt-6.1-sol",
+      "openai/gpt-5.6-sol"
+    ],
+    "env_variable": "AIXY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.aixy-gateway.com/integrations/overview"
+  },
+  {
+    "id": 517,
+    "name": "AnonRouter",
+    "slug": "anonrouter",
+    "category": "Gateway",
+    "website": "https://anonrouter.ai",
+    "api_base_url": "https://api.anonrouter.ai/v1",
+    "popular_models": [
+      "deepseek/deepseek-v3",
+      "google/gemma-3-27b-it",
+      "google/gemma-3-12b-it"
+    ],
+    "env_variable": "ANONROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.anonrouter.ai/models"
+  },
+  {
+    "id": 518,
+    "name": "Ant Digital MaaS",
+    "slug": "antdigital",
+    "aliases": [
+      "ant-digital"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://maas.antdigital.com",
+    "api_base_url": "https://maas-api.antdigital.com/v1",
+    "popular_models": [
+      "qwen3.6-plus"
+    ],
+    "env_variable": "ANTDIGITAL_MAAS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Ant Digital Technologies model-as-a-service (OpenAI-compatible). Docs: https://maas.antdigital.com/dt-maas-docs/quick-access"
+  },
+  {
+    "id": 519,
+    "name": "AnythingLLM",
+    "slug": "anythingllm",
+    "category": "Local",
+    "website": "https://anythingllm.com",
+    "api_base_url": "http://localhost:3001/api/v1/openai",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Desktop/self-hosted RAG app with an OpenAI-compatible endpoint (developer API key from settings)."
+  },
+  {
+    "id": 520,
+    "name": "API2D",
+    "slug": "api2d",
+    "category": "Aggregator",
+    "website": "https://api2d.com",
+    "api_base_url": "https://oa.api2d.net/v1",
+    "popular_models": [
+      "dall-e-3",
+      "whisper-1",
+      "gpt-4o",
+      "gpt-4o-2024-11-20"
+    ],
+    "env_variable": "API2D_API_KEY",
+    "openai_compatible": true,
+    "notes": "China-friendly OpenAI/Claude relay, OpenAI-compatible."
+  },
+  {
+    "id": 521,
+    "name": "APIKO",
+    "slug": "apiko",
+    "category": "Gateway",
+    "website": "https://apiko.app",
+    "api_base_url": "https://api.apiko.app/v1",
+    "popular_models": [
+      "claude-opus-5-5",
+      "deepseek-v4-pro",
+      "claude-sonnet-5-5"
+    ],
+    "env_variable": "APIKO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://apiko.app/docs/introduction"
+  },
+  {
+    "id": 522,
+    "name": "ArliAI",
+    "slug": "arliai",
+    "aliases": [
+      "arli"
+    ],
+    "category": "IaaS",
+    "website": "https://www.arliai.com",
+    "api_base_url": "https://api.arliai.com/v1",
+    "popular_models": [
+      "Qwen3.8-27B-Derestricted"
+    ],
+    "env_variable": "ARLIAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Flat-rate unlimited-token subscription for open models (incl. derestricted fine-tunes). Docs: https://www.arliai.com/docs/api"
+  },
+  {
+    "id": 523,
+    "name": "ASI:One",
+    "slug": "asi1",
+    "aliases": [
+      "asi-one",
+      "fetch-ai"
+    ],
+    "category": "Frontier",
+    "website": "https://asi1.ai",
+    "api_base_url": "https://api.asi1.ai/v1",
+    "popular_models": [
+      "asi1"
+    ],
+    "env_variable": "ASI_ONE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Agentic LLM from Fetch.ai / ASI Alliance. Docs: https://docs.asi1.ai/documentation/getting-started/quickstart"
+  },
+  {
+    "id": 524,
+    "name": "Augure",
+    "slug": "augure",
+    "category": "Sovereign / Cloud",
+    "website": "https://augureai.ca",
+    "api_base_url": "https://api.augureai.ca/v1",
+    "popular_models": [
+      "tofino-3",
+      "open-qwen-3.8-flash-next",
+      "ossington-5",
+      "open-glm-5-3"
+    ],
+    "env_variable": "AUGURE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Regional cloud model-as-a-service endpoint. Docs: https://augureai.ca/docs/api"
+  },
+  {
+    "id": 525,
+    "name": "Autarcho",
+    "slug": "autarcho",
+    "category": "Specialized",
+    "website": "https://autarcho.com",
+    "api_base_url": "https://api.autarcho.com/v1",
+    "popular_models": [
+      "llama-32-3b-uncensored"
+    ],
+    "env_variable": "AUTARCHO_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored small model. Specialized model API. Docs: https://autarcho.com/use/"
+  },
+  {
+    "id": 526,
+    "name": "Avian",
+    "slug": "avian",
+    "category": "IaaS",
+    "website": "https://avian.io",
+    "api_base_url": "https://api.avian.io/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4.1-flash",
+      "deepseek/deepseek-v4-flash",
+      "deepseek/deepseek-v4-pro",
+      "deepseek/deepseek-v4-pro-0813"
+    ],
+    "env_variable": "AVIAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Fast OpenAI-compatible inference for open-weight models. Docs: https://avian.io/docs"
+  },
+  {
+    "id": 527,
+    "name": "Bee by HEOSSI",
+    "slug": "bee",
+    "category": "Specialized",
+    "website": "https://bee.heossi.com",
+    "api_base_url": "https://api.bee.heossi.com/bee",
+    "popular_models": [
+      "bee-buzz",
+      "bee-cell",
+      "bee-brood",
+      "bee-swarm"
+    ],
+    "env_variable": "BEE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://bee.heossi.com/docs/sdks"
+  },
+  {
+    "id": 528,
+    "name": "Blue Claw",
+    "slug": "blueclaw",
+    "category": "IaaS",
+    "website": "https://blueclaw.network",
+    "api_base_url": "https://openai.blueclaw.network/v1",
+    "popular_models": [
+      "Qwen3.8-27B"
+    ],
+    "env_variable": "BLUECLAW_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://blueclaw.network"
+  },
+  {
+    "id": 529,
+    "name": "Bothub",
+    "slug": "bothub",
+    "category": "Gateway",
+    "website": "https://bothub.ru",
+    "api_base_url": "https://openai.bothub.ru/v1",
+    "popular_models": [
+      "deepseek-v4-pro-0813",
+      "glm-5.3",
+      "gemma-4-31b-it:free",
+      "nemotron-3-ultra-550b-a55b:free"
+    ],
+    "env_variable": "BOTHUB_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://bothub.ru/models"
+  },
+  {
+    "id": 530,
+    "name": "Boundless",
+    "slug": "boundless",
+    "category": "Gateway",
+    "website": "https://inference.boundless.network",
+    "api_base_url": "https://api.inference.boundless.network/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-6-luna",
+      "deepseek-v4-pro-0813",
+      "glm-5.3"
+    ],
+    "env_variable": "BOUNDLESS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://inference.boundless.network/models"
+  },
+  {
+    "id": 531,
+    "name": "Bumo Router",
+    "slug": "bumo",
+    "category": "Gateway",
+    "website": "https://bumo.ai",
+    "api_base_url": "https://router.bumo.ai/v1",
+    "popular_models": [
+      "gpt-6-luna",
+      "gpt-5.5",
+      "claude-sonnet-4-6",
+      "claude-opus-4-6"
+    ],
+    "env_variable": "BUMO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://bumo.ai/docs/api"
+  },
+  {
+    "id": 532,
+    "name": "CedarLLM",
+    "slug": "cedarllm",
+    "category": "IaaS",
+    "website": "https://cedarllm.com",
+    "api_base_url": "https://api.cedarllm.com/v1",
+    "popular_models": [
+      "qwen3.8-27b"
+    ],
+    "env_variable": "CEDARLLM_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://cedarllm.com/docs"
+  },
+  {
+    "id": 533,
+    "name": "cheapaimodel",
+    "slug": "cheapaimodel",
+    "category": "Gateway",
+    "website": "https://cheapaimodel.ai",
+    "api_base_url": "https://api.cheapaimodel.ai/v1",
+    "popular_models": [
+      "glm-5.3",
+      "deepseek-v4-1-flash",
+      "grok-4.7",
+      "kimi-k3"
+    ],
+    "env_variable": "CHEAPAIMODEL_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://cheapaimodel.ai/docs"
+  },
+  {
+    "id": 534,
+    "name": "CheapestToken",
+    "slug": "cheapest-token",
+    "category": "Gateway",
+    "website": "https://cheapest-token.com",
+    "api_base_url": "https://api.cheapest-token.com/v1",
+    "popular_models": [
+      "gpt-6-luna",
+      "qwen3.8-max",
+      "gpt-5.5",
+      "deepseek-v4-pro-0813"
+    ],
+    "env_variable": "CHEAPEST_TOKEN_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://cheapest-token.com/docs/opencode"
+  },
+  {
+    "id": 535,
+    "name": "cheapllm.shop",
+    "slug": "cheapllm",
+    "category": "IaaS",
+    "website": "https://cheapllm.shop",
+    "api_base_url": "https://cheapllm.shop/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "CHEAPLLM_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://cheapllm.shop/docs"
+  },
+  {
+    "id": 536,
+    "name": "Cirrascale AI Inference Suite",
+    "slug": "cirrascale",
+    "aliases": [
+      "qualcomm-ai-inference-suite"
+    ],
+    "category": "IaaS",
+    "website": "https://www.cirrascale.com",
+    "api_base_url": "https://aisuite.cirrascale.com/apis/v2",
+    "popular_models": [
+      "Llama-3.1-8B"
+    ],
+    "env_variable": "CIRRASCALE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Qualcomm AI Inference Suite hosted by Cirrascale; OpenAI-style chat at /apis/v2/chat."
+  },
+  {
+    "id": 537,
+    "name": "CloseAI",
+    "slug": "closeai",
+    "category": "Aggregator",
+    "website": "https://www.closeai-asia.com",
+    "api_base_url": "https://api.openai-proxy.org/v1",
+    "popular_models": [
+      "gpt-4o"
+    ],
+    "env_variable": "CLOSEAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Asia-focused enterprise relay for OpenAI/Anthropic/Google models. Docs: https://doc.closeai-asia.com"
+  },
+  {
+    "id": 538,
+    "name": "Concentrate",
+    "slug": "concentrate",
+    "category": "Gateway",
+    "website": "https://concentrate.ai",
+    "api_base_url": "https://api.concentrate.ai/v1",
+    "popular_models": [
+      "gpt-oss-safeguard-20b",
+      "grok-4.5",
+      "qwen3.7-plus",
+      "qwen3-30b"
+    ],
+    "env_variable": "CONCENTRATE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Unified API for many model vendors. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://concentrate.ai/docs"
+  },
+  {
+    "id": 539,
+    "name": "Confidential AI",
+    "slug": "confidential-ai",
+    "category": "IaaS",
+    "website": "https://confidential.ai",
+    "api_base_url": "https://api.confidential.ai/v1",
+    "popular_models": [
+      "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "env_variable": "CONFIDENTIAL_API_KEY",
+    "openai_compatible": true,
+    "notes": "Confidential-computing (TEE) inference. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://confidential.ai/docs/inference-api/get-started"
+  },
+  {
+    "id": 540,
+    "name": "Contextual AI",
+    "slug": "contextual-ai",
+    "category": "Specialized",
+    "website": "https://contextual.ai",
+    "api_base_url": "https://api.contextual.ai/v1",
+    "popular_models": [
+      "ctxl-rerank-v1-instruct",
+      "v1"
+    ],
+    "env_variable": "CONTEXTUAL_API_KEY",
+    "openai_compatible": false,
+    "notes": "Enterprise RAG platform; component APIs for rerank, grounded generation (GLM), parse. Docs: https://docs.contextual.ai"
+  },
+  {
+    "id": 541,
+    "name": "Core42 Compass",
+    "slug": "core42",
+    "aliases": [
+      "compass",
+      "g42"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://www.core42.ai/compass",
+    "api_base_url": "https://api.core42.ai/v1",
+    "popular_models": [
+      "gpt-5.5",
+      "gpt-4.1",
+      "gpt-oss-120b-core42",
+      "k2-think-core42"
+    ],
+    "env_variable": "CORE42_API_KEY",
+    "openai_compatible": true,
+    "notes": "G42 / Core42 (UAE) Compass sovereign model API; also Azure-style deployments path. Docs: https://www.core42.ai/compass/documentation/compass-api-reference"
+  },
+  {
+    "id": 542,
+    "name": "D-ID",
+    "slug": "d-id",
+    "aliases": [
+      "did"
+    ],
+    "category": "Image / Video",
+    "website": "https://www.d-id.com",
+    "api_base_url": "https://api.d-id.com",
+    "env_variable": "DID_API_KEY",
+    "openai_compatible": false,
+    "notes": "Talking-head avatar video and real-time agents API. Docs: https://docs.d-id.com"
+  },
+  {
+    "id": 543,
+    "name": "DaoXE",
+    "slug": "daoxe",
+    "category": "Gateway",
+    "website": "https://daoxe.com",
+    "api_base_url": "https://daoxe.com/v1",
+    "popular_models": [
+      "grok-4.5",
+      "gpt-5.5",
+      "claude-sonnet-4-6",
+      "kimi-k2.5"
+    ],
+    "env_variable": "DAOXE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://daoxe.com/pricing"
+  },
+  {
+    "id": 544,
+    "name": "Decart",
+    "slug": "decart",
+    "category": "Image / Video",
+    "website": "https://decart.ai",
+    "api_base_url": "https://api.decart.ai/v1",
+    "popular_models": [
+      "lucy-pro-t2v"
+    ],
+    "env_variable": "DECART_API_KEY",
+    "openai_compatible": false,
+    "notes": "Real-time and async video generation/editing (Lucy models); header X-API-KEY. Docs: https://docs.platform.decart.ai"
+  },
+  {
+    "id": 545,
+    "name": "Deka LLM (Cloudeka)",
+    "slug": "dekallm",
+    "aliases": [
+      "cloudeka",
+      "deka-llm"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://www.cloudeka.id/products/deka-llm/",
+    "api_base_url": "https://dekallm.cloudeka.ai/v1",
+    "popular_models": [
+      "meta/llama-4-maverick-instruct"
+    ],
+    "env_variable": "DEKA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Indonesian sovereign LLM API from Lintasarta Cloudeka. Docs: https://docs.cloudeka.ai/guide-for-individual/bahasa/deka-llm/panduan-cepat-api"
+  },
+  {
+    "id": 546,
+    "name": "Diffbot LLM",
+    "slug": "diffbot",
+    "category": "Specialized",
+    "website": "https://www.diffbot.com",
+    "api_base_url": "https://llm.diffbot.com/rag/v1",
+    "popular_models": [
+      "gpt-3.5",
+      "gpt-4",
+      "diffbot-tiny",
+      "diffbot-small"
+    ],
+    "env_variable": "DIFFBOT_API_TOKEN",
+    "openai_compatible": true,
+    "notes": "Knowledge-graph and web-grounded LLM with citations, OpenAI-compatible. Docs: https://docs.diffbot.com/reference/diffbot-llm"
+  },
+  {
+    "id": 547,
+    "name": "DMXAPI",
+    "slug": "dmxapi",
+    "category": "Aggregator",
+    "website": "https://www.dmxapi.cn",
+    "api_base_url": "https://www.dmxapi.cn/v1",
+    "popular_models": [
+      "gpt-5-mini"
+    ],
+    "env_variable": "DMXAPI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Chinese multi-vendor relay, OpenAI-compatible plus native vendor SDK paths. Docs: https://doc.dmxapi.cn/baseurl.html"
+  },
+  {
+    "id": 548,
+    "name": "DotHoosh",
+    "slug": "dothoosh",
+    "category": "Gateway",
+    "website": "https://gateway.dothoosh.com",
+    "api_base_url": "https://gateway.dothoosh.com/v1",
+    "popular_models": [
+      "gpt-6-luna",
+      "gemini-3.5-flash-lite",
+      "gemini-3.8-flash",
+      "kimi-k3.1-pro"
+    ],
+    "env_variable": "DOTHOOSH_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://gateway.dothoosh.com/docs"
+  },
+  {
+    "id": 549,
+    "name": "Doubleword",
+    "slug": "doubleword",
+    "category": "IaaS",
+    "website": "https://doubleword.ai",
+    "api_base_url": "https://api.doubleword.ai/v1",
+    "popular_models": [
+      "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "deepseek-ai/DeepSeek-V4.1-Flash"
+    ],
+    "env_variable": "DOUBLEWORD_API_KEY",
+    "openai_compatible": true,
+    "notes": "Batch/async-friendly inference API. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.doubleword.ai/inference-api/models"
+  },
+  {
+    "id": 550,
+    "name": "Echo",
+    "slug": "echo",
+    "category": "Specialized",
+    "website": "https://tracerml.ai",
+    "api_base_url": "https://echo.tracerml.ai/v1",
+    "popular_models": [
+      "echo"
+    ],
+    "env_variable": "ECHO_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://app.tracerml.ai/docs"
+  },
+  {
+    "id": 551,
+    "name": "engy",
+    "slug": "engy",
+    "category": "Gateway",
+    "website": "https://engy.ai",
+    "api_base_url": "https://api.engy.ai/v1",
+    "popular_models": [
+      "qwen3.8-27b",
+      "glm-5.3",
+      "kimi-k3.1-pro",
+      "qwen3.6-35b-a3b"
+    ],
+    "env_variable": "ENGY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://engy.ai/pricing"
+  },
+  {
+    "id": 552,
+    "name": "Entrim",
+    "slug": "entrim",
+    "category": "IaaS",
+    "website": "https://entrim.ai",
+    "api_base_url": "https://api.entrim.ai/v1",
+    "popular_models": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "zai-org/GLM-5.3",
+      "zai-org/GLM-5.3-Flash",
+      "Qwen/Qwen3.8-27B"
+    ],
+    "env_variable": "ENTRIM_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.entrim.ai/model-api/"
+  },
+  {
+    "id": 553,
+    "name": "exo",
+    "slug": "exo",
+    "aliases": [
+      "exo-labs"
+    ],
+    "category": "Local",
+    "website": "https://github.com/exo-explore/exo",
+    "api_base_url": "http://localhost:52415/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Run models across a cluster of home devices; ChatGPT-compatible API on port 52415."
+  },
+  {
+    "id": 554,
+    "name": "Ezkielyna",
+    "slug": "ezkielyna",
+    "category": "Gateway",
+    "website": "https://ezkielyna.store",
+    "api_base_url": "https://api.ezkielyna.store/v1",
+    "popular_models": [
+      "glm-5.3",
+      "deepseek-v4.1-flash",
+      "step-5-preview",
+      "deepseek-v4-pro"
+    ],
+    "env_variable": "EZKIELYNA_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ezkielyna.store/models"
+  },
+  {
+    "id": 555,
+    "name": "FastChat",
+    "slug": "fastchat",
+    "category": "Local",
+    "website": "https://github.com/lm-sys/FastChat",
+    "api_base_url": "http://localhost:8000/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "LMSYS FastChat OpenAI-compatible API server (fastchat.serve.openai_api_server)."
+  },
+  {
+    "id": 556,
+    "name": "50X",
+    "slug": "fiftyx",
+    "category": "IaaS",
+    "website": "https://ai.50x.energy",
+    "api_base_url": "https://api.ai.50x.energy/v1",
+    "popular_models": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    ],
+    "env_variable": "FIFTYX_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://ai.50x.energy/docs"
+  },
+  {
+    "id": 557,
+    "name": "Fortytwo",
+    "slug": "fortytwo",
+    "category": "IaaS",
+    "website": "https://fortytwo.network",
+    "api_base_url": "https://api.fortytwo.network/v1",
+    "popular_models": [
+      "nvidia/nemotron-3.5-super-vl",
+      "qwen/qwen3.8-27b"
+    ],
+    "env_variable": "FORTYTWO_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.fortytwo.network/docs/models"
+  },
+  {
+    "id": 558,
+    "name": "Foundry Local",
+    "slug": "foundry-local",
+    "category": "Local",
+    "website": "https://foundrylocal.ai",
+    "api_base_url": "http://localhost:5273/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Microsoft on-device model runtime with OpenAI-compatible API; port is assigned dynamically (`foundry service status`). Docs: https://learn.microsoft.com/azure/ai-foundry/foundry-local/"
+  },
+  {
+    "id": 559,
+    "name": "FPT AI Marketplace",
+    "slug": "fpt-ai",
+    "aliases": [
+      "fpt-cloud",
+      "fpt-ai-factory"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://marketplace.fptcloud.com",
+    "api_base_url": "https://mkp-api.fptcloud.com/v1",
+    "popular_models": [
+      "DeepSeek-V4-Flash",
+      "DeepSeek-V4.1-Flash",
+      "Qwen3.6-27B",
+      "FPT.AI-VITs"
+    ],
+    "env_variable": "FPT_API_KEY",
+    "openai_compatible": true,
+    "notes": "FPT Smart Cloud (Vietnam) AI marketplace; LLMs plus Vietnamese TTS/ASR."
+  },
+  {
+    "id": 560,
+    "name": "Gisoo",
+    "slug": "gisoo",
+    "category": "Gateway",
+    "website": "https://gisoo.pro",
+    "api_base_url": "https://gisoo.pro/api/v1",
+    "popular_models": [
+      "gemini-3.5-flash-lite",
+      "gpt-4.1",
+      "gemini-3.8-flash",
+      "gpt-6-astra"
+    ],
+    "env_variable": "GISOO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://gisoo.pro/docs/models"
+  },
+  {
+    "id": 561,
+    "name": "Glama Gateway",
+    "slug": "glama",
+    "category": "Gateway",
+    "website": "https://glama.ai",
+    "api_base_url": "https://glama.ai/api/gateway/openai/v1",
+    "popular_models": [
+      "stepfun/step-5",
+      "inclusionai/lingsante-3.1-air-vl",
+      "inclusionai/ling-3.2-air",
+      "upstage/solar-mini-4-5"
+    ],
+    "env_variable": "GLAMA_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible gateway with observability across many vendors."
+  },
+  {
+    "id": 562,
+    "name": "GPUStack",
+    "slug": "gpustack",
+    "category": "Local",
+    "website": "https://gpustack.ai",
+    "api_base_url": "http://localhost/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Self-hosted GPU cluster manager serving models over an OpenAI-compatible API (key from the GPUStack UI). Docs: https://docs.gpustack.ai"
+  },
+  {
+    "id": 563,
+    "name": "GraphN",
+    "slug": "graphn",
+    "category": "IaaS",
+    "website": "https://graphn.ai",
+    "api_base_url": "https://model.graphn.ai/v1",
+    "popular_models": [
+      "qwen3.8-27b",
+      "glm-5.3",
+      "qwen3-80b",
+      "deepseek-v4.1-flash"
+    ],
+    "env_variable": "GRAPHN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://graphn.ai/docs/getting-started"
+  },
+  {
+    "id": 564,
+    "name": "Hedra",
+    "slug": "hedra",
+    "category": "Image / Video",
+    "website": "https://www.hedra.com",
+    "api_base_url": "https://api.hedra.com/v3",
+    "popular_models": [
+      "hedra-character-3"
+    ],
+    "env_variable": "HEDRA_API_KEY",
+    "openai_compatible": false,
+    "notes": "Character/avatar video generation API. Docs: https://www.hedra.com/docs"
+  },
+  {
+    "id": 565,
+    "name": "HeyGen",
+    "slug": "heygen",
+    "category": "Image / Video",
+    "website": "https://www.heygen.com",
+    "api_base_url": "https://api.heygen.com/v3",
+    "popular_models": [
+      "avatar_iv"
+    ],
+    "env_variable": "HEYGEN_API_KEY",
+    "openai_compatible": false,
+    "notes": "Avatar video generation API (Avatar IV engine). Docs: https://developers.heygen.com"
+  },
+  {
+    "id": 566,
+    "name": "Hopper",
+    "slug": "hopper",
+    "category": "Specialized",
+    "website": "https://withhopper.com",
+    "api_base_url": "https://api.withhopper.com/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-1017-abliterated",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "HOPPER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Includes abliterated models. Specialized model API. Docs: https://withhopper.com/agents/deepseek-v4.1-flash-1017"
+  },
+  {
+    "id": 567,
+    "name": "Hostinger Router",
+    "slug": "hostinger-router",
+    "category": "Gateway",
+    "website": "https://hostinger.com",
+    "api_base_url": "https://router.hostinger.com/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "claude-haiku-4.5",
+      "deepseek-v4.1-flash",
+      "claude-sonnet-4.6"
+    ],
+    "env_variable": "HOSTINGER_ROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Hostinger AI Router. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.hostinger.com/ai-router"
+  },
+  {
+    "id": 568,
+    "name": "HPC-AI",
+    "slug": "hpc-ai",
+    "category": "IaaS",
+    "website": "https://hpc-ai.com",
+    "api_base_url": "https://api.hpc-ai.com/inference/v1",
+    "popular_models": [
+      "openai/gpt-5.5",
+      "zai-org/glm-5.2",
+      "anthropic/claude-opus-4.7",
+      "deepseek/deepseek-v4-flash"
+    ],
+    "env_variable": "HPC_AI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.hpc-ai.com/doc/docs/quickstart/"
+  },
+  {
+    "id": 569,
+    "name": "Huawei Cloud MAAS",
+    "slug": "huawei-maas",
+    "aliases": [
+      "huawei-cloud",
+      "modelarts-maas"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://support.huaweicloud.com",
+    "api_base_url": "https://api.modelarts-maas.com/openai/v1",
+    "popular_models": [
+      "openpangu-2.0-flash",
+      "glm-5.1",
+      "deepseek-v4-flash",
+      "glm-5.3"
+    ],
+    "env_variable": "MAAS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Huawei Cloud ModelArts MaaS (OpenAI-compatible); serves openPangu and open models. Regional cloud model-as-a-service endpoint. Docs: https://support.huaweicloud.com/model-call-maas/model-call-021.html"
+  },
+  {
+    "id": 570,
+    "name": "Hubris",
+    "slug": "hubris",
+    "category": "Gateway",
+    "website": "https://hubris.pro",
+    "api_base_url": "https://api.hubris.pw/v1",
+    "popular_models": [
+      "anthropic/claude-opus-5",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-opus-4.7",
+      "anthropic/claude-opus-5.5"
+    ],
+    "env_variable": "HUBRIS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://hubris.pro/models"
+  },
+  {
+    "id": 571,
+    "name": "HUMAIN",
+    "slug": "humain",
+    "category": "Frontier",
+    "website": "https://www.humain.com",
+    "api_base_url": "https://api.node.humainaic.com/v1",
+    "popular_models": [
+      "humain-m3-preview",
+      "humain-m3-research-preview"
+    ],
+    "env_variable": "HUMAIN_API_KEY",
+    "openai_compatible": true,
+    "notes": "HUMAIN (Saudi Arabia) first-party models. First-party model API. Docs: https://platform.node.humain.com"
+  },
+  {
+    "id": 572,
+    "name": "ImageRouter",
+    "slug": "imagerouter",
+    "category": "Image / Video",
+    "website": "https://imagerouter.io",
+    "api_base_url": "https://api.imagerouter.io/v1/openai",
+    "popular_models": [
+      "black-forest-labs/FLUX-1.1-pro",
+      "black-forest-labs/FLUX-1-schnell",
+      "black-forest-labs/FLUX-1-schnell:free",
+      "black-forest-labs/FLUX-1-dev"
+    ],
+    "env_variable": "IMAGEROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Router for image/video generation models with an OpenAI images-compatible endpoint (/images/generations). Docs: https://docs.imagerouter.io"
+  },
+  {
+    "id": 573,
+    "name": "Impossibl",
+    "slug": "impossibl",
+    "category": "Gateway",
+    "website": "https://impossibl.com",
+    "api_base_url": "https://api.impossibl.com/v1",
+    "popular_models": [
+      "openai/gpt-5-codex",
+      "openai/gpt-5.4-mini",
+      "openai/gpt-4.1-mini",
+      "openai/gpt-5.2-codex"
+    ],
+    "env_variable": "IMPOSSIBL_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://impossibl.com/docs/models"
+  },
+  {
+    "id": 574,
+    "name": "Infer by Flow7",
+    "slug": "infer",
+    "category": "Gateway",
+    "website": "https://infer.flow7.org",
+    "api_base_url": "https://infer.flow7.org/v1",
+    "popular_models": [
+      "infer/claude-fable-5-1:low-cost",
+      "infer/gpt-6.1-sol:low-cost",
+      "infer/gpt-5.6-sol:official",
+      "infer/claude-sonnet-5-5:low-cost"
+    ],
+    "env_variable": "INFER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://infer.flow7.org/opencode"
+  },
+  {
+    "id": 575,
+    "name": "InferAll",
+    "slug": "inferall",
+    "category": "IaaS",
+    "website": "https://inferall.ai",
+    "api_base_url": "https://api.inferall.ai/v1",
+    "popular_models": [
+      "nvidia/nemotron-3-ultra-550b-a55b",
+      "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "z-ai/glm-5.3-flash"
+    ],
+    "env_variable": "INFERALL_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://inferall.ai/docs"
+  },
+  {
+    "id": 576,
+    "name": "Inference Cooperative",
+    "slug": "inference-coop",
+    "category": "Gateway",
+    "website": "https://inference.coop",
+    "api_base_url": "https://gateway.inference.coop/v1",
+    "popular_models": [
+      "tinfoil/glm-5.3",
+      "tinfoil/deepseek-v4-1-flash",
+      "tinfoil/gpt-oss-120b",
+      "regolo/qwen3.5-122b"
+    ],
+    "env_variable": "INFERENCE_COOP_API_KEY",
+    "openai_compatible": true,
+    "notes": "Cooperative gateway over EU/privacy providers (Tinfoil, Regolo, ...). OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://inference.coop"
+  },
+  {
+    "id": 577,
+    "name": "Inference APIs",
+    "slug": "inferenceapis",
+    "category": "IaaS",
+    "website": "https://inferenceapis.com",
+    "api_base_url": "https://api.inferenceapis.com/v1",
+    "popular_models": [
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "openai/gpt-oss-20b",
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4-Flash"
+    ],
+    "env_variable": "INFERENCEAPIS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://inferenceapis.com/models"
+  },
+  {
+    "id": 578,
+    "name": "Inferris",
+    "slug": "inferris",
+    "category": "Gateway",
+    "website": "https://inferris.ai",
+    "api_base_url": "https://api.inferris.ai/v1",
+    "popular_models": [
+      "glm-5.3",
+      "kimi-k3.1-pro",
+      "kimi-k3",
+      "glm-5.3-flash"
+    ],
+    "env_variable": "INFERRIS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://inferris.ai/developers.md"
+  },
+  {
+    "id": 579,
+    "name": "Infersia",
+    "slug": "infersia",
+    "category": "Gateway",
+    "website": "https://infersia.com",
+    "api_base_url": "https://api.infersia.com/v1",
+    "popular_models": [
+      "reflection/beam-1.0-501b-a23b",
+      "tencent/hy4-preview",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "minimax/minimax-m3.1-flash"
+    ],
+    "env_variable": "INFERSIA_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://infersia.com/models"
+  },
+  {
+    "id": 580,
+    "name": "Infini-AI GenStudio",
+    "slug": "infini-ai",
+    "aliases": [
+      "infinigence",
+      "genstudio"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://cloud.infini-ai.com",
+    "api_base_url": "https://cloud.infini-ai.com/maas/v1",
+    "popular_models": [
+      "kimi-k2.6"
+    ],
+    "env_variable": "INFINI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Infinigence (无问芯穹) GenStudio MaaS, China. List models at GET /maas/v1/models. Docs: https://docs.infini-ai.com/gen-studio/api/get-started/"
+  },
+  {
+    "id": 581,
+    "name": "Infinity",
+    "slug": "infinity-emb",
+    "aliases": [
+      "infinity"
+    ],
+    "category": "Local",
+    "website": "https://github.com/michaelfeil/infinity",
+    "api_base_url": "http://localhost:7997",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "High-throughput embeddings/rerank server with OpenAI-compatible /embeddings (default port 7997)."
+  },
+  {
+    "id": 582,
+    "name": "Isoquant",
+    "slug": "isoquant",
+    "category": "IaaS",
+    "website": "https://isoquant.ai",
+    "api_base_url": "https://api.isoquant.ai/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-1017-fast",
+      "glm-5.3-flash"
+    ],
+    "env_variable": "ISOQUANT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://isoquant.ai/docs"
+  },
+  {
+    "id": 583,
+    "name": "JoinGonka",
+    "slug": "joingonka",
+    "category": "IaaS",
+    "website": "https://gate.joingonka.ai",
+    "api_base_url": "https://gate.joingonka.ai/v1",
+    "popular_models": [
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "zai-org/GLM-5.3-Flash",
+      "MiniMaxAI/MiniMax-M2.7"
+    ],
+    "env_variable": "JOINGONKA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://gate.joingonka.ai/docs/models"
+  },
+  {
+    "id": 584,
+    "name": "JZSTOKEN",
+    "slug": "jzstoken",
+    "category": "Gateway",
+    "website": "https://jzstoken.com",
+    "api_base_url": "https://jzstoken.com/api/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "claude-sonnet-5.5",
+      "qwen3.8-max",
+      "gpt-5.5"
+    ],
+    "env_variable": "JZSTOKEN_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://jzstoken.com"
+  },
+  {
+    "id": 585,
+    "name": "Kagi API",
+    "slug": "kagi",
+    "aliases": [
+      "kagi-search"
+    ],
+    "category": "Search",
+    "website": "https://kagi.com",
+    "api_base_url": "https://kagi.com/api/v0",
+    "env_variable": "KAGI_API_KEY",
+    "openai_compatible": false,
+    "notes": "Kagi Search, FastGPT and Universal Summarizer APIs. Docs: https://help.kagi.com/kagi/api/search.html"
+  },
+  {
+    "id": 586,
+    "name": "Keln",
+    "slug": "keln",
+    "category": "IaaS",
+    "website": "https://keln.ai",
+    "api_base_url": "https://api.keln.ai/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "nvidia/nemotron-3-ultra-550b-a55b",
+      "deepseek-ai/deepseek-v4-pro-0813",
+      "deepseek-ai/deepseek-v4.1-flash"
+    ],
+    "env_variable": "KELN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.keln.ai/models-pricing/"
+  },
+  {
+    "id": 587,
+    "name": "Kitani",
+    "slug": "kitani",
+    "category": "IaaS",
+    "website": "https://kitani.ai",
+    "api_base_url": "https://api.kitani.ai/v1",
+    "popular_models": [
+      "meta-llama/llama-3.1-8b-instruct",
+      "deepseek/deepseek-v4-pro-0813",
+      "deepseek/deepseek-v4.1-flash-1017-thinking",
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "KITANI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://kitani.ai/docs"
+  },
+  {
+    "id": 588,
+    "name": "Klavo AI",
+    "slug": "klavo",
+    "category": "Gateway",
+    "website": "https://ai.klavo.ru",
+    "api_base_url": "https://api.klavo.ru/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "deepseek/deepseek-v4.1-flash",
+      "deepseek/deepseek-v4-flash-0731",
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "KLAVO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ai.klavo.ru/docs"
+  },
+  {
+    "id": 589,
+    "name": "Kling AI",
+    "slug": "kling",
+    "aliases": [
+      "klingai",
+      "kling-ai"
+    ],
+    "category": "Image / Video",
+    "website": "https://klingai.com",
+    "api_base_url": "https://api-singapore.klingai.com/v1",
+    "popular_models": [
+      "kling-v3",
+      "kling-v2-6",
+      "kling-v2-5-turbo",
+      "kling-v2-1-master"
+    ],
+    "env_variable": "KLING_ACCESS_KEY",
+    "openai_compatible": false,
+    "notes": "Kuaishou Kling video/image generation API (JWT from access key + secret key). Docs: https://kling.ai/document-api"
+  },
+  {
+    "id": 590,
+    "name": "klokintegration.se",
+    "slug": "klokintegration",
+    "category": "Specialized",
+    "website": "https://klokintegration.se",
+    "api_base_url": "https://api-gw.klok.ipaas.se/proxy/kloker-key/v1",
+    "popular_models": [
+      "Kloker-Integration-Developer",
+      "Kloker-Integration-Architect",
+      "Kloker"
+    ],
+    "env_variable": "KLOKINTEGRATION_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://klokintegration.se/docs/ai-api"
+  },
+  {
+    "id": 591,
+    "name": "KoRouter",
+    "slug": "korouter",
+    "category": "Gateway",
+    "website": "https://korouter.ai",
+    "api_base_url": "https://korouter.ai/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "claude-opus-4-6",
+      "glm-5.3",
+      "gpt-6-astra"
+    ],
+    "env_variable": "KOROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://korouter.ai/docs"
+  },
+  {
+    "id": 592,
+    "name": "Kosmik Compute",
+    "slug": "kosmik",
+    "category": "IaaS",
+    "website": "https://koscompute.com",
+    "api_base_url": "https://api.koscompute.com/v1",
+    "popular_models": [
+      "qwen/qwen3.8-27b"
+    ],
+    "env_variable": "KOSMIK_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://api.koscompute.com/docs/"
+  },
+  {
+    "id": 593,
+    "name": "Krea",
+    "slug": "krea",
+    "category": "Image / Video",
+    "website": "https://www.krea.ai",
+    "api_base_url": "https://api.krea.ai",
+    "popular_models": [
+      "krea/krea-3"
+    ],
+    "env_variable": "KREA_API_KEY",
+    "openai_compatible": false,
+    "notes": "Image/video generation API, POST /generate/image/{provider}/{model}. Docs: https://www.krea.ai/docs/developers/introduction"
+  },
+  {
+    "id": 594,
+    "name": "KT Token Factory",
+    "slug": "kt-token-factory",
+    "aliases": [
+      "kt"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://tokenfactory.kt.com",
+    "api_base_url": "https://api.tokenfactory.kt.com/v1",
+    "popular_models": [
+      "kt/midm-k-3.0-pro"
+    ],
+    "env_variable": "KT_TOKEN_FACTORY_API_KEY",
+    "openai_compatible": true,
+    "notes": "KT (Korea Telecom) model API, OpenAI-compatible. Docs: https://tokenfactory.kt.com/docs"
+  },
+  {
+    "id": 595,
+    "name": "KUAE Cloud Coding Plan",
+    "slug": "kuae-cloud-coding-plan",
+    "category": "Sovereign / Cloud",
+    "website": "https://mthreads.com",
+    "api_base_url": "https://coding-plan-endpoint.kuaecloud.net/v1",
+    "popular_models": [
+      "GLM-4.7"
+    ],
+    "env_variable": "KUAE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Moore Threads KUAE Cloud coding plan. Regional cloud model-as-a-service endpoint. Docs: https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/"
+  },
+  {
+    "id": 596,
+    "name": "Kunavo",
+    "slug": "kunavo",
+    "category": "Gateway",
+    "website": "https://kunavo.com",
+    "api_base_url": "https://api.kunavo.com/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-5-5",
+      "gpt-6-luna",
+      "claude-sonnet-4-6"
+    ],
+    "env_variable": "KUNAVO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://kunavo.com/docs/quickstart"
+  },
+  {
+    "id": 597,
+    "name": "Langdock",
+    "slug": "langdock",
+    "category": "Sovereign / Cloud",
+    "website": "https://langdock.com",
+    "api_base_url": "https://api.langdock.com/openai/eu/v1",
+    "popular_models": [
+      "gpt-5-mini"
+    ],
+    "env_variable": "LANGDOCK_API_KEY",
+    "openai_compatible": true,
+    "notes": "EU workspace platform with OpenAI/Anthropic/Google/Mistral-compatible completion APIs; regions eu, us, global, ch (swap the path segment). Models depend on the workspace (GET /models). Docs: https://docs.langdock.com/en/developer/completion-api/openai"
+  },
+  {
+    "id": 598,
+    "name": "Lanyun MaaS",
+    "slug": "lanyun",
+    "aliases": [
+      "lanyun-maas"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://maas.lanyun.net",
+    "api_base_url": "https://maas-api.lanyun.net/v1",
+    "popular_models": [
+      "automodel",
+      "kimi-k3.1-pro",
+      "kimi-k3",
+      "kimi-k2.7-code"
+    ],
+    "env_variable": "LANYUN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Lanyun (蓝耘) China GPU cloud MaaS, OpenAI-compatible."
+  },
+  {
+    "id": 599,
+    "name": "Lemonfox.ai",
+    "slug": "lemonfox",
+    "category": "Audio",
+    "website": "https://www.lemonfox.ai",
+    "api_base_url": "https://api.lemonfox.ai/v1",
+    "popular_models": [
+      "deepseek-v4-flash",
+      "mimo-v2.5-pro"
+    ],
+    "env_variable": "LEMONFOX_API_KEY",
+    "openai_compatible": true,
+    "notes": "Cheap OpenAI-compatible Whisper STT, TTS and open LLM chat. Docs: https://www.lemonfox.ai/apis/chat"
+  },
+  {
+    "id": 600,
+    "name": "LithosAI",
+    "slug": "lithosai",
+    "category": "IaaS",
+    "website": "https://lithosai.com",
+    "api_base_url": "https://api.lithosai.cloud/v1",
+    "popular_models": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-fast",
+      "deepseek-ai/DeepSeek-V4.1-Flash",
+      "deepseek-ai/DeepSeek-V4.1-Flash-ultra"
+    ],
+    "env_variable": "LITHOSAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.lithosai.com"
+  },
+  {
+    "id": 601,
+    "name": "Llama Stack",
+    "slug": "llama-stack",
+    "category": "Local",
+    "website": "https://github.com/llamastack/llama-stack",
+    "api_base_url": "http://localhost:8321/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Meta Llama Stack server; OpenAI-compatible endpoints (default port 8321)."
+  },
+  {
+    "id": 602,
+    "name": "LlamaEdge",
+    "slug": "llamaedge",
+    "category": "Local",
+    "website": "https://llamaedge.com",
+    "api_base_url": "http://localhost:8080/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "WasmEdge-based portable LLM API server, OpenAI-compatible."
+  },
+  {
+    "id": 603,
+    "name": "LMNT",
+    "slug": "lmnt",
+    "category": "Audio",
+    "website": "https://lmnt.com",
+    "api_base_url": "https://api.lmnt.com/v1",
+    "popular_models": [
+      "blizzard"
+    ],
+    "env_variable": "LMNT_API_KEY",
+    "openai_compatible": false,
+    "notes": "Low-latency TTS and voice cloning. Docs: https://docs.lmnt.com"
+  },
+  {
+    "id": 604,
+    "name": "Logits",
+    "slug": "logits",
+    "category": "IaaS",
+    "website": "https://logits.com",
+    "api_base_url": "https://api.logits.com/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4.1-flash",
+      "moonshotai/kimi-k3.1-pro"
+    ],
+    "env_variable": "LOGITS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://logits.com/docs"
+  },
+  {
+    "id": 605,
+    "name": "LowRouter",
+    "slug": "lowrouter",
+    "category": "Gateway",
+    "website": "https://lowrouter.ai",
+    "api_base_url": "https://api.lowrouter.ai/v1",
+    "popular_models": [
+      "auto/openai/gpt-oss-safeguard-20b",
+      "auto/openai/gpt-5.4-mini",
+      "auto/openai/gpt-4.1-mini",
+      "auto/openai/gpt-6-luna"
+    ],
+    "env_variable": "LOWROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://lowrouter.ai/docs/models/available"
+  },
+  {
+    "id": 606,
+    "name": "LTX API",
+    "slug": "ltx",
+    "aliases": [
+      "ltx-video",
+      "lightricks"
+    ],
+    "category": "Image / Video",
+    "website": "https://ltx.io",
+    "api_base_url": "https://api.ltx.io/v2",
+    "popular_models": [
+      "ltx-2-5-pro",
+      "ltx-2-5-fast",
+      "ltx-2-3-pro",
+      "ltx-2-3-fast"
+    ],
+    "env_variable": "LTX_API_KEY",
+    "openai_compatible": false,
+    "notes": "Lightricks LTX video generation API (v1 retired). Docs: https://docs.ltx.io"
+  },
+  {
+    "id": 607,
+    "name": "LucidQuery",
+    "slug": "lucidquery",
+    "category": "Frontier",
+    "website": "https://lucidquery.com",
+    "api_base_url": "https://api.lucidquery.com/v1",
+    "popular_models": [
+      "lucidquery-agi-01-swift",
+      "lucidquery-agi-01-frontier",
+      "lucidnova-rf1-100b",
+      "lucidquery-nexus-coder"
+    ],
+    "env_variable": "LUCIDQUERY_API_KEY",
+    "openai_compatible": true,
+    "notes": "First-party model API. Docs: https://lucidquery.com/docs"
+  },
+  {
+    "id": 608,
+    "name": "Mallard AI",
+    "slug": "mallard",
+    "category": "IaaS",
+    "website": "https://mallardai.co.uk",
+    "api_base_url": "https://api.mallardai.co.uk/v1",
+    "popular_models": [
+      "qwen/qwen3.6-35b-a3b"
+    ],
+    "env_variable": "MALLARD_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://mallardai.co.uk/docs/"
+  },
+  {
+    "id": 609,
+    "name": "Mammouth AI",
+    "slug": "mammouth",
+    "aliases": [
+      "mammouth-ai"
+    ],
+    "category": "Aggregator",
+    "website": "https://mammouth.ai",
+    "api_base_url": "https://api.mammouth.ai/v1",
+    "popular_models": [
+      "mammouth-recommended",
+      "gpt-6-luna",
+      "claude-sonnet-5-5",
+      "glm-5.3"
+    ],
+    "env_variable": "MAMMOUTH_API_KEY",
+    "openai_compatible": true,
+    "notes": "EU (France) multi-model subscription with an OpenAI-compatible API; public catalog at https://api.mammouth.ai/public/models. Docs: https://info.mammouth.ai/docs/api-quick-start/"
+  },
+  {
+    "id": 610,
+    "name": "Melious",
+    "slug": "melious",
+    "category": "IaaS",
+    "website": "https://melious.ai",
+    "api_base_url": "https://api.melious.ai/v1",
+    "popular_models": [
+      "glm-5.3",
+      "deepseek-v4.1-flash",
+      "deepseek-v4-flash-0731",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "env_variable": "MELIOUS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://melious.ai/docs/reference/models"
+  },
+  {
+    "id": 611,
+    "name": "meraGPT",
+    "slug": "meragpt",
+    "category": "Specialized",
+    "website": "https://meragpt.com",
+    "api_base_url": "https://meragpt.com/v1",
+    "popular_models": [
+      "restyler-1"
+    ],
+    "env_variable": "MERAGPT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://meragpt.com/docs/models"
+  },
+  {
+    "id": 612,
+    "name": "Meshy",
+    "slug": "meshy",
+    "category": "Image / Video",
+    "website": "https://www.meshy.ai",
+    "api_base_url": "https://api.meshy.ai/openapi/v2",
+    "popular_models": [
+      "meshy-6-lite"
+    ],
+    "env_variable": "MESHY_API_KEY",
+    "openai_compatible": false,
+    "notes": "Text/image-to-3D generation API. Docs: https://docs.meshy.ai/en/api"
+  },
+  {
+    "id": 613,
+    "name": "mistral.rs",
+    "slug": "mistral-rs",
+    "aliases": [
+      "mistralrs"
+    ],
+    "category": "Local",
+    "website": "https://github.com/EricLBuehler/mistral.rs",
+    "api_base_url": "http://localhost:1234/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Rust inference engine with an OpenAI-compatible HTTP server (port set via --port)."
+  },
+  {
+    "id": 614,
+    "name": "MLC LLM",
+    "slug": "mlc-llm",
+    "aliases": [
+      "mlc"
+    ],
+    "category": "Local",
+    "website": "https://llm.mlc.ai",
+    "api_base_url": "http://127.0.0.1:8000/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "`mlc_llm serve` OpenAI-compatible server (default port 8000). Docs: https://llm.mlc.ai/docs/deploy/rest.html"
+  },
+  {
+    "id": 615,
+    "name": "Moark",
+    "slug": "moark",
+    "aliases": [
+      "gitee-ai",
+      "moark-ai"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://moark.com",
+    "api_base_url": "https://moark.com/v1",
+    "popular_models": [
+      "GLM-5.3",
+      "MiniMax-M2.7",
+      "DeepSeek-V4-Flash",
+      "deepseek-v4-flash-0731"
+    ],
+    "env_variable": "MOARK_API_KEY",
+    "openai_compatible": true,
+    "notes": "Moark (formerly Gitee AI / 模力方舟), Chinese MaaS from OSChina. Regional cloud model-as-a-service endpoint. Docs: https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90"
+  },
+  {
+    "id": 616,
+    "name": "Model Oracle AI",
+    "slug": "model-oracle-ai",
+    "category": "Gateway",
+    "website": "https://modeloracle.com",
+    "api_base_url": "https://api.modeloracle.com/api/v1",
+    "popular_models": [
+      "gpt-5.4-mini",
+      "gpt-4.1-mini",
+      "gpt-5.5",
+      "gpt-4.1"
+    ],
+    "env_variable": "MODEL_ORACLE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://modeloracle.com/setup/"
+  },
+  {
+    "id": 617,
+    "name": "Modelis",
+    "slug": "modelis",
+    "category": "Gateway",
+    "website": "https://modelishub.com",
+    "api_base_url": "https://modelishub.com/v1",
+    "popular_models": [
+      "gemini-2.5-pro",
+      "claude-sonnet-4-6",
+      "deepseek-v4-flash",
+      "gemini-2.5-flash"
+    ],
+    "env_variable": "MODELIS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://modelishub.com/pricing"
+  },
+  {
+    "id": 618,
+    "name": "ModelsLab",
+    "slug": "modelslab",
+    "aliases": [
+      "stablediffusionapi"
+    ],
+    "category": "Image / Video",
+    "website": "https://modelslab.com",
+    "api_base_url": "https://modelslab.com/api/v6",
+    "env_variable": "MODELSLAB_API_KEY",
+    "openai_compatible": false,
+    "notes": "Image, video, audio and LLM generation APIs (formerly Stable Diffusion API). Docs: https://docs.modelslab.com"
+  },
+  {
+    "id": 619,
+    "name": "Modular",
+    "slug": "modular",
+    "category": "IaaS",
+    "website": "https://modular.com",
+    "api_base_url": "https://api.modular.com/v1",
+    "popular_models": [
+      "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+      "zai-org/glm-5.3",
+      "meta-models/Muse-Glimmer-30B",
+      "MiniMaxAI/MiniMax-M3.1-Flash"
+    ],
+    "env_variable": "MODULAR_API_KEY",
+    "openai_compatible": true,
+    "notes": "Modular (MAX engine) hosted inference. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.modular.com/models"
+  },
+  {
+    "id": 620,
+    "name": "Moneo",
+    "slug": "moneo",
+    "category": "Gateway",
+    "website": "https://moneo.one",
+    "api_base_url": "https://api.moneo.one/v1",
+    "popular_models": [
+      "z-ai-glm-5-3-flash",
+      "qwen3-235b:web",
+      "kimi-k2.7-code:web",
+      "MiniMax-M2.7:web"
+    ],
+    "env_variable": "MONEO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://moneo.one/api.html"
+  },
+  {
+    "id": 621,
+    "name": "Moondream Cloud",
+    "slug": "moondream",
+    "category": "Specialized",
+    "website": "https://moondream.ai",
+    "api_base_url": "https://api.moondream.ai/v1",
+    "popular_models": [
+      "moondream3.1-9B-A2B"
+    ],
+    "env_variable": "MOONDREAM_API_KEY",
+    "openai_compatible": false,
+    "notes": "Small vision-language model API: /query, /caption, /detect, /point (header X-Moondream-Auth). Docs: https://docs.moondream.ai"
+  },
+  {
+    "id": 622,
+    "name": "Morpheus",
+    "slug": "morpheus",
+    "aliases": [
+      "mor",
+      "morpheus-ai"
+    ],
+    "category": "IaaS",
+    "website": "https://mor.org",
+    "api_base_url": "https://api.mor.org/api/v1",
+    "popular_models": [
+      "Abliterated Large Flash",
+      "Abliterated Large V2",
+      "Aion 3.0",
+      "Aion 3.0 Mini"
+    ],
+    "env_variable": "MORPHEUS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Decentralized inference marketplace (MOR) behind an OpenAI-compatible gateway. Docs: https://apidocs.mor.org"
+  },
+  {
+    "id": 623,
+    "name": "Munito AI",
+    "slug": "munito",
+    "category": "Sovereign / Cloud",
+    "website": "https://munito.ai",
+    "api_base_url": "https://api.munito.ai/inference/v1",
+    "popular_models": [
+      "deepseek-ai/deepseek-v4-flash",
+      "deepseek-ai/deepseek-v4.1-flash-1017",
+      "zai-org/glm-5.3-flash",
+      "aleph-alpha/kolibri-1"
+    ],
+    "env_variable": "MUNITO_API_KEY",
+    "openai_compatible": true,
+    "notes": "EU endpoint: https://api.eu.munito.ai/inference/v1. Regional cloud model-as-a-service endpoint. Docs: https://docs.munito.ai/models"
+  },
+  {
+    "id": 624,
+    "name": "Murf AI",
+    "slug": "murf",
+    "category": "Audio",
+    "website": "https://murf.ai",
+    "api_base_url": "https://api.murf.ai/v1",
+    "popular_models": [
+      "GEN2",
+      "falcon-2.1"
+    ],
+    "env_variable": "MURF_API_KEY",
+    "openai_compatible": false,
+    "notes": "TTS API; GEN2 for studio quality, Falcon for low-latency streaming (global.api.murf.ai). Docs: https://murf.ai/api/docs"
+  },
+  {
+    "id": 625,
+    "name": "NaN",
+    "slug": "nan",
+    "category": "Gateway",
+    "website": "https://nan.builders",
+    "api_base_url": "https://api.nan.builders/v1",
+    "popular_models": [
+      "gemma4",
+      "qwen3.8-max",
+      "deepseek-v4-flash",
+      "kimi-k3.1-pro"
+    ],
+    "env_variable": "NAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://nan.builders/docs/models"
+  },
+  {
+    "id": 626,
+    "name": "Neuphonic",
+    "slug": "neuphonic",
+    "category": "Audio",
+    "website": "https://www.neuphonic.com",
+    "api_base_url": "https://api.neuphonic.com",
+    "popular_models": [
+      "NeuTTS-Max"
+    ],
+    "env_variable": "NEUPHONIC_API_KEY",
+    "openai_compatible": false,
+    "notes": "Real-time TTS (POST /sse/speak/{lang}). Docs: https://docs.neuphonic.com"
+  },
+  {
+    "id": 627,
+    "name": "Neuralwatt",
+    "slug": "neuralwatt",
+    "category": "IaaS",
+    "website": "https://neuralwatt.com",
+    "api_base_url": "https://api.neuralwatt.com/v1",
+    "popular_models": [
+      "nw-large",
+      "qwen-3.8-27b",
+      "kimi-k3.1-pro-flex",
+      "glm-5.3"
+    ],
+    "env_variable": "NEURALWATT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://portal.neuralwatt.com/docs"
+  },
+  {
+    "id": 628,
+    "name": "Nexa SDK",
+    "slug": "nexa-sdk",
+    "aliases": [
+      "nexa",
+      "nexa-ai"
+    ],
+    "category": "Local",
+    "website": "https://nexa.ai",
+    "api_base_url": "http://127.0.0.1:18181/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "`nexa serve` on-device server for GGUF/MLX/NPU models, OpenAI-compatible. Docs: https://docs.nexa.ai"
+  },
+  {
+    "id": 629,
+    "name": "Nodecode",
+    "slug": "nodecode",
+    "category": "Specialized",
+    "website": "https://nodecode.ai",
+    "api_base_url": "https://api.nodecode.ai/v1",
+    "popular_models": [
+      "nodecode-cyber-v1"
+    ],
+    "env_variable": "NODECODE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://nodecode.ai/docs/cyber"
+  },
+  {
+    "id": 630,
+    "name": "nokeep",
+    "slug": "nokeep",
+    "category": "Specialized",
+    "website": "https://nokeep.ai",
+    "api_base_url": "https://nokeep.ai/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-uncensored",
+      "glm-5.3-flash-uncensored",
+      "deepseek-v4.1-flash-1017-uncensored"
+    ],
+    "env_variable": "NOKEEP_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored, no-log models. Specialized model API. Docs: https://nokeep.ai/docs"
+  },
+  {
+    "id": 631,
+    "name": "Not Diamond",
+    "slug": "notdiamond",
+    "aliases": [
+      "not-diamond"
+    ],
+    "category": "Gateway",
+    "website": "https://www.notdiamond.ai",
+    "api_base_url": "https://api.notdiamond.ai",
+    "popular_models": [
+      "openai/gpt-5.2",
+      "openai/gpt-5.2-2025-12-11",
+      "openai/gpt-5.2-pro",
+      "openai/gpt-5.2-pro-2025-12-11"
+    ],
+    "env_variable": "NOTDIAMOND_API_KEY",
+    "openai_compatible": false,
+    "notes": "Model router: picks the best model per prompt (model-select API), you call the chosen provider. Docs: https://docs.notdiamond.ai"
+  },
+  {
+    "id": 632,
+    "name": "Oathbreaker AI",
+    "slug": "oathbreaker",
+    "category": "Specialized",
+    "website": "https://oathbreaker.ai",
+    "api_base_url": "https://oathbreaker.ai/v1",
+    "popular_models": [
+      "oathbreaker-deepseek-v4.1-flash-fast",
+      "oathbreaker-glm-5.3-flash",
+      "oathbreaker-deepseek-v4.1-flash",
+      "oathbreaker-glm-5.3"
+    ],
+    "env_variable": "OATHBREAKER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored models. Specialized model API. Docs: https://oathbreaker.ai/docs"
+  },
+  {
+    "id": 633,
+    "name": "Obscurify.ai",
+    "slug": "obscurify",
+    "category": "Gateway",
+    "website": "https://obscurify.ai",
+    "api_base_url": "https://obscurify.ai/v1",
+    "popular_models": [
+      "meta-llama/llama-3.3-70b-instruct",
+      "openai/gpt-6-luna",
+      "openai/gpt-5.5",
+      "x-ai/grok-4.7"
+    ],
+    "env_variable": "OBSCURIFY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://obscurify.ai/api-docs"
+  },
+  {
+    "id": 634,
+    "name": "OhMyGPT",
+    "slug": "ohmygpt",
+    "category": "Aggregator",
+    "website": "https://www.ohmygpt.com",
+    "api_base_url": "https://api.ohmygpt.com/v1",
+    "popular_models": [
+      "anthropic/claude-fable-5",
+      "anthropic/claude-fable-5-1",
+      "anthropic/claude-fable-5-2",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "env_variable": "OHMYGPT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Reseller aggregator for OpenAI, Anthropic, Google and others; OpenAI-compatible."
+  },
+  {
+    "id": 635,
+    "name": "OpenLLM",
+    "slug": "openllm",
+    "aliases": [
+      "bentoml-openllm"
+    ],
+    "category": "Local",
+    "website": "https://github.com/bentoml/OpenLLM",
+    "api_base_url": "http://localhost:3000/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "BentoML OpenLLM: `openllm serve` exposes an OpenAI-compatible API (port 3000)."
+  },
+  {
+    "id": 636,
+    "name": "OpenReason",
+    "slug": "openreason",
+    "category": "IaaS",
+    "website": "https://openreason.app",
+    "api_base_url": "https://api.openreason.app/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "deepseek-ai/deepseek-v4-flash-0731",
+      "moonshotai/kimi-k2.7-code"
+    ],
+    "env_variable": "OPENREASON_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://openreason.app"
+  },
+  {
+    "id": 637,
+    "name": "Outer Labs",
+    "slug": "outerlabs",
+    "category": "Gateway",
+    "website": "https://outerlabs.ai",
+    "api_base_url": "https://api.outerlabs.ai/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-6-luna",
+      "claude-sonnet-4-6",
+      "claude-fable-5-2"
+    ],
+    "env_variable": "OUTERLABS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://outerlabs.ai/docs"
+  },
+  {
+    "id": 638,
+    "name": "Parallel",
+    "slug": "parallel",
+    "aliases": [
+      "parallel-web",
+      "parallel-ai"
+    ],
+    "category": "Search",
+    "website": "https://parallel.ai",
+    "api_base_url": "https://api.parallel.ai",
+    "popular_models": [
+      "speed"
+    ],
+    "env_variable": "PARALLEL_API_KEY",
+    "openai_compatible": true,
+    "notes": "Web search, extract and deep-research Task APIs; Chat API is OpenAI-compatible (model speed). Docs: https://docs.parallel.ai"
+  },
+  {
+    "id": 639,
+    "name": "ParalonCloud",
+    "slug": "paraloncloud",
+    "category": "IaaS",
+    "website": "https://paraloncloud.com",
+    "api_base_url": "https://paraloncloud.com/v1",
+    "popular_models": [
+      "qwen3.8-27b"
+    ],
+    "env_variable": "PARALONCLOUD_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://paraloncloud.com/docs/inference-api"
+  },
+  {
+    "id": 640,
+    "name": "Pareto Inference",
+    "slug": "pareto",
+    "category": "IaaS",
+    "website": "https://paretoinference.com",
+    "api_base_url": "https://api.paretoinference.com/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4.1-flash",
+      "z-ai/glm-5.3-flash"
+    ],
+    "env_variable": "PARETO_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.paretoinference.com/"
+  },
+  {
+    "id": 641,
+    "name": "Phase Router",
+    "slug": "phase",
+    "category": "Gateway",
+    "website": "https://router.phase.xyz",
+    "api_base_url": "https://router.phase.xyz/v1",
+    "popular_models": [
+      "qwen3-coder-480b",
+      "gpt-oss-120b"
+    ],
+    "env_variable": "PHASE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://router.phase.xyz/models"
+  },
+  {
+    "id": 642,
+    "name": "PixVerse",
+    "slug": "pixverse",
+    "category": "Image / Video",
+    "website": "https://pixverse.ai",
+    "api_base_url": "https://app-api.pixverse.ai/openapi/v2",
+    "popular_models": [
+      "v5"
+    ],
+    "env_variable": "PIXVERSE_API_KEY",
+    "openai_compatible": false,
+    "notes": "Video generation API (header API-KEY + Ai-trace-id). Docs: https://docs.platform.pixverse.ai"
+  },
+  {
+    "id": 643,
+    "name": "PPIO",
+    "slug": "ppio",
+    "aliases": [
+      "ppinfra",
+      "paiou"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://ppio.com",
+    "api_base_url": "https://api.ppinfra.com/v3/openai",
+    "popular_models": [
+      "tencent/hy4-flash",
+      "tencent/hy4",
+      "moonshotai/kimi-k3.1-pro-highspeed",
+      "moonshotai/kimi-k3.1-pro"
+    ],
+    "env_variable": "PPIO_API_KEY",
+    "openai_compatible": true,
+    "notes": "PPIO (派欧云) China model API; parent company of Novita AI. Docs: https://ppio.com/docs"
+  },
+  {
+    "id": 644,
+    "name": "PrimaLabs",
+    "slug": "primalabs",
+    "category": "IaaS",
+    "website": "https://primalabs.ai",
+    "api_base_url": "https://api.primalabs.ai/v1",
+    "popular_models": [
+      "primalabs-ai/DeepSeek-V4.1-Flash-1017",
+      "primalabs-ai/Nemotron-3.5-Super-VL-NVFP4",
+      "primalabs-ai/Kimi-K3.1-Pro",
+      "primalabs-ai/GLM-5.3-Flash"
+    ],
+    "env_variable": "PRIMALABS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.primalabs.ai/inference/models"
+  },
+  {
+    "id": 645,
+    "name": "Prime Intellect Inference",
+    "slug": "prime-intellect",
+    "aliases": [
+      "primeintellect",
+      "pinference"
+    ],
+    "category": "IaaS",
+    "website": "https://primeintellect.ai",
+    "api_base_url": "https://api.pinference.ai/api/v1",
+    "popular_models": [
+      "meta-llama/llama-3.3-70b-instruct",
+      "openai/gpt-5.4-mini",
+      "openai/gpt-4.1-mini",
+      "openai/gpt-6-luna"
+    ],
+    "env_variable": "PRIME_API_KEY",
+    "openai_compatible": true,
+    "notes": "Prime Intellect inference API. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.primeintellect.ai/inference/overview"
+  },
+  {
+    "id": 646,
+    "name": "Prodia",
+    "slug": "prodia",
+    "category": "Image / Video",
+    "website": "https://prodia.com",
+    "api_base_url": "https://inference.prodia.com/v2",
+    "popular_models": [
+      "inference.flux.dev.txt2img.v2",
+      "inference.flux.schnell.txt2img.v2",
+      "inference.flux.dev.img2img.v2"
+    ],
+    "env_variable": "PRODIA_API_KEY",
+    "openai_compatible": false,
+    "notes": "Fast image generation job API (POST /job). Docs: https://docs.prodia.com"
+  },
+  {
+    "id": 647,
+    "name": "ProxyStacks Relay",
+    "slug": "proxystacks",
+    "category": "Gateway",
+    "website": "https://proxystacks.com",
+    "api_base_url": "https://proxystacks.com/v1",
+    "popular_models": [
+      "glm-5.3",
+      "kimi-k3.1-pro",
+      "deepseek-v4.1-flash",
+      "glm-5.3-flash"
+    ],
+    "env_variable": "RELAY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://proxystacks.com/en/docs/opencode"
+  },
+  {
+    "id": 648,
+    "name": "QiHang",
+    "slug": "qihang-ai",
+    "category": "Gateway",
+    "website": "https://www.qhaigc.net",
+    "api_base_url": "https://api.qhaigc.net/v1",
+    "popular_models": [
+      "gpt-5-mini",
+      "gemini-3-pro-preview",
+      "gemini-3-flash-preview",
+      "gemini-2.5-flash"
+    ],
+    "env_variable": "QIHANG_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.qhaigc.net/docs"
+  },
+  {
+    "id": 649,
+    "name": "RamaLama",
+    "slug": "ramalama",
+    "category": "Local",
+    "website": "https://ramalama.ai",
+    "api_base_url": "http://localhost:8080/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Container-based local model runner (`ramalama serve`), llama.cpp/vLLM backends, OpenAI-compatible."
+  },
+  {
+    "id": 650,
+    "name": "Rayline",
+    "slug": "rayline",
+    "category": "Frontier",
+    "website": "https://rayline.ai",
+    "api_base_url": "https://api.rayline.ai/v1",
+    "popular_models": [
+      "arc-swift-1.0",
+      "arc-sage-1.0"
+    ],
+    "env_variable": "RAYLINE_API_KEY",
+    "openai_compatible": false,
+    "notes": "Anthropic Messages-compatible API. Docs: https://docs.rayline.ai/tools/opencode"
+  },
+  {
+    "id": 651,
+    "name": "Reflection",
+    "slug": "reflection",
+    "category": "Frontier",
+    "website": "https://reflection.ai",
+    "api_base_url": "https://api.reflection.ai/openai/v1",
+    "popular_models": [
+      "Beam-1.0-501B-A23B"
+    ],
+    "env_variable": "REFLECTION_API_KEY",
+    "openai_compatible": true,
+    "notes": "Reflection AI first-party models. First-party model API. Docs: https://developers.reflection.ai/models"
+  },
+  {
+    "id": 652,
+    "name": "Refuseless",
+    "slug": "refuseless",
+    "category": "Specialized",
+    "website": "https://refuseless.com",
+    "api_base_url": "https://api.refuseless.com/v1",
+    "popular_models": [
+      "minimax-m3.1-flash",
+      "deepseek-v4.1-flash-fast",
+      "deepseek-v4.1-flash-abliterated",
+      "glm-5.3-abliterated"
+    ],
+    "env_variable": "REFUSELESS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://docs.refuseless.com/models"
+  },
+  {
+    "id": 653,
+    "name": "Respan (Keywords AI)",
+    "slug": "respan",
+    "aliases": [
+      "keywordsai",
+      "keywords-ai"
+    ],
+    "category": "Gateway",
+    "website": "https://www.respan.ai",
+    "api_base_url": "https://gateway.respan.ai/v1",
+    "popular_models": [
+      "gpt-5.5"
+    ],
+    "env_variable": "RESPAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Keywords AI rebranded as Respan (2026). LLM gateway with tracing/evals; also Anthropic and Google formats. Legacy base: https://api.respan.ai/api. Docs: https://www.respan.ai/docs/ai-gateway/quickstart"
+  },
+  {
+    "id": 654,
+    "name": "RuAPI",
+    "slug": "ruapi",
+    "category": "Gateway",
+    "website": "https://ruapi.ai",
+    "api_base_url": "https://www.ruapi.ai/v1",
+    "popular_models": [
+      "gpt-5.4-mini",
+      "gpt-6-luna",
+      "gpt-5.5",
+      "deepseek-flash"
+    ],
+    "env_variable": "RUAPI_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.ruapi.ai/pricing?lng=en"
+  },
+  {
+    "id": 655,
+    "name": "Runcrate",
+    "slug": "runcrate",
+    "category": "IaaS",
+    "website": "https://runcrate.ai",
+    "api_base_url": "https://api.runcrate.ai/v1",
+    "popular_models": [
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "deepseek-ai/DeepSeek-V4.1-Flash"
+    ],
+    "env_variable": "RUNCRATE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.runcrate.ai/docs/models/overview"
+  },
+  {
+    "id": 656,
+    "name": "SandBase",
+    "slug": "sandbase",
+    "category": "Gateway",
+    "website": "https://sandbase.ai",
+    "api_base_url": "https://api.sandbase.ai/v1",
+    "popular_models": [
+      "openai/gpt-5.6-sol",
+      "openai/gpt-5.6-luna",
+      "openai/gpt-5.6-terra",
+      "deepseek/deepseek-v4-flash"
+    ],
+    "env_variable": "SANDBASE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.sandbase.ai/docs/model-api-reference/llm-models"
+  },
+  {
+    "id": 657,
+    "name": "SerpApi",
+    "slug": "serpapi",
+    "category": "Search",
+    "website": "https://serpapi.com",
+    "api_base_url": "https://serpapi.com",
+    "env_variable": "SERPAPI_API_KEY",
+    "openai_compatible": false,
+    "notes": "Real-time Google/Bing/etc. SERP API (GET /search.json?engine=google). Docs: https://serpapi.com/search-api"
+  },
+  {
+    "id": 658,
+    "name": "Smallest.ai Waves",
+    "slug": "smallest-ai",
+    "aliases": [
+      "smallest",
+      "waves"
+    ],
+    "category": "Audio",
+    "website": "https://smallest.ai",
+    "api_base_url": "https://api.smallest.ai/waves/v1",
+    "popular_models": [
+      "lightning_v3.1_pro"
+    ],
+    "env_variable": "SMALLEST_API_KEY",
+    "openai_compatible": false,
+    "notes": "Low-latency TTS (Lightning) and voice agents. Docs: https://docs.smallest.ai"
+  },
+  {
+    "id": 659,
+    "name": "SOKKAN Router",
+    "slug": "sokkan",
+    "category": "Gateway",
+    "website": "https://router.sokkan.ch",
+    "api_base_url": "https://router.sokkan.ch/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "qwen/qwen3.8-27b",
+      "qwen/qwen3.5-397b-a17b",
+      "qwen/qwen3.6-35b-a3b-eu"
+    ],
+    "env_variable": "SOKKAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://router.sokkan.ch/docs"
+  },
+  {
+    "id": 660,
+    "name": "SophNet",
+    "slug": "sophnet",
+    "category": "Sovereign / Cloud",
+    "website": "https://www.sophnet.com",
+    "api_base_url": "https://www.sophnet.com/api/open-apis/v1",
+    "popular_models": [
+      "DeepSeek-v3",
+      "DeepSeek-R1-0528"
+    ],
+    "env_variable": "SOPHNET_API_KEY",
+    "openai_compatible": true,
+    "notes": "SophNet (算能 / Sophgo) China MaaS on TPU hardware."
+  },
+  {
+    "id": 661,
+    "name": "SparrowCodes",
+    "slug": "sparrowcodes",
+    "category": "Gateway",
+    "website": "https://sparrowcodes.com",
+    "api_base_url": "https://api.sparrowcodes.com/v1",
+    "popular_models": [
+      "sparrow/auto",
+      "openai/gpt-6-luna",
+      "openai/gpt-6-astra",
+      "openai/gpt-6.1-terra"
+    ],
+    "env_variable": "SPARROWCODES_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://sparrowcodes.com/models"
+  },
+  {
+    "id": 662,
+    "name": "Speechify API",
+    "slug": "speechify",
+    "category": "Audio",
+    "website": "https://speechify.ai",
+    "api_base_url": "https://api.speechify.ai/v1",
+    "popular_models": [
+      "simba-3.2",
+      "simba-3.5"
+    ],
+    "env_variable": "SPEECHIFY_API_KEY",
+    "openai_compatible": false,
+    "notes": "TTS API (Simba models). Old host api.sws.speechify.com stops on 2027-01-19. Docs: https://docs.speechify.ai/build/text-to-speech-api"
+  },
+  {
+    "id": 663,
+    "name": "Spitch",
+    "slug": "spitch",
+    "category": "Audio",
+    "website": "https://spitch.app",
+    "api_base_url": "https://api.spitch.app/v1",
+    "env_variable": "SPITCH_API_KEY",
+    "openai_compatible": false,
+    "notes": "African-language speech API (Yoruba, Hausa, Igbo, Amharic, ...): STT, TTS, translation. Docs: https://spitch.app/docs/api-reference"
+  },
+  {
+    "id": 664,
+    "name": "Standard Compute",
+    "slug": "standardcompute",
+    "category": "Gateway",
+    "website": "https://standardcompute.com",
+    "api_base_url": "https://api.stdcmpt.com/v1",
+    "popular_models": [
+      "standardcompute",
+      "openai/gpt-6-luna",
+      "openai/gpt-6-astra",
+      "openai/gpt-5.6-sol"
+    ],
+    "env_variable": "STANDARDCOMPUTE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.standardcompute.com/models"
+  },
+  {
+    "id": 665,
+    "name": "SteadyRouter",
+    "slug": "steadyrouter",
+    "category": "Gateway",
+    "website": "https://steadyrouter.com",
+    "api_base_url": "https://api.steadyrouter.com/v1",
+    "popular_models": [
+      "gpt-5.4-mini",
+      "qwen3.8-max",
+      "deepseek-v4-flash",
+      "gemini-3.8-flash"
+    ],
+    "env_variable": "STEADYROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.steadyrouter.com/site/docs.html"
+  },
+  {
+    "id": 666,
+    "name": "stepping stone AG",
+    "slug": "stepping-stone",
+    "category": "Sovereign / Cloud",
+    "website": "https://stepping-stone.ch",
+    "api_base_url": "https://llm.stoney-cloud.com/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "NVIDIA/NVIDIA-Nemotron-3-Super-120B-A12B",
+      "zai-org/GLM-5.3-Flash"
+    ],
+    "env_variable": "STONEY_API_KEY",
+    "openai_compatible": true,
+    "notes": "Swiss hosting provider (stoney cloud) LLM API. Regional cloud model-as-a-service endpoint. Docs: https://www.stepping-stone.ch/en/products/artificial-intelligence"
+  },
+  {
+    "id": 667,
+    "name": "StreamLake (Kuaishou Vanchin)",
+    "slug": "streamlake",
+    "aliases": [
+      "kwaikat",
+      "vanchin",
+      "wanqing"
+    ],
+    "category": "Frontier",
+    "website": "https://www.streamlake.ai",
+    "api_base_url": "https://vanchin.streamlake.ai/api/gateway/v1/endpoints",
+    "popular_models": [
+      "kat-coder-pro-v2.5"
+    ],
+    "env_variable": "STREAMLAKE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Kuaishou KwaiKAT models (KAT-Coder). Coding Plan endpoint: https://vanchin.streamlake.ai/api/gateway/coding/v1. Docs: https://www.streamlake.ai/document/DOC/mg6k6nlp8j6qxicx4c9"
+  },
+  {
+    "id": 668,
+    "name": "Subconscious",
+    "slug": "subconscious",
+    "category": "Specialized",
+    "website": "https://subconscious.dev",
+    "api_base_url": "https://api.subconscious.dev/v1",
+    "popular_models": [
+      "subconscious/deepseek-v4.1-flash-marathon",
+      "subconscious/glm-5.3-marathon"
+    ],
+    "env_variable": "SUBCONSCIOUS_API_KEY",
+    "openai_compatible": false,
+    "notes": "Long-running agentic models; Anthropic Messages-compatible API. Docs: https://docs.subconscious.dev"
+  },
+  {
+    "id": 669,
+    "name": "submodel",
+    "slug": "submodel",
+    "category": "IaaS",
+    "website": "https://submodel.gitbook.io",
+    "api_base_url": "https://llm.submodel.ai/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-R1-0528",
+      "deepseek-ai/DeepSeek-V3-0324",
+      "deepseek-ai/DeepSeek-V3.1"
+    ],
+    "env_variable": "SUBMODEL_INSTAGEN_ACCESS_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://submodel.gitbook.io"
+  },
+  {
+    "id": 670,
+    "name": "superbot",
+    "slug": "superbot-gg",
+    "category": "Specialized",
+    "website": "https://superbot.gg",
+    "api_base_url": "https://api.superbot.gg/v1",
+    "popular_models": [
+      "superbot",
+      "superbot-fast"
+    ],
+    "env_variable": "SUPERBOT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://superbot.gg/api"
+  },
+  {
+    "id": 671,
+    "name": "sync.",
+    "slug": "sync-so",
+    "aliases": [
+      "sync-labs",
+      "synclabs"
+    ],
+    "category": "Image / Video",
+    "website": "https://sync.so",
+    "api_base_url": "https://api.sync.so/v2",
+    "popular_models": [
+      "lipsync-2-pro",
+      "lipsync-2"
+    ],
+    "env_variable": "SYNC_API_KEY",
+    "openai_compatible": false,
+    "notes": "Lip-sync video API (header x-api-key). Docs: https://sync.so/docs"
+  },
+  {
+    "id": 672,
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "category": "Image / Video",
+    "website": "https://www.synthesia.io",
+    "api_base_url": "https://api.synthesia.io/v2",
+    "env_variable": "SYNTHESIA_API_KEY",
+    "openai_compatible": false,
+    "notes": "AI avatar video generation API. Docs: https://docs.synthesia.io"
+  },
+  {
+    "id": 673,
+    "name": "Synthorai",
+    "slug": "synthorai",
+    "category": "Gateway",
+    "website": "https://synthorai.io",
+    "api_base_url": "https://synthorai.io/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-6-luna",
+      "glm-5.3",
+      "gemini-3.1-pro-preview"
+    ],
+    "env_variable": "SYNTHORAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://synthorai.io/docs/"
+  },
+  {
+    "id": 674,
+    "name": "T-Systems AI Foundation Services",
+    "slug": "t-systems",
+    "aliases": [
+      "telekom-llmhub",
+      "aifs",
+      "llmhub"
+    ],
+    "category": "Sovereign / Cloud",
+    "website": "https://docs.llmhub.t-systems.net",
+    "api_base_url": "https://llm-server.llmhub.t-systems.net/v2",
+    "popular_models": [
+      "GLM-5.3",
+      "DeepSeek-V4.1-Flash",
+      "GLM-5.3-Flash",
+      "gpt-oss-120b"
+    ],
+    "env_variable": "T_SYSTEMS_LLMHUB_API_KEY",
+    "openai_compatible": true,
+    "notes": "Deutsche Telekom sovereign LLM hub; open models hosted on T Cloud in Germany. Docs: https://docs.llmhub.t-systems.net/reference/api-endpoints/"
+  },
+  {
+    "id": 675,
+    "name": "Tavus",
+    "slug": "tavus",
+    "category": "Image / Video",
+    "website": "https://www.tavus.io",
+    "api_base_url": "https://tavusapi.com/v2",
+    "env_variable": "TAVUS_API_KEY",
+    "openai_compatible": false,
+    "notes": "Conversational video interface (real-time avatars, Phoenix face models). Docs: https://docs.tavus.io"
+  },
+  {
+    "id": 676,
+    "name": "TeamoRouter",
+    "slug": "teamorouter",
+    "category": "Gateway",
+    "website": "https://teamorouter.com",
+    "api_base_url": "https://api.teamorouter.com/v1",
+    "popular_models": [
+      "qwen3.8-max",
+      "deepseek-v4-flash",
+      "glm-5.3",
+      "kimi-k3.1-pro"
+    ],
+    "env_variable": "TEAMOROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://teamorouter.com/docs/api-integration"
+  },
+  {
+    "id": 677,
+    "name": "Teapot Router",
+    "slug": "teapot-router",
+    "category": "Gateway",
+    "website": "https://teapotrouter.com",
+    "api_base_url": "https://api.teapotrouter.com/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-6-astra",
+      "claude-haiku-4-5",
+      "gpt-6.1-sol"
+    ],
+    "env_variable": "TEAPOT_ROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://teapotrouter.com/docs"
+  },
+  {
+    "id": 678,
+    "name": "Text Embeddings Inference (TEI)",
+    "slug": "tei",
+    "aliases": [
+      "text-embeddings-inference"
+    ],
+    "category": "Local",
+    "website": "https://huggingface.co/docs/text-embeddings-inference",
+    "api_base_url": "http://localhost:8080/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Hugging Face embeddings/rerank server; OpenAI-compatible /v1/embeddings."
+  },
+  {
+    "id": 679,
+    "name": "Tencent Coding Plan (China)",
+    "slug": "tencent-coding-plan",
+    "category": "Frontier",
+    "website": "https://cloud.tencent.com",
+    "api_base_url": "https://api.lkeap.cloud.tencent.com/coding/v3",
+    "popular_models": [
+      "tc-code-latest"
+    ],
+    "env_variable": "TENCENT_CODING_PLAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Tencent Cloud coding plan (China, lkeap). First-party model API. Docs: https://cloud.tencent.com/document/product/1772/128947"
+  },
+  {
+    "id": 680,
+    "name": "Tencent Token Plan (International)",
+    "slug": "tencent-token-plan-intl",
+    "category": "Frontier",
+    "website": "https://intl.cloud.tencent.com",
+    "api_base_url": "https://tokenhub-intl.tencentcloudmaas.com/plan/v3",
+    "popular_models": [
+      "hy4-flash",
+      "minimax-m3",
+      "kimi-k3.1-pro",
+      "glm-5.4"
+    ],
+    "env_variable": "TENCENT_TOKEN_PLAN_API_KEY",
+    "openai_compatible": true,
+    "notes": "Tencent Cloud Token Plan, international endpoint. First-party model API. Docs: https://intl.cloud.tencent.com/document/product/1300/81315"
+  },
+  {
+    "id": 681,
+    "name": "Tenstorrent",
+    "slug": "tenstorrent",
+    "category": "IaaS",
+    "website": "https://console.tenstorrent.com",
+    "api_base_url": "https://console.tenstorrent.com/v1",
+    "popular_models": [
+      "zai-org/GLM-5.3",
+      "zai-org/GLM-5.3-Flash",
+      "MiniMaxAI/MiniMax-M3.1-Flash",
+      "Qwen/Qwen3.8-27B"
+    ],
+    "env_variable": "TENSTORRENT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Tenstorrent cloud inference on Tenstorrent hardware. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://console.tenstorrent.com"
+  },
+  {
+    "id": 682,
+    "name": "Text Generation Inference (TGI)",
+    "slug": "tgi",
+    "aliases": [
+      "text-generation-inference"
+    ],
+    "category": "Local",
+    "website": "https://huggingface.co/docs/text-generation-inference",
+    "api_base_url": "http://localhost:8080/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "Hugging Face inference server with an OpenAI-compatible Messages API (docker default -p 8080:80)."
+  },
+  {
+    "id": 683,
+    "name": "The Grid AI",
+    "slug": "the-grid-ai",
+    "category": "Specialized",
+    "website": "https://thegrid.ai",
+    "api_base_url": "https://api.thegrid.ai/v1",
+    "popular_models": [
+      "agent-prime",
+      "agent-max",
+      "bytedance-pro-latest",
+      "text-prime"
+    ],
+    "env_variable": "THEGRID_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://thegrid.ai/docs"
+  },
+  {
+    "id": 684,
+    "name": "TheRouter",
+    "slug": "therouter",
+    "category": "Gateway",
+    "website": "https://therouter.ai",
+    "api_base_url": "https://api.therouter.ai/v1",
+    "popular_models": [
+      "openai/gpt-4o-mini"
+    ],
+    "env_variable": "THEROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://therouter.ai/docs/quickstart/"
+  },
+  {
+    "id": 685,
+    "name": "ToAPIs",
+    "slug": "toapis",
+    "category": "Gateway",
+    "website": "https://toapis.com",
+    "api_base_url": "https://toapis.com/v1",
+    "popular_models": [
+      "gpt-5.6-sol",
+      "gpt-5.6-luna",
+      "gpt-5.6-terra"
+    ],
+    "env_variable": "TOAPIS_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.toapis.com"
+  },
+  {
+    "id": 686,
+    "name": "TokenGo",
+    "slug": "tokengo",
+    "category": "Gateway",
+    "website": "https://tokengo.com",
+    "api_base_url": "https://api.tokengo.com/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4-flash",
+      "deepseek/deepseek-v3.1",
+      "deepseek/deepseek-v4-pro",
+      "deepseek/deepseek-v3.2"
+    ],
+    "env_variable": "TOKENGO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.tokengo.com/docs"
+  },
+  {
+    "id": 687,
+    "name": "Tokenify",
+    "slug": "tokenify",
+    "category": "Gateway",
+    "website": "https://tokenify.dev",
+    "api_base_url": "https://api.tokenify.dev/v1",
+    "popular_models": [
+      "deepseek/deepseek-v4-flash",
+      "deepseek/deepseek-v4.1-flash",
+      "deepseek/deepseek-v4-pro",
+      "z-ai/glm-5.2"
+    ],
+    "env_variable": "TOKENIFY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.tokenify.dev/docs/"
+  },
+  {
+    "id": 688,
+    "name": "TokenLab",
+    "slug": "tokenlab",
+    "category": "Gateway",
+    "website": "https://tokenlab.sh",
+    "api_base_url": "https://api.tokenlab.sh/v1",
+    "popular_models": [
+      "grok-4.20-non-reasoning"
+    ],
+    "env_variable": "TOKENLAB_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://tokenlab.sh/docs"
+  },
+  {
+    "id": 689,
+    "name": "TokenWatt",
+    "slug": "tokenwatt",
+    "category": "IaaS",
+    "website": "https://tokenwatt.io",
+    "api_base_url": "https://api.tokenwatt.io/v1",
+    "popular_models": [
+      "qwen/qwen3.8-27b"
+    ],
+    "env_variable": "TOKENWATT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.tokenwatt.io/api.html"
+  },
+  {
+    "id": 690,
+    "name": "Tripo AI",
+    "slug": "tripo",
+    "aliases": [
+      "tripo3d"
+    ],
+    "category": "Image / Video",
+    "website": "https://www.tripo3d.ai",
+    "api_base_url": "https://api.tripo3d.ai/v2/openapi",
+    "popular_models": [
+      "v3.1-20260211",
+      "v3.0-20250812"
+    ],
+    "env_variable": "TRIPO_API_KEY",
+    "openai_compatible": false,
+    "notes": "Text/image-to-3D model API. Docs: https://docs.tripo3d.ai"
+  },
+  {
+    "id": 691,
+    "name": "TensorRT-LLM (trtllm-serve)",
+    "slug": "trtllm-serve",
+    "aliases": [
+      "tensorrt-llm",
+      "trtllm"
+    ],
+    "category": "Local",
+    "website": "https://nvidia.github.io/TensorRT-LLM",
+    "api_base_url": "http://localhost:8000/v1",
+    "env_variable": null,
+    "openai_compatible": true,
+    "notes": "NVIDIA TensorRT-LLM OpenAI-compatible server."
+  },
+  {
+    "id": 692,
+    "name": "TrustedRouter",
+    "slug": "trustedrouter",
+    "category": "Gateway",
+    "website": "https://trustedrouter.com",
+    "api_base_url": "https://api.trustedrouter.com/v1",
+    "popular_models": [
+      "trustedrouter/auto",
+      "trustedrouter/synth",
+      "trustedrouter/zdr",
+      "trustedrouter/cheap"
+    ],
+    "env_variable": "TRUSTEDROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Privacy-focused router (ZDR). OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://trustedrouter.com/docs"
+  },
+  {
+    "id": 693,
+    "name": "TrustedTokens",
+    "slug": "trustedtokens",
+    "category": "Sovereign / Cloud",
+    "website": "https://trustedtokens.eu",
+    "api_base_url": "https://api.trustedtokens.eu/v1",
+    "popular_models": [
+      "openai/gpt-oss-120b",
+      "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "zai-org/GLM-5.3"
+    ],
+    "env_variable": "TRUSTEDTOKENS_API_KEY",
+    "openai_compatible": true,
+    "notes": "Regional cloud model-as-a-service endpoint. Docs: https://trustedtokens.eu/docs"
+  },
+  {
+    "id": 694,
+    "name": "TwelveLabs",
+    "slug": "twelvelabs",
+    "aliases": [
+      "twelve-labs"
+    ],
+    "category": "Image / Video",
+    "website": "https://www.twelvelabs.io",
+    "api_base_url": "https://api.twelvelabs.io/v1.3",
+    "popular_models": [
+      "marengo3.0",
+      "pegasus1.6"
+    ],
+    "env_variable": "TWELVELABS_API_KEY",
+    "openai_compatible": false,
+    "notes": "Video understanding: Marengo (search/embeddings) and Pegasus (video-to-text). Docs: https://docs.twelvelabs.io"
+  },
+  {
+    "id": 695,
+    "name": "Typecast",
+    "slug": "typecast",
+    "category": "Audio",
+    "website": "https://typecast.ai",
+    "api_base_url": "https://api.typecast.ai/v1",
+    "popular_models": [
+      "ssfm-v31",
+      "ssfm-v30",
+      "ssfm-v21"
+    ],
+    "env_variable": "TYPECAST_API_KEY",
+    "openai_compatible": false,
+    "notes": "Korean-built expressive TTS API (header X-API-KEY). Docs: https://typecast.ai/docs/quickstart"
+  },
+  {
+    "id": 696,
+    "name": "Ultravox",
+    "slug": "ultravox",
+    "category": "Audio",
+    "website": "https://www.ultravox.ai",
+    "api_base_url": "https://api.ultravox.ai/api",
+    "popular_models": [
+      "fixie-ai/ultravox",
+      "ultravox-v0.7",
+      "ultravox-v0.6"
+    ],
+    "env_variable": "ULTRAVOX_API_KEY",
+    "openai_compatible": false,
+    "notes": "Speech-native voice AI (calls API, header X-API-Key). Docs: https://docs.ultravox.ai"
+  },
+  {
+    "id": 697,
+    "name": "Umans AI",
+    "slug": "umans-ai",
+    "aliases": [
+      "umans-ai-coding-plan"
+    ],
+    "category": "Gateway",
+    "website": "https://umans.ai",
+    "api_base_url": "https://api.code.umans.ai/v1",
+    "popular_models": [
+      "umans-coder",
+      "umans-kimi-k3",
+      "umans-deepseek-v4.1-flash-1017",
+      "umans-flash"
+    ],
+    "env_variable": "UMANS_AI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Also sells a coding plan on the same endpoint. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://app.umans.ai/offers/code/docs/orgs"
+  },
+  {
+    "id": 698,
+    "name": "Pareto by Unbiased",
+    "slug": "unbiased",
+    "category": "Specialized",
+    "website": "https://unbiased.ai",
+    "api_base_url": "https://api.unbiased.ai/v1",
+    "popular_models": [
+      "pareto"
+    ],
+    "env_variable": "UNBIASED_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://unbiased.ai"
+  },
+  {
+    "id": 699,
+    "name": "UncensuredAI",
+    "slug": "uncensuredai",
+    "category": "Specialized",
+    "website": "https://uncensuredai.com",
+    "api_base_url": "https://uncensuredai.com/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-abliterated",
+      "glm-5.3-abliterated",
+      "glm-5.3-flash-abliterated"
+    ],
+    "env_variable": "UNCENSURED_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://uncensuredai.com/en/api/reference"
+  },
+  {
+    "id": 700,
+    "name": "Unrestricted",
+    "slug": "unrestricted",
+    "category": "Specialized",
+    "website": "https://unrestricted.sh",
+    "api_base_url": "https://api.unrestricted.sh/v1",
+    "popular_models": [
+      "qwen3.8-27b-uncensored",
+      "deepseek-v4.1-flash-uncensored",
+      "glm-5.3-flash-uncensored"
+    ],
+    "env_variable": "UNRESTRICTED_API_KEY",
+    "openai_compatible": true,
+    "notes": "Uncensored models. Specialized model API. Docs: https://unrestricted.sh/reference"
+  },
+  {
+    "id": 701,
+    "name": "UplinkSwitch",
+    "slug": "uplinkswitch",
+    "category": "Gateway",
+    "website": "https://uplinkswitch.ai",
+    "api_base_url": "https://api.uplinkswitch.com/v1",
+    "popular_models": [
+      "gpt-6-luna",
+      "gpt-5.5",
+      "gemini-3.5-flash-lite",
+      "glm-5.3"
+    ],
+    "env_variable": "UPLINKSWITCH_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://uplinkswitch.ai/models"
+  },
+  {
+    "id": 702,
+    "name": "Valyu",
+    "slug": "valyu",
+    "category": "Search",
+    "website": "https://www.valyu.ai",
+    "api_base_url": "https://api.valyu.ai/v1",
+    "env_variable": "VALYU_API_KEY",
+    "openai_compatible": false,
+    "notes": "Search API over web plus proprietary/academic/financial sources (POST /search, header x-api-key). Docs: https://docs.valyu.ai"
+  },
+  {
+    "id": 703,
+    "name": "Vancine",
+    "slug": "vancine",
+    "category": "Gateway",
+    "website": "https://vancine.com",
+    "api_base_url": "https://vancine.com/v1",
+    "popular_models": [
+      "qwen3.8-max",
+      "glm-5.3",
+      "deepseek-v4.1-flash",
+      "qwen3.8-flash"
+    ],
+    "env_variable": "VANCINE_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://vancine.com/docs"
+  },
+  {
+    "id": 704,
+    "name": "Verda",
+    "slug": "verda",
+    "aliases": [
+      "datacrunch"
+    ],
+    "category": "IaaS",
+    "website": "https://verda.com",
+    "api_base_url": "https://inference.verda.com/v1",
+    "popular_models": [
+      "deepseek-4-1-flash-1017",
+      "kimi-k3-1-pro"
+    ],
+    "env_variable": "VERDA_INFERENCE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Verda (formerly DataCrunch), EU GPU cloud with serverless inference. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.verda.com/inference/quickstart/"
+  },
+  {
+    "id": 705,
+    "name": "Vidu",
+    "slug": "vidu",
+    "category": "Image / Video",
+    "website": "https://www.vidu.com",
+    "api_base_url": "https://api.vidu.com/ent/v2",
+    "popular_models": [
+      "viduq2",
+      "viduq1"
+    ],
+    "env_variable": "VIDU_API_KEY",
+    "openai_compatible": false,
+    "notes": "ShengShu Vidu video generation API (Authorization: Token ...). Docs: https://platform.vidu.com/docs"
+  },
+  {
+    "id": 706,
+    "name": "Vispark",
+    "slug": "vispark",
+    "category": "Specialized",
+    "website": "https://lab.vispark.in",
+    "api_base_url": "https://api.lab.vispark.in/v1",
+    "popular_models": [
+      "vispark/vision-large",
+      "vispark/vision-medium",
+      "vispark/vision-small"
+    ],
+    "env_variable": "VISPARK_LAB_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://lab.vispark.in/#vision"
+  },
+  {
+    "id": 707,
+    "name": "Vivgrid",
+    "slug": "vivgrid",
+    "category": "Gateway",
+    "website": "https://vivgrid.com",
+    "api_base_url": "https://api.vivgrid.com/v1",
+    "popular_models": [
+      "hy4-flash",
+      "claude-opus-5",
+      "gpt-6-luna",
+      "deepseek-v4-flash"
+    ],
+    "env_variable": "VIVGRID_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.vivgrid.com/models"
+  },
+  {
+    "id": 708,
+    "name": "Wallaby",
+    "slug": "wallaby",
+    "category": "Gateway",
+    "website": "https://wallabytoken.com",
+    "api_base_url": "https://api.wallabytoken.com/v1",
+    "popular_models": [
+      "moonshotai/kimi-k3.1-pro",
+      "moonshotai/kimi-k3.1-pro-highspeed",
+      "moonshotai/kimi-k3"
+    ],
+    "env_variable": "WALLABY_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://wallabytoken.com/docs"
+  },
+  {
+    "id": 709,
+    "name": "Wally",
+    "slug": "wally",
+    "category": "IaaS",
+    "website": "https://runanywhere.ai",
+    "api_base_url": "https://inference.runanywhere.ai/v1",
+    "popular_models": [
+      "minimax-m3",
+      "glm-5.3-fast",
+      "deepseek-v4.1-flash",
+      "deepseek-v4-flash-0731"
+    ],
+    "env_variable": "WALLY_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.runanywhere.ai/wally-cloud/api"
+  },
+  {
+    "id": 710,
+    "name": "Watt Cloud",
+    "slug": "watt",
+    "category": "IaaS",
+    "website": "https://watt-cloud.com",
+    "api_base_url": "https://api.watt-cloud.com/v1",
+    "popular_models": [
+      "GLM-5.3",
+      "DeepSeek-V4.1-Flash-1017",
+      "GLM-5.1",
+      "Hy4-preview"
+    ],
+    "env_variable": "WATT_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.watt-cloud.com/docs/"
+  },
+  {
+    "id": 711,
+    "name": "WaveSpeedAI",
+    "slug": "wavespeed",
+    "aliases": [
+      "wavespeed-ai"
+    ],
+    "category": "Image / Video",
+    "website": "https://wavespeed.ai",
+    "api_base_url": "https://api.wavespeed.ai/api/v3",
+    "popular_models": [
+      "wavespeed-ai/z-image/turbo",
+      "minimax/speech-2.6-hd"
+    ],
+    "env_variable": "WAVESPEED_API_KEY",
+    "openai_compatible": false,
+    "notes": "Fast image/video/audio generation; POST /api/v3/{model_id}. Docs: https://wavespeed.ai/docs/rest-api"
+  },
+  {
+    "id": 712,
+    "name": "WellSaid Labs",
+    "slug": "wellsaid",
+    "aliases": [
+      "wellsaid-labs"
+    ],
+    "category": "Audio",
+    "website": "https://wellsaidlabs.com",
+    "api_base_url": "https://api.wellsaidlabs.com/v1",
+    "popular_models": [
+      "caruso"
+    ],
+    "env_variable": "WELLSAID_API_KEY",
+    "openai_compatible": false,
+    "notes": "Enterprise TTS (POST /tts/stream, header X-Api-Key). Docs: https://docs.wellsaidlabs.com"
+  },
+  {
+    "id": 713,
+    "name": "Xpersona",
+    "slug": "xpersona",
+    "category": "Specialized",
+    "website": "https://xpersona.co",
+    "api_base_url": "https://www.xpersona.co/v1",
+    "popular_models": [
+      "xpersona-frieren-coder",
+      "gpt-5.4-mini",
+      "gpt-5.5",
+      "claude-sonnet-4-6"
+    ],
+    "env_variable": "XPERSONA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://www.xpersona.co/docs"
+  },
+  {
+    "id": 714,
+    "name": "xxapi",
+    "slug": "xxapi",
+    "category": "Gateway",
+    "website": "https://xxapi.ai",
+    "api_base_url": "https://xxapi.ai/v1",
+    "popular_models": [
+      "claude-opus-5",
+      "gpt-6-astra",
+      "claude-haiku-4-5",
+      "claude-fable-5-1"
+    ],
+    "env_variable": "XXAPI_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.xxapi.ai/opencode"
+  },
+  {
+    "id": 715,
+    "name": "Zeldoc",
+    "slug": "zeldoc",
+    "category": "Specialized",
+    "website": "https://zeldoc.ai",
+    "api_base_url": "https://api.zeldoc.ai/v1",
+    "popular_models": [
+      "zdev"
+    ],
+    "env_variable": "ZELDOC_API_KEY",
+    "openai_compatible": true,
+    "notes": "Specialized model API. Docs: https://docs.zeldoc.ai"
+  },
+  {
+    "id": 716,
+    "name": "Zenifra",
+    "slug": "zenifra",
+    "category": "Gateway",
+    "website": "https://zenifra.com",
+    "api_base_url": "https://ai.zenifra.com/v1",
+    "popular_models": [
+      "zenifra/qwen3.7-plus",
+      "zenifra/glm-5.1",
+      "zenifra/qwen3.8-max",
+      "zenifra/kimi-k2.5"
+    ],
+    "env_variable": "ZENIFRA_AI_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.zenifra.com"
+  },
+  {
+    "id": 717,
+    "name": "ZeroEntropy",
+    "slug": "zeroentropy",
+    "category": "Embeddings",
+    "website": "https://www.zeroentropy.dev",
+    "api_base_url": "https://api.zeroentropy.dev/v1",
+    "popular_models": [
+      "zerank-2"
+    ],
+    "env_variable": "ZEROENTROPY_API_KEY",
+    "openai_compatible": false,
+    "notes": "Rerankers and retrieval API (POST /models/rerank); EU host eu-api.zeroentropy.dev. Docs: https://docs.zeroentropy.dev"
+  },
+  {
+    "id": 718,
+    "name": "ZeroGPU",
+    "slug": "zerogpu",
+    "category": "IaaS",
+    "website": "https://zerogpu.ai",
+    "api_base_url": "https://api.zerogpu.ai/v1",
+    "popular_models": [
+      "gpt-4.1-mini",
+      "qwen3-30b-a3b-fp8",
+      "llama-3.1-8b-instruct-fast",
+      "qwen3.6-35b-a3b"
+    ],
+    "env_variable": "ZEROGPU_API_KEY",
+    "openai_compatible": true,
+    "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.zerogpu.ai/docs/model-catalog"
+  },
+  {
+    "id": 719,
+    "name": "Zro",
+    "slug": "zro",
+    "category": "Gateway",
+    "website": "https://zro.moonmath.ai",
+    "api_base_url": "https://zro.moonmath.ai/v1",
+    "popular_models": [
+      "dolly1-security",
+      "glm-5.3",
+      "deepseek-v4.1-flash",
+      "dolly2-security"
+    ],
+    "env_variable": "ZRO_API_KEY",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://zro.moonmath.ai/"
   }
 ]
