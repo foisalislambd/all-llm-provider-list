@@ -5378,6 +5378,15 @@
     ],
     "unchain-ai": [
       "unchain-ai"
+    ],
+    "seb-ai": [
+      "seb-ai-s1",
+      "seb-ai-s1-pro",
+      "seb-ai-s2",
+      "seb-ai-coder",
+      "seb-ai-s3",
+      "seb-ai-s4",
+      "seb-ai-s4.1"
     ]
   }
 }

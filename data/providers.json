@@ -8891,5 +8891,29 @@
     "env_variable": "UNCHAIN_AI_API_KEY",
     "openai_compatible": true,
     "notes": "Single uncensored chat model behind an OpenAI-compatible endpoint with streaming and tool calls. The key is issued in the Telegram bot @unchain_uncensored_ai_bot; prepaid pay-as-you-go balance. Docs in Russian."
+  },
+  {
+    "id": 505,
+    "name": "Seb AI",
+    "slug": "seb-ai",
+    "aliases": [
+      "sebai",
+      "seb"
+    ],
+    "category": "Frontier",
+    "website": "https://sebaioffical.lovable.app",
+    "api_base_url": "https://sebaioffical.lovable.app/api/sebaiapi",
+    "popular_models": [
+      "seb-ai-s1",
+      "seb-ai-s1-pro",
+      "seb-ai-s2",
+      "seb-ai-coder",
+      "seb-ai-s3",
+      "seb-ai-s4",
+      "seb-ai-s4.1"
+    ],
+    "env_variable": "SEB_AI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Seb AI's OpenAI-compatible API providing access to its AI models."
   }
 ]
