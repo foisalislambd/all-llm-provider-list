@@ -107,11 +107,11 @@ export interface CreateServerOptions extends LoaderOptions {
 export function createServer(options: CreateServerOptions = {}): { server: McpServer; store: CatalogStore } {
   const store = options.store ?? new CatalogStore(options);
   const server = new McpServer(
-    { name: "all-llm-provider-list", version: VERSION },
+    { name: "all-ai-provider-list", version: VERSION },
     {
       capabilities: { logging: {} },
       instructions:
-        "Catalog of 700+ LLM / AI API providers (base URLs, API key env vars, OpenAI compatibility, model IDs) from github.com/foisalislambd/all-llm-provider-list. " +
+        "Catalog of 700+ LLM / AI API providers (base URLs, API key env vars, OpenAI compatibility, model IDs) from github.com/foisalislambd/all-ai-provider-list. " +
         "Typical flow: search_providers or recommend_providers → get_provider → get_client_snippet / get_env_setup. " +
         "Use search_models to find which providers serve a model (e.g. 'kimi', 'llama-3.3-70b'). Data refreshes from GitHub main automatically.",
     },
@@ -606,7 +606,7 @@ export function createServer(options: CreateServerOptions = {}): { server: McpSe
             type: "text",
             text:
               `I need an LLM/AI API provider for: ${use_case}.${constraints ? ` Constraints: ${constraints}.` : ""}\n\n` +
-              "Using the all-llm-provider-list MCP tools:\n" +
+              "Using the all-ai-provider-list MCP tools:\n" +
               "1. Call recommend_providers with my needs (and search_models if I named a model).\n" +
               "2. Shortlist 3 options and call compare_providers on them.\n" +
               "3. Recommend one, explain why in 2-3 sentences, and show get_client_snippet output for it (python-openai and curl) plus the .env line from get_env_setup.\n" +

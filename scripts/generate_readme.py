@@ -144,13 +144,13 @@ def generate_readme(providers: list[dict], model_count: int) -> str:
     models_bit = f"{model_count:,} model IDs · " if model_count else ""
     mcp_section = load_mcp_section()
 
-    return f"""# All LLM providers
+    return f"""# All AI providers
 
 **{total} providers** · {models_bit}API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated {now}.
 
-**New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-llm-provider-list-mcp`.
+**New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
 {mcp_section}## Quick start
 

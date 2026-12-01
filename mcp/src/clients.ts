@@ -1,6 +1,6 @@
 /** Ready-to-paste MCP client configs, also used by `--print-config <client>`. */
-export const PKG = "all-llm-provider-list-mcp";
-export const SERVER_NAME = "llm-providers";
+export const PKG = "all-ai-provider-list-mcp";
+export const SERVER_NAME = "ai-providers";
 
 const stdioJson = (key: string, extra: Record<string, unknown> = {}) =>
   JSON.stringify({ [key]: { [SERVER_NAME]: { ...extra, command: "npx", args: ["-y", PKG] } } }, null, 2);
@@ -22,12 +22,12 @@ export const CONFIGS: Record<string, { file: string; text: string }> = {
     text: JSON.stringify({ context_servers: { [SERVER_NAME]: { source: "custom", command: "npx", args: ["-y", PKG], env: {} } } }, null, 2),
   },
   continue: {
-    file: ".continue/mcpServers/llm-providers.yaml",
-    text: `name: LLM Providers\nversion: 0.0.1\nschema: v1\nmcpServers:\n  - name: ${SERVER_NAME}\n    command: npx\n    args:\n      - "-y"\n      - "${PKG}"`,
+    file: ".continue/mcpServers/ai-providers.yaml",
+    text: `name: AI Providers\nversion: 0.0.1\nschema: v1\nmcpServers:\n  - name: ${SERVER_NAME}\n    command: npx\n    args:\n      - "-y"\n      - "${PKG}"`,
   },
   docker: {
-    file: "(any client config; build the image first: docker build -t all-llm-provider-list-mcp -f mcp/Dockerfile .)",
-    text: JSON.stringify({ mcpServers: { [SERVER_NAME]: { command: "docker", args: ["run", "-i", "--rm", "all-llm-provider-list-mcp"] } } }, null, 2),
+    file: "(any client config; build the image first: docker build -t all-ai-provider-list-mcp -f mcp/Dockerfile .)",
+    text: JSON.stringify({ mcpServers: { [SERVER_NAME]: { command: "docker", args: ["run", "-i", "--rm", "all-ai-provider-list-mcp"] } } }, null, 2),
   },
   http: {
     file: "(clients that support Streamable HTTP; start with --http)",

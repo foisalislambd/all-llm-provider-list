@@ -217,10 +217,10 @@ describe("package", () => {
   });
 
   it("prints a config for every client", () => {
-    for (const c of CLIENTS) expect(clientConfig(c)).toContain("llm-providers");
+    for (const c of CLIENTS) expect(clientConfig(c)).toContain("ai-providers");
     expect(clientConfig("cursor")).toContain('"mcpServers"');
     expect(clientConfig("vscode")).toContain('"servers"');
-    expect(clientConfig("codex")).toContain("[mcp_servers.llm-providers]");
+    expect(clientConfig("codex")).toContain("[mcp_servers.ai-providers]");
     expect(clientConfig("nope")).toBeNull();
   });
 });

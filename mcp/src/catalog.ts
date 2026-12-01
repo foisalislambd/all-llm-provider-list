@@ -460,6 +460,6 @@ export function details(p: Provider, maxModels = 200) {
     models_source: p.models_source,
     models_updated_at: p.models_updated_at,
     source_file: `data/providers/${p.slug}.json`,
-    source_url: `https://github.com/foisalislambd/all-llm-provider-list/blob/main/data/providers/${p.slug}.json`,
+    source_url: `https://github.com/foisalislambd/all-ai-provider-list/blob/main/data/providers/${p.slug}.json`,
   };
 }

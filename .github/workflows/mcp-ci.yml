@@ -53,11 +53,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build image
-        run: docker build -t all-llm-provider-list-mcp -f mcp/Dockerfile .
+        run: docker build -t all-ai-provider-list-mcp -f mcp/Dockerfile .
       - name: Image answers --version and serves HTTP
         run: |
-          docker run --rm all-llm-provider-list-mcp --version
-          docker run -d --name mcp -p 3333:3333 -e LLM_PROVIDERS_OFFLINE=1 all-llm-provider-list-mcp --http --host 0.0.0.0
+          docker run --rm all-ai-provider-list-mcp --version
+          docker run -d --name mcp -p 3333:3333 -e LLM_PROVIDERS_OFFLINE=1 all-ai-provider-list-mcp --http --host 0.0.0.0
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:3333/health && break; sleep 1; done
           curl -fsS -X POST http://127.0.0.1:3333/mcp \
             -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
