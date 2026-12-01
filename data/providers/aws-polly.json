@@ -1,0 +1,14 @@
+{
+  "name": "AWS Polly",
+  "slug": "aws-polly",
+  "aliases": [
+    "polly"
+  ],
+  "category": "Audio",
+  "website": "https://aws.amazon.com/polly",
+  "api_base_url": "https://polly.us-east-1.amazonaws.com",
+  "popular_models": [],
+  "env_variable": "AWS_POLLY_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use AWS Secret Access Key as API key; set providerSpecificData.accessKeyId and optional region."
+}

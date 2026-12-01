@@ -1,0 +1,39 @@
+{
+  "name": "Tinfoil",
+  "slug": "tinfoil",
+  "aliases": [
+    "tinfoil-inference"
+  ],
+  "category": "IaaS",
+  "website": "https://docs.tinfoil.sh",
+  "api_base_url": "https://inference.tinfoil.sh/v1",
+  "popular_models": [
+    "deepseek-v4-1-flash",
+    "glm-5-3",
+    "glm-5-3-flash",
+    "kimi-k3",
+    "llama3-3-70b"
+  ],
+  "env_variable": "TINFOIL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Confidential inference with an OpenAI-compatible chat API.",
+  "models": [
+    "deepseek-v4-1-flash",
+    "glm-5-3",
+    "glm-5-3-flash",
+    "kimi-k3",
+    "llama3-3-70b",
+    "gemma4-31b",
+    "gpt-oss-120b",
+    "gpt-oss-safeguard-120b",
+    "pii-filter",
+    "nomic-embed-text",
+    "doc-upload",
+    "voxtral-small-24b",
+    "websearch",
+    "whisper-large-v3-turbo",
+    "qwen3-tts",
+    "voxtral-tts",
+    "voxtral-mini-4b-realtime"
+  ]
+}

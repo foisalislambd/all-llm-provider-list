@@ -1,0 +1,12 @@
+{
+  "name": "Maritalk",
+  "slug": "maritalk",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://www.maritaca.ai",
+  "api_base_url": "https://chat.maritaca.ai/api",
+  "popular_models": [],
+  "env_variable": "MARITALK_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

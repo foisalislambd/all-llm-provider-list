@@ -1,0 +1,14 @@
+{
+  "name": "Linkup Search",
+  "slug": "linkup-search",
+  "aliases": [
+    "linkup"
+  ],
+  "category": "Search",
+  "website": "https://docs.linkup.so",
+  "api_base_url": "https://api.linkup.so",
+  "popular_models": [],
+  "env_variable": "LINKUP_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key from the Linkup dashboard"
+}

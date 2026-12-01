@@ -1,0 +1,25 @@
+{
+  "name": "EBCloud",
+  "slug": "ebcloud",
+  "aliases": [
+    "eb-cloud"
+  ],
+  "category": "IaaS",
+  "website": "https://www.ebcloud.com",
+  "api_base_url": "https://maas-api.ebcloud.com/v1",
+  "popular_models": [
+    "Kimi-K2.6",
+    "GLM-5.1",
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4-Pro"
+  ],
+  "env_variable": "EBCLOUD_API_KEY",
+  "openai_compatible": true,
+  "notes": "EBCloud MaaS inference endpoint.",
+  "models": [
+    "Kimi-K2.6",
+    "GLM-5.1",
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4-Pro"
+  ]
+}

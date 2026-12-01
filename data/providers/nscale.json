@@ -1,0 +1,12 @@
+{
+  "name": "nScale",
+  "slug": "nscale",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://nscale.com",
+  "api_base_url": "https://inference.api.nscale.com/v1",
+  "popular_models": [],
+  "env_variable": "NSCALE_API_KEY",
+  "openai_compatible": true,
+  "notes": "$5 free credits on signup for inference testing"
+}

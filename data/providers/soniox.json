@@ -1,0 +1,14 @@
+{
+  "name": "Soniox",
+  "slug": "soniox",
+  "aliases": [
+    "sx"
+  ],
+  "category": "Audio",
+  "website": "https://soniox.com",
+  "api_base_url": "https://api.soniox.com",
+  "popular_models": [],
+  "env_variable": "SONIOX_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

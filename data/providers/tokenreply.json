@@ -1,0 +1,12 @@
+{
+  "name": "TokenReply",
+  "slug": "tokenreply",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.tokenreply.com",
+  "api_base_url": "https://api.tokenreply.com/v1",
+  "popular_models": [],
+  "env_variable": "TOKENREPLY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free-tagged models have model- and campaign-specific daily limits; no fixed global free quota is published.; Create a TokenReply token, then use https://api.tokenreply.com/v1 as the OpenAI-compatible base URL and confirm the selected model's current limit."
+}

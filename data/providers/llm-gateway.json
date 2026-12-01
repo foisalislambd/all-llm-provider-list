@@ -1,0 +1,26 @@
+{
+  "name": "LLM Gateway",
+  "slug": "llm-gateway",
+  "aliases": [
+    "llmgateway",
+    "theopenco-llmgateway"
+  ],
+  "category": "Gateway",
+  "website": "https://llmgateway.io",
+  "api_base_url": "https://api.llmgateway.io/v1",
+  "popular_models": [
+    "gpt-4o",
+    "claude-3-5-sonnet",
+    "gemini-2.5-pro",
+    "glm-4.7"
+  ],
+  "env_variable": "LLM_GATEWAY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; unified API with provider/model routing",
+  "models": [
+    "gpt-4o",
+    "claude-3-5-sonnet-20241022",
+    "gemini-2.5-pro",
+    "glm-4.7"
+  ]
+}

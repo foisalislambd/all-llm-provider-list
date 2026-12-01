@@ -1,0 +1,22 @@
+{
+  "name": "OVHcloud AI",
+  "slug": "ovhcloud",
+  "aliases": [
+    "ovh",
+    "ovhcloud-ai-endpoints"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+  "api_base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+  "popular_models": [
+    "Meta-Llama-3_1-70B-Instruct",
+    "Qwen2.5-72B-Instruct"
+  ],
+  "env_variable": "OVH_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU-hosted open models",
+  "models": [
+    "Meta-Llama-3_1-70B-Instruct",
+    "Qwen2.5-72B-Instruct"
+  ]
+}

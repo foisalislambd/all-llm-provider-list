@@ -1,0 +1,21 @@
+{
+  "name": "Nous Research",
+  "slug": "nous-research",
+  "aliases": [
+    "nous"
+  ],
+  "category": "Frontier",
+  "website": "https://portal.nousresearch.com/help",
+  "api_base_url": "https://inference-api.nousresearch.com/v1",
+  "popular_models": [
+    "Hermes-4-405B",
+    "Hermes-4-70B"
+  ],
+  "env_variable": "NOUS_RESEARCH_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier: 50 RPM, 500,000 TPM — no credit card; Use your Nous Portal API key.; Nous exposes an OpenAI-compatible /v1 surface with a large remote /models catalog. The /chat/completions endpoint requires a valid API key for programmatic inference.",
+  "models": [
+    "Hermes-4-405B",
+    "Hermes-4-70B"
+  ]
+}

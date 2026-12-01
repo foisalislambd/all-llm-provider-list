@@ -1,6 +1,8 @@
 # Contributing
 
-The source of truth is `data/providers.json`. `README.md` is generated from it.
+The source of truth is one file per provider: `data/providers/<slug>.json`.
+
+`README.md`, `data/providers.json`, `data/static_models.json`, and `data/id_map.json` are generated automatically after a PR is merged. **Do not edit them, and do not pick an `id`.** The slug is the identifier; stable numeric ids are assigned by the build.
 
 ## Look up a provider
 
@@ -15,11 +17,10 @@ Lookup order: exact slug, then exact name, then alias, then partial match.
 
 ## Add or update a provider
 
-Edit `data/providers.json` (append a new object, do not reuse an existing `slug`, set `id` to one more than the current max):
+Create `data/providers/<slug>.json`. The filename must match the `slug`. Leave out `id`.
 
 ```json
 {
-  "id": 398,
   "name": "New Provider",
   "slug": "new-provider",
   "aliases": ["np"],
@@ -29,21 +30,26 @@ Edit `data/providers.json` (append a new object, do not reuse an existing `slug`
   "popular_models": ["model-a", "model-b"],
   "env_variable": "NEW_PROVIDER_API_KEY",
   "openai_compatible": true,
-  "notes": "Short description"
+  "notes": "Short description",
+  "models": ["model-a", "model-b", "model-c"]
 }
 ```
 
+`models` is the full list of known model IDs for that provider (used in `data/static_models.json`). `popular_models` is the short list shown in the README. You can omit `models` if you only know a few IDs; put those in `popular_models`.
+
 Categories: `Frontier`, `IaaS`, `Sovereign / Cloud`, `Gateway`, `Aggregator`, `OAuth`, `Web Cookie`, `No-auth`, `Search`, `Audio`, `Image / Video`, `Cloud Agent`, `Embeddings`, `Specialized`, `Local`.
 
-Then add model IDs under that slug in `data/static_models.json`, regenerate the README, and refresh catalogs:
+That single file is the whole change. Do not regenerate the README, do not edit `data/providers.json`, and do not run `scripts/sync_models.py` in a provider PR.
+
+To preview locally after adding a file:
 
 ```bash
-python scripts/generate_readme.py
-python scripts/sync_models.py
+python scripts/validate.py
+python scripts/build.py
 python llm_lookup.py new-provider --models
 ```
 
-Do not edit README tables by hand.
+You still should not commit the files that `scripts/build.py` or `scripts/generate_readme.py` rewrite (`README.md`, `data/providers.json`, `data/static_models.json`, `data/id_map.json`).
 
 ## PR checklist
 
@@ -51,4 +57,5 @@ Do not edit README tables by hand.
 - At least one real model ID
 - Correct `category` and `openai_compatible`
 - No API keys or `.env` files
-- `python llm_lookup.py <slug>` works
+- Filename is `data/providers/<slug>.json` and matches `slug`
+- No `id` field

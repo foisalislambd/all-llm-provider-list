@@ -1,0 +1,14 @@
+{
+  "name": "Fal.ai",
+  "slug": "fal-ai",
+  "aliases": [
+    "fal"
+  ],
+  "category": "Image / Video",
+  "website": "https://fal.ai",
+  "api_base_url": "https://fal.run",
+  "popular_models": [],
+  "env_variable": "FAL_AI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image or video generation API."
+}

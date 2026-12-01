@@ -1,0 +1,14 @@
+{
+  "name": "ElevenLabs",
+  "slug": "elevenlabs",
+  "aliases": [
+    "el"
+  ],
+  "category": "Audio",
+  "website": "https://elevenlabs.io",
+  "api_base_url": "https://api.elevenlabs.io/v1",
+  "popular_models": [],
+  "env_variable": "ELEVENLABS_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

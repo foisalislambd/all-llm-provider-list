@@ -1,0 +1,21 @@
+{
+  "name": "Replicate",
+  "slug": "replicate",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://replicate.com",
+  "api_base_url": "https://api.replicate.com/v1",
+  "popular_models": [
+    "Open models",
+    "FLUX",
+    "video models"
+  ],
+  "env_variable": "REPLICATE_API_TOKEN",
+  "openai_compatible": false,
+  "notes": "Pay-per-run; image/audio/video too",
+  "models": [
+    "meta/meta-llama-3-70b-instruct",
+    "meta/meta-llama-3-8b-instruct",
+    "black-forest-labs/flux-schnell"
+  ]
+}

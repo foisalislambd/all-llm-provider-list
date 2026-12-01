@@ -1,0 +1,21 @@
+{
+  "name": "Mancer",
+  "slug": "mancer",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://mancer.tech",
+  "api_base_url": "https://mancer.tech/oai/v1",
+  "popular_models": [
+    "Goliath 120B",
+    "MythoMax",
+    "LumiMaid"
+  ],
+  "env_variable": "MANCER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Creative / roleplay fine-tunes",
+  "models": [
+    "goliath-120b",
+    "mythomax-l2-13b",
+    "lumimaid-v0.2-70b"
+  ]
+}

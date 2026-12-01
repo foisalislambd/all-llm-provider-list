@@ -1,0 +1,19 @@
+{
+  "name": "Writer",
+  "slug": "writer",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://dev.writer.com",
+  "api_base_url": "https://api.writer.com/v1",
+  "popular_models": [
+    "palmyra-x5",
+    "palmyra-x4"
+  ],
+  "env_variable": "WRITER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Writer Palmyra is OpenAI-compatible at https://api.writer.com/v1. palmyra-x5 offers a 1M-token context window.",
+  "models": [
+    "palmyra-x5",
+    "palmyra-x4"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Novita",
+  "slug": "novita",
+  "aliases": [
+    "novitaai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://novita.ai",
+  "api_base_url": "https://api.novita.ai/openai/v1",
+  "popular_models": [
+    "Kimi K2.5",
+    "Llama",
+    "Qwen"
+  ],
+  "env_variable": "NOVITA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Model APIs + agent sandboxes",
+  "models": [
+    "moonshotai/kimi-k2.5",
+    "meta-llama/llama-3.3-70b-instruct",
+    "qwen/qwen2.5-72b-instruct",
+    "deepseek/deepseek-v4-pro",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v3.2",
+    "moonshotai/kimi-k3",
+    "moonshotai/kimi-k2.7-code",
+    "moonshotai/kimi-k2.6",
+    "zai-org/glm-5.2",
+    "zai-org/glm-5.1",
+    "zai-org/glm-4.7",
+    "minimax/minimax-m3",
+    "minimax/minimax-m2.7",
+    "qwen/qwen3.7-max",
+    "qwen/qwen3.6-plus",
+    "qwen/qwen3.5-397b-a17b",
+    "qwen/qwen3-coder-480b-a35b-instruct",
+    "xiaomimimo/mimo-v2.5-pro",
+    "openai/gpt-oss-120b",
+    "google/gemma-4-31b-it",
+    "meta-llama/llama-3.1-8b-instruct"
+  ]
+}

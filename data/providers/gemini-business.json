@@ -1,0 +1,35 @@
+{
+  "name": "Gemini Business (Enterprise)",
+  "slug": "gemini-business",
+  "aliases": [
+    "gembiz"
+  ],
+  "category": "Web Cookie",
+  "website": "https://business.gemini.google",
+  "api_base_url": "https://business.gemini.google/home",
+  "popular_models": [
+    "gemini-3-pro",
+    "gemini-3-ultra",
+    "gemini-3-flash",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-thinking"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free for Google Workspace enterprise accounts — enterprise Gemini models (Pro, Flash, image, video) via direct StreamGenerate HTTP API. No subscription required, just enterprise SSO.; From your enterprise account: open business.gemini.google/home/cid/{your-cid}, then copy __Secure-1PSID and __Secure-1PSIDTS cookies from DevTools → Application → Cookies. Paste as a cookie header below.",
+  "models": [
+    "gemini-3-pro",
+    "gemini-3-ultra",
+    "gemini-3-flash",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-thinking",
+    "gemini-2.0-pro",
+    "gemini-2.0-flash",
+    "gemini-2.0-flash-thinking",
+    "gemini-3-pro-image",
+    "gemini-2.0-flash-image",
+    "veo-3.1-generate"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Together AI",
+  "slug": "together",
+  "aliases": [
+    "together-ai",
+    "togetherai"
+  ],
+  "category": "IaaS",
+  "website": "https://together.ai",
+  "api_base_url": "https://api.together.xyz/v1",
+  "popular_models": [
+    "Llama 3.3",
+    "DeepSeek-V4",
+    "Qwen",
+    "FLUX.1"
+  ],
+  "env_variable": "TOGETHER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Large catalog + fine-tuning",
+  "models": [
+    "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "meta-llama/Llama-3.1-405B-Instruct-Turbo",
+    "deepseek-ai/DeepSeek-R1",
+    "Qwen/Qwen2.5-72B-Instruct-Turbo",
+    "mistralai/Mixtral-8x22B-Instruct-v0.1",
+    "black-forest-labs/FLUX.1-schnell",
+    "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
+    "meta-llama/Llama-Vision-Free",
+    "deepseek-ai/DeepSeek-R1-Distill-Llama-70B-Free",
+    "Qwen/Qwen3-235B-A22B",
+    "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AnyAPI AI",
+  "slug": "anyapi",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://anyapi.ai",
+  "api_base_url": "https://api.anyapi.ai/v1",
+  "popular_models": [],
+  "env_variable": "ANYAPI_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: 100,000 ANY Tokens/day and 100 RPM for eligible Free/Basic models; no credit card required.; Create and verify an AnyAPI account, then use https://api.anyapi.ai/v1 as the OpenAI-compatible base URL."
+}

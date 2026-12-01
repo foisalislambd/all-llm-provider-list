@@ -1,0 +1,19 @@
+{
+  "name": "Jev Agent",
+  "slug": "jev-agent",
+  "aliases": [
+    "jagent",
+    "jev-agent.com"
+  ],
+  "category": "Specialized",
+  "website": "https://jev-agent.com/api-access",
+  "api_base_url": "https://jev-agent.com/api/v1",
+  "popular_models": [
+    "jev-latest",
+    "jev-1.13.0",
+    "jev-preview"
+  ],
+  "env_variable": "JEV_AGENT_KEY",
+  "openai_compatible": false,
+  "notes": "Independent Jev AI model API (unofficial relay for TypeSafe Jev / System One). Free jv_live_ key: 5 credits/month (1 credit = 1k input tokens). POST /systemone, /classify, /decisions. Not affiliated with TypeSafe AI."
+}

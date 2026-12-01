@@ -1,0 +1,17 @@
+{
+  "name": "OpenInference",
+  "slug": "openinference",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://openinference.ai",
+  "api_base_url": "Tracing / observability",
+  "popular_models": [
+    "LLM telemetry"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Execution graph tracing",
+  "models": [
+    "tracing-only"
+  ]
+}

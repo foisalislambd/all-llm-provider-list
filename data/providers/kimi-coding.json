@@ -1,0 +1,14 @@
+{
+  "name": "Kimi Code CLI",
+  "slug": "kimi-coding",
+  "aliases": [
+    "kmc"
+  ],
+  "category": "OAuth",
+  "website": "https://www.kimi.com/code",
+  "api_base_url": "OAuth (provider-specific)",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Sign in with the same Kimi account used by Kimi Code CLI."
+}

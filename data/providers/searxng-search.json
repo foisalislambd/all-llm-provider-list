@@ -1,0 +1,14 @@
+{
+  "name": "SearXNG Search",
+  "slug": "searxng-search",
+  "aliases": [
+    "searxng"
+  ],
+  "category": "Search",
+  "website": "https://docs.searxng.org",
+  "api_base_url": "http://localhost:8080",
+  "popular_models": [],
+  "env_variable": "SEARXNG_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "API key is optional. Set your SearXNG base URL. Some instances may require a bearer token for access."
+}

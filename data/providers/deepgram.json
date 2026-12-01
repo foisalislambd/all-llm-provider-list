@@ -1,0 +1,14 @@
+{
+  "name": "Deepgram",
+  "slug": "deepgram",
+  "aliases": [
+    "dg"
+  ],
+  "category": "Audio",
+  "website": "https://deepgram.com",
+  "api_base_url": "https://api.deepgram.com/v1",
+  "popular_models": [],
+  "env_variable": "DEEPGRAM_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

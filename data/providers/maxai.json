@@ -1,0 +1,14 @@
+{
+  "name": "MaxAI",
+  "slug": "maxai",
+  "aliases": [
+    "mx"
+  ],
+  "category": "Web Cookie",
+  "website": "https://www.maxai.co",
+  "api_base_url": "https://api.maxai.me",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Sign in once (email code or browser) to mint a MaxAI access token."
+}

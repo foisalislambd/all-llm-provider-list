@@ -1,0 +1,14 @@
+{
+  "name": "RunPod Serverless",
+  "slug": "runpod",
+  "aliases": [
+    "runpod-vllm"
+  ],
+  "category": "IaaS",
+  "website": "https://docs.runpod.io/serverless/vllm/openai-compatibility",
+  "api_base_url": "https://api.runpod.ai/v2/{endpoint_id}/openai/v1",
+  "popular_models": [],
+  "env_variable": "RUNPOD_API_KEY",
+  "openai_compatible": true,
+  "notes": "Replace {endpoint_id}. The model id is the name served by that vLLM worker."
+}

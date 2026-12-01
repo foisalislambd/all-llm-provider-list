@@ -1,0 +1,29 @@
+{
+  "name": "Blackbox Web (Subscription)",
+  "slug": "blackbox-web",
+  "aliases": [
+    "bb-web"
+  ],
+  "category": "Web Cookie",
+  "website": "https://app.blackbox.ai",
+  "api_base_url": "https://app.blackbox.ai/api/chat",
+  "popular_models": [
+    "gpt-4-turbo",
+    "gpt-4",
+    "gpt-3.5-turbo",
+    "claude-3-opus",
+    "claude-3-sonnet",
+    "gemini-pro"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste your __Secure-authjs.session-token value or full cookie header from app.blackbox.ai",
+  "models": [
+    "gpt-4-turbo",
+    "gpt-4",
+    "gpt-3.5-turbo",
+    "claude-3-opus",
+    "claude-3-sonnet",
+    "gemini-pro"
+  ]
+}

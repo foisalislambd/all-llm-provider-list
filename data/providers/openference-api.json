@@ -1,0 +1,19 @@
+{
+  "name": "Openference API",
+  "slug": "openference-api",
+  "aliases": [
+    "ofa"
+  ],
+  "category": "IaaS",
+  "website": "https://openference.com",
+  "api_base_url": "https://api.openference.com/v1",
+  "popular_models": [
+    "GLM-5.2"
+  ],
+  "env_variable": "OPENFERENCE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: 3-day trial with open-source models — no credit card required",
+  "models": [
+    "GLM-5.2"
+  ]
+}

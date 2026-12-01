@@ -1,0 +1,19 @@
+{
+  "name": "Dahl",
+  "slug": "dahl",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://inference.dahl.global",
+  "api_base_url": "https://inference.dahl.global/v1",
+  "popular_models": [
+    "MiniMaxAI/MiniMax-M2.7",
+    "moonshotai/Kimi-K2.6"
+  ],
+  "env_variable": "DAHL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free — MiniMax M2.7, Kimi K2.6. Click 'Add Account' to auto-generate a token, or add your own API key.; Click 'Add Account' to auto-generate a token, or add a manual API key.; Auto-generate a token or paste your own API key.; Dahl auto-generates tokens via https://inference.dahl.global/tokens. No signup needed. Rate limits apply. You can also add your own API key.",
+  "models": [
+    "MiniMaxAI/MiniMax-M2.7",
+    "moonshotai/Kimi-K2.6"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Kilo Gateway",
+  "slug": "kilo-gateway",
+  "aliases": [
+    "kg"
+  ],
+  "category": "Gateway",
+  "website": "https://kilo.ai",
+  "api_base_url": "https://api.kilo.ai/api/gateway",
+  "popular_models": [
+    "kilo-auto/frontier",
+    "kilo-auto/balanced",
+    "kilo-auto/free",
+    "nvidia/nemotron-3-super-120b-a12b:free",
+    "minimax/minimax-m2.5:free",
+    "arcee-ai/trinity-large-preview:free"
+  ],
+  "env_variable": "KILO_GATEWAY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy.",
+  "models": [
+    "kilo-auto/frontier",
+    "kilo-auto/balanced",
+    "kilo-auto/free",
+    "nvidia/nemotron-3-super-120b-a12b:free",
+    "minimax/minimax-m2.5:free",
+    "arcee-ai/trinity-large-preview:free"
+  ]
+}

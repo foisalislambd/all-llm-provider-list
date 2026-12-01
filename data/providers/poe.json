@@ -1,0 +1,21 @@
+{
+  "name": "Poe",
+  "slug": "poe",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://creator.poe.com/api-reference",
+  "api_base_url": "https://api.poe.com",
+  "popular_models": [
+    "gpt-5.2",
+    "claude-opus-4.8",
+    "gemini-3.0-pro"
+  ],
+  "env_variable": "POE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Bearer API key for the Poe OpenAI-compatible API.; Poe exposes OpenAI-compatible chat and responses on https://api.poe.com/v1, with authenticated balance checks on /usage/current_balance.",
+  "models": [
+    "gpt-5.2",
+    "claude-opus-4.8",
+    "gemini-3.0-pro"
+  ]
+}

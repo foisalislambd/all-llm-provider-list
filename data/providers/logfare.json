@@ -1,0 +1,12 @@
+{
+  "name": "Logfare",
+  "slug": "logfare",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://logfare.ai",
+  "api_base_url": "https://logfare.ai/v1",
+  "popular_models": [],
+  "env_variable": "LOGFARE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free OpenAI-compatible inference — no rate limits, no card. Logfare logs every request (prompts, completions, metadata) for internal research; opt out at /consent. Read https://logfare.ai/tos and https://logfare.ai/privacy before use.; Create a free account at https://logfare.ai/register (username/password, no email verification) to get an instant API key, then paste it here as a Bearer token.; Create a free API k…"
+}

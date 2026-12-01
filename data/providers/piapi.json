@@ -1,0 +1,12 @@
+{
+  "name": "PiAPI",
+  "slug": "piapi",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://piapi.ai",
+  "api_base_url": "https://api.piapi.ai",
+  "popular_models": [],
+  "env_variable": "PIAPI_KEY",
+  "openai_compatible": false,
+  "notes": "Multi-vendor model marketplace under one API key."
+}

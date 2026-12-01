@@ -1,0 +1,27 @@
+{
+  "name": "CloudFerro Sherlock",
+  "slug": "cloudferro",
+  "aliases": [
+    "sherlock"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://docs.sherlock.cloudferro.com/",
+  "api_base_url": "https://api-sherlock.cloudferro.com/openai/v1",
+  "popular_models": [
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "MiniMaxAI/MiniMax-M2.5",
+    "openai/gpt-oss-120b",
+    "speakleash/Bielik-11B-v2.6-Instruct",
+    "speakleash/Bielik-11B-v3.0-Instruct"
+  ],
+  "env_variable": "CLOUDFERRO_SHERLOCK_API_KEY",
+  "openai_compatible": true,
+  "notes": "CloudFerro Sherlock EU inference, including Bielik.",
+  "models": [
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "MiniMaxAI/MiniMax-M2.5",
+    "openai/gpt-oss-120b",
+    "speakleash/Bielik-11B-v2.6-Instruct",
+    "speakleash/Bielik-11B-v3.0-Instruct"
+  ]
+}

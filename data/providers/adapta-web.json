@@ -1,0 +1,30 @@
+{
+  "name": "Adapta.org (Adapta One Web)",
+  "slug": "adapta-web",
+  "aliases": [
+    "adp-web"
+  ],
+  "category": "Web Cookie",
+  "website": "https://agent.adapta.one",
+  "api_base_url": "https://agent.adapta.one/api/chat/stream/v1",
+  "popular_models": [
+    "adapta-one",
+    "adapta-gpt",
+    "adapta-claude",
+    "adapta-gemini",
+    "adapta-grok",
+    "adapta-deepseek"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste your __client cookie value from .clerk.agent.adapta.one (DevTools → Application → Cookies)",
+  "models": [
+    "adapta-one",
+    "adapta-gpt",
+    "adapta-claude",
+    "adapta-gemini",
+    "adapta-grok",
+    "adapta-deepseek",
+    "adapta-llama"
+  ]
+}

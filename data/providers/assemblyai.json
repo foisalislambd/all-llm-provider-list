@@ -1,0 +1,14 @@
+{
+  "name": "AssemblyAI",
+  "slug": "assemblyai",
+  "aliases": [
+    "aai"
+  ],
+  "category": "Audio",
+  "website": "https://assemblyai.com",
+  "api_base_url": "https://api.assemblyai.com/v2",
+  "popular_models": [],
+  "env_variable": "ASSEMBLYAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

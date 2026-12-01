@@ -1,0 +1,14 @@
+{
+  "name": "Jina Reader (r.jina.ai)",
+  "slug": "jina-reader",
+  "aliases": [
+    "jr"
+  ],
+  "category": "Search",
+  "website": "https://jina.ai/reader",
+  "api_base_url": "https://r.jina.ai",
+  "popular_models": [],
+  "env_variable": "JINA_READER_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key for r.jina.ai URL-to-markdown (/v1/web/fetch only). Does not serve /v1/embeddings or /v1/rerank. The same Jina token as Foundation API works; Reader / r.jina.ai only — not embeddings or rerank. Free tier: 1M fetches/month."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Gemini Web (Free)",
+  "slug": "gemini-web",
+  "aliases": [
+    "gweb"
+  ],
+  "category": "Web Cookie",
+  "website": "https://gemini.google.com",
+  "api_base_url": "https://gemini.google.com/app",
+  "popular_models": [
+    "gemini-3.1-pro",
+    "gemini-3.7-flash",
+    "gemini-3.1-flash-lite"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the full cookie header, the __Secure-1PSID value, or the JSON export containing cookies from gemini.google.com. Include __Secure-1PSIDTS and __Secure-1PSIDCC when available.",
+  "models": [
+    "gemini-3.1-pro",
+    "gemini-3.7-flash",
+    "gemini-3.1-flash-lite"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Brave Search",
+  "slug": "brave-search",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://brave.com/search/api",
+  "api_base_url": "https://api.search.brave.com/res/v1",
+  "popular_models": [],
+  "env_variable": "BRAVE_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Subscription token from Brave Search API dashboard"
+}

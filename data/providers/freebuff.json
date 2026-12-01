@@ -1,0 +1,30 @@
+{
+  "name": "Freebuff",
+  "slug": "freebuff",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://freebuff.com",
+  "api_base_url": "https://www.codebuff.com/api/v1",
+  "popular_models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+    "openai/gpt-5.6-luna",
+    "minimax/minimax-m3",
+    "mimo/mimo-v2.5",
+    "z-ai/glm-5.2"
+  ],
+  "env_variable": "FREEBUFF_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free Codebuff / Freebuff AI models.; Enter Freebuff / Codebuff Auth Token (obtained via CLI login or automated harvester).; Token is authenticated against Codebuff upstream session pool.",
+  "models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+    "openai/gpt-5.6-luna",
+    "minimax/minimax-m3",
+    "mimo/mimo-v2.5",
+    "z-ai/glm-5.2",
+    "crof/kimi-k3-eco",
+    "anthropic/claude-fable-5",
+    "meta/muse-spark-1.2-contributor"
+  ]
+}

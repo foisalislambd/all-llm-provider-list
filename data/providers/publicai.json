@@ -1,0 +1,12 @@
+{
+  "name": "PublicAI",
+  "slug": "publicai",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://publicai.co",
+  "api_base_url": "https://api.publicai.co/v1",
+  "popular_models": [],
+  "env_variable": "PUBLICAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Requires an API key — one-time signup credit, then paid"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NanoGPT",
+  "slug": "nanogpt",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://nano-gpt.com",
+  "api_base_url": "https://nano-gpt.com/api/v1",
+  "popular_models": [],
+  "env_variable": "NANOGPT_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy."
+}

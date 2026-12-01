@@ -1,0 +1,31 @@
+{
+  "name": "KIE.AI",
+  "slug": "kie",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://kie.ai",
+  "api_base_url": "https://api.kie.ai/v1",
+  "popular_models": [
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "claude-haiku-4-5",
+    "gpt-5-6-sol",
+    "gpt-5-6-terra"
+  ],
+  "env_variable": "KIE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Image or video generation API.",
+  "models": [
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "claude-haiku-4-5",
+    "gpt-5-6-sol",
+    "gpt-5-6-terra",
+    "gpt-5-6-luna",
+    "gemini-3-1-pro",
+    "gemini-3-7-flash",
+    "grok-4-6"
+  ]
+}

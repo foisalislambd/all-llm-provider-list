@@ -1,0 +1,19 @@
+{
+  "name": "Anyscale Endpoints",
+  "slug": "anyscale",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://app.endpoints.anyscale.com",
+  "api_base_url": "https://api.endpoints.anyscale.com/v1",
+  "popular_models": [
+    "Llama 3.3 70B",
+    "Mixtral 8x22B"
+  ],
+  "env_variable": "ANYSCALE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Ray-based model serving",
+  "models": [
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "mistralai/Mixtral-8x22B-Instruct-v0.1"
+  ]
+}

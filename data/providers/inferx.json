@@ -1,0 +1,34 @@
+{
+  "name": "InferX",
+  "slug": "inferx",
+  "aliases": [
+    "inferx-net"
+  ],
+  "category": "IaaS",
+  "website": "https://www.inferx.net",
+  "api_base_url": "https://model.inferx.net/v1",
+  "popular_models": [
+    "gemma-4-31B-it-fp8",
+    "Qwen3.6-35B-A3B-fp8-no-thinking",
+    "Devstral-2-123B-Instruct-2512-int4-AutoRound",
+    "Qwen3.6-27B-FP8",
+    "Qwen3-Coder-Next-FP8"
+  ],
+  "env_variable": "INFERX_API_KEY",
+  "openai_compatible": true,
+  "notes": "InferX serverless endpoints. Requests need a tenant-scoped API key.",
+  "models": [
+    "gemma-4-31B-it-fp8",
+    "Qwen3.6-35B-A3B-fp8-no-thinking",
+    "Devstral-2-123B-Instruct-2512-int4-AutoRound",
+    "Qwen3.6-27B-FP8",
+    "Qwen3-Coder-Next-FP8",
+    "Qwen3-Coder-Next-FP8-no-thinking",
+    "mimo-v25",
+    "Qwen3-Embedding-8B",
+    "Qwen3.6-35B-A3B-FP8",
+    "Ornith-1.0-35B-FP8",
+    "Agents-A1",
+    "deepseek-v4-flash"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "FreeInference",
+  "slug": "freeinference",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://freeinference.org",
+  "api_base_url": "https://freeinference.org/v1",
+  "popular_models": [],
+  "env_variable": "FREEINFERENCE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free research access without a card; non-Harvard applicants require manual approval and no numeric quota is publicly guaranteed.; Apply for a FreeInference key, then use https://freeinference.org/v1 as the OpenAI-compatible base URL. Terms allow prompt/response logging and possible publication of anonymized research data; never send sensitive or production data."
+}

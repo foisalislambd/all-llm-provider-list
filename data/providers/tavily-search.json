@@ -1,0 +1,12 @@
+{
+  "name": "Tavily Search",
+  "slug": "tavily-search",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://tavily.com",
+  "api_base_url": "https://api.tavily.com",
+  "popular_models": [],
+  "env_variable": "TAVILY_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "API key from app.tavily.com (format: tvly-...)"
+}

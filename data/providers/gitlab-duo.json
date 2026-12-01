@@ -1,0 +1,26 @@
+{
+  "name": "GitLab Duo",
+  "slug": "gitlab-duo",
+  "aliases": [
+    "gitlab",
+    "duo-chat"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://about.gitlab.com/gitlab-duo/",
+  "api_base_url": "https://gitlab.com/api/v4/ai",
+  "popular_models": [
+    "duo-chat-haiku-4-5",
+    "duo-chat-sonnet-4-5",
+    "duo-chat-opus-4-5"
+  ],
+  "env_variable": "GITLAB_TOKEN",
+  "openai_compatible": false,
+  "notes": "OpenCode-supported; OAuth or PAT; Premium/Ultimate; set GITLAB_INSTANCE_URL for self-hosted; GitLab personal access token for the public Code Suggestions API. Configure a self-hosted base URL when not using gitlab.com.",
+  "models": [
+    "duo-chat-haiku-4-5",
+    "duo-chat-sonnet-4-5",
+    "duo-chat-opus-4-5",
+    "claude-sonnet-4-6",
+    "claude-haiku-4-5"
+  ]
+}

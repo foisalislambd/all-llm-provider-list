@@ -1,0 +1,25 @@
+{
+  "name": "FreeModel.dev",
+  "slug": "freemodel-dev",
+  "aliases": [
+    "fmd"
+  ],
+  "category": "Gateway",
+  "website": "https://freemodel.dev",
+  "api_base_url": "https://api.freemodel.dev/v1",
+  "popular_models": [
+    "gpt-5.5",
+    "gpt-5.4",
+    "gpt-5.4-mini",
+    "gpt-5.3-codex"
+  ],
+  "env_variable": "FREEMODEL_DEV_API_KEY",
+  "openai_compatible": true,
+  "notes": "$300 free credits on signup — no credit card required. Access GPT-5.4 and GPT-5.5 (OpenAI's latest flagship models) through an OpenAI-compatible API.; Get $300 free API credits at https://freemodel.dev — no payment info required. OpenAI-compatible endpoint. GPT-5.4 and GPT-5.5 models available.",
+  "models": [
+    "gpt-5.5",
+    "gpt-5.4",
+    "gpt-5.4-mini",
+    "gpt-5.3-codex"
+  ]
+}

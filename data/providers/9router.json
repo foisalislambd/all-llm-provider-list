@@ -1,0 +1,14 @@
+{
+  "name": "9router",
+  "slug": "9router",
+  "aliases": [
+    "nr"
+  ],
+  "category": "Gateway",
+  "website": "https://www.npmjs.com/package/9router",
+  "api_base_url": "http://localhost:20130/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy."
+}

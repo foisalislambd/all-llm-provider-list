@@ -1,0 +1,23 @@
+{
+  "name": "Ant Ling / Ring (inclusionAI)",
+  "slug": "ant-ling",
+  "aliases": [
+    "ling"
+  ],
+  "category": "Frontier",
+  "website": "https://developer.ant-ling.com/en/docs",
+  "api_base_url": "https://api.ant-ling.com/v1",
+  "popular_models": [
+    "Ling-2.6-1T",
+    "Ring-2.6-1T",
+    "Ling-2.6-flash"
+  ],
+  "env_variable": "ANT_LING_API_KEY",
+  "openai_compatible": true,
+  "notes": "500,000 free tokens per day per account (resets 02:00 UTC+8, no rollover); Register and create an API key at the Ant Ling API console (https://chat.ant-ling.com/open), then paste it here.; the provider is OpenAI-compatible and also exposes an Anthropic-compatible surface.",
+  "models": [
+    "Ling-2.6-1T",
+    "Ring-2.6-1T",
+    "Ling-2.6-flash"
+  ]
+}

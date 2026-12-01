@@ -1,0 +1,12 @@
+{
+  "name": "FenayAI",
+  "slug": "fenayai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://fenayai.com",
+  "api_base_url": "https://api.fenayai.com/v1",
+  "popular_models": [],
+  "env_variable": "FENAYAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key for the FenayAI OpenAI-compatible gateway."
+}

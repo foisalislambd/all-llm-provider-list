@@ -1,0 +1,27 @@
+{
+  "name": "Voyage AI",
+  "slug": "voyage",
+  "aliases": [
+    "voyageai",
+    "voyage-ai"
+  ],
+  "category": "Embeddings",
+  "website": "https://www.voyageai.com",
+  "api_base_url": "https://api.voyageai.com/v1",
+  "popular_models": [
+    "voyage-3",
+    "voyage-3-lite",
+    "rerank-2"
+  ],
+  "env_variable": "VOYAGE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Top-tier retrieval embeddings & rerankers",
+  "models": [
+    "voyage-3",
+    "voyage-3-lite",
+    "voyage-3-large",
+    "voyage-code-3",
+    "rerank-2",
+    "rerank-2-lite"
+  ]
+}

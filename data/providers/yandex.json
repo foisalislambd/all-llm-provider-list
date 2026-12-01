@@ -1,0 +1,26 @@
+{
+  "name": "Yandex Cloud AI Studio",
+  "slug": "yandex",
+  "aliases": [
+    "yandexgpt",
+    "yandex-ai-studio"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://yandex.cloud/en/docs/ai-studio/",
+  "api_base_url": "https://ai.api.cloud.yandex.net/v1",
+  "popular_models": [
+    "gpt://<folder_ID>/yandexgpt/latest",
+    "gpt://<folder_ID>/yandexgpt-lite/latest",
+    "gpt://<folder_ID>/qwen3-235b-a22b-fp8/latest",
+    "gpt://<folder_ID>/gpt-oss-120b/latest"
+  ],
+  "env_variable": "YANDEX_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible. Model URIs look like gpt://<folder_ID>/yandexgpt/latest.",
+  "models": [
+    "gpt://<folder_ID>/yandexgpt/latest",
+    "gpt://<folder_ID>/yandexgpt-lite/latest",
+    "gpt://<folder_ID>/qwen3-235b-a22b-fp8/latest",
+    "gpt://<folder_ID>/gpt-oss-120b/latest"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "DeepInfra",
+  "slug": "deepinfra",
+  "aliases": [
+    "deep-infra"
+  ],
+  "category": "IaaS",
+  "website": "https://deepinfra.com",
+  "api_base_url": "https://api.deepinfra.com/v1/openai",
+  "popular_models": [
+    "Llama 3.3",
+    "Qwen 3",
+    "DeepSeek-V4",
+    "Mistral"
+  ],
+  "env_variable": "DEEPINFRA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Aggressive open-model pricing"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OfoxAI",
+  "slug": "ofoxai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://ofox.ai",
+  "api_base_url": "https://api.ofox.ai/v1",
+  "popular_models": [],
+  "env_variable": "OFOXAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "The current catalog advertises 10+ free models without a public numeric quota; review upstream provenance, retention and training terms before production use.; Create an OfoxAI Bearer key, then use https://api.ofox.ai/v1 as the OpenAI-compatible base URL. This integration covers the OpenAI surface only."
+}

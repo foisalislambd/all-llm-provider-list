@@ -1,0 +1,32 @@
+{
+  "name": "Volcengine Ark Coding Plan",
+  "slug": "volcengine-coding-plan",
+  "aliases": [
+    "vecp"
+  ],
+  "category": "Frontier",
+  "website": "https://console.volcengine.com/ark/region:cn-beijing/subscription/coding-plan",
+  "api_base_url": "https://ark.cn-beijing.volces.com/api/coding/v3",
+  "popular_models": [
+    "doubao-seed-2-1-turbo",
+    "doubao-seed-2.0-lite",
+    "deepseek-v4-flash",
+    "glm-5.2",
+    "kimi-k2.7-code",
+    "minimax-m3"
+  ],
+  "env_variable": "VOLCENGINE_CODING_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Connect your Volcano Engine account or use an Ark Coding Plan subscription API key.",
+  "models": [
+    "doubao-seed-2-1-turbo",
+    "doubao-seed-2.0-lite",
+    "deepseek-v4-flash",
+    "glm-5.2",
+    "kimi-k2.7-code",
+    "minimax-m3",
+    "deepseek-v4-pro",
+    "minimax-m2.7",
+    "kimi-k2.6"
+  ]
+}

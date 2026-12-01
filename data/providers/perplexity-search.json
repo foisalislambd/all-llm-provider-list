@@ -1,0 +1,14 @@
+{
+  "name": "Perplexity Search",
+  "slug": "perplexity-search",
+  "aliases": [
+    "pplx-search"
+  ],
+  "category": "Search",
+  "website": "https://docs.perplexity.ai/guides/search-quickstart",
+  "api_base_url": "https://api.perplexity.ai",
+  "popular_models": [],
+  "env_variable": "PERPLEXITY_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Same API key as Perplexity (pplx-...)"
+}

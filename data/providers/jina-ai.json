@@ -1,0 +1,14 @@
+{
+  "name": "Jina AI (Foundation API)",
+  "slug": "jina-ai",
+  "aliases": [
+    "jina"
+  ],
+  "category": "Embeddings",
+  "website": "https://jina.ai",
+  "api_base_url": "https://api.jina.ai/v1",
+  "popular_models": [],
+  "env_variable": "JINA_AI_API_KEY",
+  "openai_compatible": false,
+  "notes": "10M free tokens on signup (non-commercial), no credit card required; Bearer API key for api.jina.ai — embeddings, rerank, classify, segment, and search. Dashboard keys take precedence over JINA_AI_API_KEY. This is not the Reader / r.jina.ai card and does not fetch URLs."
+}

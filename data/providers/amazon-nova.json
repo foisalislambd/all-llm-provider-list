@@ -1,0 +1,21 @@
+{
+  "name": "Amazon Nova",
+  "slug": "amazon-nova",
+  "aliases": [
+    "nova-api"
+  ],
+  "category": "Frontier",
+  "website": "https://nova.amazon.com",
+  "api_base_url": "https://api.nova.amazon.com/v1",
+  "popular_models": [
+    "nova-2-pro-v1",
+    "nova-2-lite-v1"
+  ],
+  "env_variable": "NOVA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Amazon's first-party Nova API, separate from Bedrock.",
+  "models": [
+    "nova-2-pro-v1",
+    "nova-2-lite-v1"
+  ]
+}

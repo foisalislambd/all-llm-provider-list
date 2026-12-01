@@ -1,0 +1,19 @@
+{
+  "name": "Requesty",
+  "slug": "requesty",
+  "aliases": [
+    "requestyai"
+  ],
+  "category": "Gateway",
+  "website": "https://requesty.ai",
+  "api_base_url": "https://router.requesty.ai/v1",
+  "popular_models": [
+    "Multi-provider routing"
+  ],
+  "env_variable": "REQUESTY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Auto-failover between providers",
+  "models": [
+    "multi-provider-routed"
+  ]
+}

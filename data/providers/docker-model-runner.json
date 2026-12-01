@@ -1,0 +1,14 @@
+{
+  "name": "Docker Model Runner",
+  "slug": "docker-model-runner",
+  "aliases": [
+    "dmr"
+  ],
+  "category": "Local",
+  "website": "https://docs.docker.com/ai/model-runner",
+  "api_base_url": "http://localhost:12434/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the local Docker Model Runner OpenAI-compatible base URL (default: http://localhost:12434/v1)."
+}

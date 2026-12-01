@@ -1,0 +1,34 @@
+{
+  "name": "Blackbox AI",
+  "slug": "blackbox",
+  "aliases": [
+    "bb"
+  ],
+  "category": "Frontier",
+  "website": "https://blackbox.ai",
+  "api_base_url": "https://api.blackbox.ai/v1",
+  "popular_models": [
+    "claude-fable-5",
+    "claude-opus-4.8",
+    "claude-sonnet-5",
+    "claude-sonnet-4.6",
+    "gpt-5.5",
+    "gpt-5.4-pro"
+  ],
+  "env_variable": "BLACKBOX_API_KEY",
+  "openai_compatible": true,
+  "notes": "Limited free access is available through Blackbox; model availability and account limits apply",
+  "models": [
+    "claude-fable-5",
+    "claude-opus-4.8",
+    "claude-sonnet-5",
+    "claude-sonnet-4.6",
+    "gpt-5.5",
+    "gpt-5.4-pro",
+    "gpt-5.4",
+    "gpt-5.3-codex",
+    "gpt-5.4-nano",
+    "deepseek-v4-flash",
+    "grok-4.3"
+  ]
+}

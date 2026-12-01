@@ -1,0 +1,38 @@
+{
+  "name": "CodeBuddy CN",
+  "slug": "codebuddy-cn",
+  "aliases": [
+    "cbcn"
+  ],
+  "category": "OAuth",
+  "website": "https://copilot.tencent.com",
+  "api_base_url": "https://copilot.tencent.com/v2",
+  "popular_models": [
+    "glm-5.2",
+    "glm-5.1",
+    "glm-5.0",
+    "glm-5.0-turbo",
+    "glm-5v-turbo",
+    "minimax-m3"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Tencent CodeBuddy CN (copilot.tencent.com). Sign in via the official CLI device-code flow, or paste a direct API key (sent as Authorization: Bearer). Catalog: GLM / Kimi / MiniMax / DeepSeek / Hunyuan.",
+  "models": [
+    "glm-5.2",
+    "glm-5.1",
+    "glm-5.0",
+    "glm-5.0-turbo",
+    "glm-5v-turbo",
+    "minimax-m3",
+    "minimax-m2.7",
+    "kimi-k2.7",
+    "kimi-k2.6",
+    "kimi-k2.5",
+    "hy3-preview",
+    "hy3",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "deepseek-v3-2-volc"
+  ]
+}

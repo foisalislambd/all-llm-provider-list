@@ -1,0 +1,32 @@
+{
+  "name": "Trae",
+  "slug": "trae",
+  "aliases": [
+    "tr"
+  ],
+  "category": "OAuth",
+  "website": "https://trae.ai",
+  "api_base_url": "https://core-normal.trae.ai/api/remote/v1",
+  "popular_models": [
+    "auto",
+    "work",
+    "gemini-3.1-pro",
+    "gemini-3-flash-solo",
+    "minimax-m3",
+    "minimax-m2.7"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Trae is an AI-native IDE by ByteDance (SOLO remote agent). Authorize via trae.ai in the popup, or sign in at solo.trae.ai and paste the Cloud-IDE-JWT (sent as 'Authorization: Cloud-IDE-JWT <token>', ~14-day lifetime) as the access token; web_id/biz_user_id/user_unique_id/scope/tenant/region propagate via providerSpecificData. No headless refresh for pasted tokens — re-paste on expiry.",
+  "models": [
+    "auto",
+    "work",
+    "gemini-3.1-pro",
+    "gemini-3-flash-solo",
+    "minimax-m3",
+    "minimax-m2.7",
+    "kimi-k2.5",
+    "gpt-5.4",
+    "gpt-5.2"
+  ]
+}

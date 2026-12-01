@@ -1,0 +1,12 @@
+{
+  "name": "Antigravity CLI",
+  "slug": "agy",
+  "aliases": [],
+  "category": "OAuth",
+  "website": "https://antigravity.google",
+  "api_base_url": "OAuth (provider-specific)",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Import your Antigravity CLI (`agy`) login (paste/upload its token file), auto-detect a local CLI login, or sign in with Google. Shares the Antigravity backend (incl. Claude models)."
+}

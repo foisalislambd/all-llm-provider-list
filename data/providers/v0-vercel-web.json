@@ -1,0 +1,12 @@
+{
+  "name": "v0 Vercel Web (Code Gen)",
+  "slug": "v0-vercel-web",
+  "aliases": [],
+  "category": "Web Cookie",
+  "website": "https://v0.dev",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Paste your session cookie from v0.dev (DevTools → Application → Cookies)"
+}

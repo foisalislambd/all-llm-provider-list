@@ -1,0 +1,12 @@
+{
+  "name": "Topaz",
+  "slug": "topaz",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://topazlabs.com",
+  "api_base_url": "https://api.topazlabs.com",
+  "popular_models": [],
+  "env_variable": "TOPAZ_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image or video generation API."
+}

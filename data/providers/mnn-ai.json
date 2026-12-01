@@ -1,0 +1,12 @@
+{
+  "name": "MNN AI",
+  "slug": "mnn-ai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://mnnai.ru",
+  "api_base_url": "https://api.mnnai.ru/v1",
+  "popular_models": [],
+  "env_variable": "MNN_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: $1 monthly credits, 10 RPM and access only to models marked Free.; Create an MNN AI API key, then use the primary https://api.mnnai.ru/v1 OpenAI-compatible endpoint. Review jurisdiction, privacy and regional data-transfer requirements before use."
+}

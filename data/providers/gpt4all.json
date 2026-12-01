@@ -1,0 +1,19 @@
+{
+  "name": "GPT4All",
+  "slug": "gpt4all",
+  "aliases": [
+    "gpt4all-server"
+  ],
+  "category": "Local",
+  "website": "https://github.com/nomic-ai/gpt4all/wiki/Local-API-Server",
+  "api_base_url": "http://localhost:4891/v1",
+  "popular_models": [
+    "Phi-3 Mini Instruct"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "GPT4All desktop local server. Enable it in Settings. Default port 4891.",
+  "models": [
+    "Phi-3 Mini Instruct"
+  ]
+}

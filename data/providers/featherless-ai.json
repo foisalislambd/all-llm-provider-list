@@ -1,0 +1,14 @@
+{
+  "name": "Featherless AI",
+  "slug": "featherless-ai",
+  "aliases": [
+    "featherless"
+  ],
+  "category": "IaaS",
+  "website": "https://featherless.ai",
+  "api_base_url": "https://api.featherless.ai/v1",
+  "popular_models": [],
+  "env_variable": "FEATHERLESS_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier available — no credit card required"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Cursor IDE",
+  "slug": "cursor",
+  "aliases": [
+    "cu"
+  ],
+  "category": "OAuth",
+  "website": "https://cursor.com",
+  "api_base_url": "https://api2.cursor.sh",
+  "popular_models": [
+    "auto",
+    "auto-cost",
+    "auto-balance",
+    "auto-intelligence",
+    "cursor-grok-4.6-xhigh-fast",
+    "cursor-grok-4.6-xhigh"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "OAuth / IDE subscription. Sign in through the official CLI or app; no separate API key in most cases.",
+  "models": [
+    "auto",
+    "auto-cost",
+    "auto-balance",
+    "auto-intelligence",
+    "cursor-grok-4.6-xhigh-fast",
+    "cursor-grok-4.6-xhigh",
+    "cursor-grok-4.6-high-fast",
+    "cursor-grok-4.6-high",
+    "cursor-grok-4.6-medium-fast",
+    "cursor-grok-4.6-medium",
+    "cursor-grok-4.6-low-fast",
+    "cursor-grok-4.6-low",
+    "composer-2.5-fast",
+    "composer-2.5",
+    "claude-4.5-haiku-thinking",
+    "claude-4.5-haiku",
+    "gemini-3.7-flash-high",
+    "gemini-3.7-flash-medium",
+    "gemini-3.7-flash-low",
+    "gemini-3.1-pro",
+    "kimi-k3-max",
+    "kimi-k3-high",
+    "kimi-k3-low",
+    "kimi-k2.7-code",
+    "glm-5.2-max",
+    "glm-5.2-high"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ComfyUI",
+  "slug": "comfyui",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://github.com/comfyanonymous/ComfyUI",
+  "api_base_url": "http://localhost:8188",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "No API key required. Configure the local ComfyUI base URL (default: http://localhost:8188)."
+}

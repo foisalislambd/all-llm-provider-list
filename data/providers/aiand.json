@@ -1,0 +1,34 @@
+{
+  "name": "ai&",
+  "slug": "aiand",
+  "aliases": [
+    "aiand",
+    "motif"
+  ],
+  "category": "Gateway",
+  "website": "https://docs.aiand.com/",
+  "api_base_url": "https://api.aiand.com/v1",
+  "popular_models": [
+    "zai-org/glm-5.3",
+    "qwen/qwen3.8-27b",
+    "moonshotai/kimi-k3",
+    "zai-org/glm-5.2",
+    "google/gemma-4-31b-it"
+  ],
+  "env_variable": "AIAND_API_KEY",
+  "openai_compatible": true,
+  "notes": "ai& API, including Motif Technologies models.",
+  "models": [
+    "zai-org/glm-5.3",
+    "qwen/qwen3.8-27b",
+    "moonshotai/kimi-k3",
+    "zai-org/glm-5.2",
+    "google/gemma-4-31b-it",
+    "motif-technologies/motif-3",
+    "moonshotai/kimi-k2.7-code",
+    "qwen/qwen3.6-27b",
+    "deepseek-ai/deepseek-v4-flash",
+    "deepseek-ai/deepseek-v4-pro",
+    "openai/gpt-oss-120b"
+  ]
+}

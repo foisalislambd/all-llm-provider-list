@@ -1,0 +1,15 @@
+{
+  "name": "Envoy Agent Router",
+  "slug": "envoy-agent-router",
+  "aliases": [
+    "envoy-ai-gateway",
+    "theagentrouter"
+  ],
+  "category": "Gateway",
+  "website": "https://theagentrouter.ai",
+  "api_base_url": "Self-hosted / enterprise",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Envoy AI Gateway, now called Agent Router. Not the agentrouter.org service."
+}

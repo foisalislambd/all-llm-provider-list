@@ -1,0 +1,29 @@
+{
+  "name": "Alibaba Token Plan",
+  "slug": "bailian-coding-plan",
+  "aliases": [
+    "bcp"
+  ],
+  "category": "Frontier",
+  "website": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
+  "api_base_url": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic/v1",
+  "popular_models": [
+    "qwen3.8-max-preview",
+    "qwen3.7-max",
+    "qwen3.7-plus",
+    "qwen3.6-flash",
+    "glm-5.2",
+    "deepseek-v4-pro"
+  ],
+  "env_variable": "BAILIAN_CODING_PLAN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use an Alibaba Token Plan key and select its Singapore or Beijing region.",
+  "models": [
+    "qwen3.8-max-preview",
+    "qwen3.7-max",
+    "qwen3.7-plus",
+    "qwen3.6-flash",
+    "glm-5.2",
+    "deepseek-v4-pro"
+  ]
+}

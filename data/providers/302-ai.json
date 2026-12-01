@@ -1,0 +1,25 @@
+{
+  "name": "302.AI",
+  "slug": "302-ai",
+  "aliases": [
+    "302ai",
+    "302"
+  ],
+  "category": "Aggregator",
+  "website": "https://302.ai",
+  "api_base_url": "https://api.302.ai/v1",
+  "popular_models": [
+    "glm-5",
+    "gpt-4o",
+    "claude-sonnet-4"
+  ],
+  "env_variable": "AI302_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; unified OpenAI-compatible gateway for 100+ models",
+  "models": [
+    "glm-5",
+    "gpt-4o",
+    "claude-sonnet-4-20250514",
+    "deepseek-chat"
+  ]
+}

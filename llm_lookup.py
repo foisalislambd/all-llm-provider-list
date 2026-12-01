@@ -29,6 +29,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+# Published artifact assembled by scripts/build.py from data/providers/<slug>.json
 _DATA_FILE = Path(__file__).resolve().parent / "data" / "providers.json"
 _MODELS_FILE = Path(__file__).resolve().parent / "data" / "models.json"
 _PROVIDERS: list[dict[str, Any]] | None = None

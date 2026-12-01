@@ -1,0 +1,12 @@
+{
+  "name": "Zed Hosted Models",
+  "slug": "zed-hosted",
+  "aliases": [],
+  "category": "OAuth",
+  "website": "https://zed.dev",
+  "api_base_url": "https://cloud.zed.dev",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Sign in with your Zed account (native-app sign-in). Distinct from the 'Zed IDE' credential-import entry above: this proxies chat completions through Zed's own hosted model aggregator (cloud.zed.dev), fronting A…"
+}

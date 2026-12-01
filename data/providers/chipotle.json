@@ -1,0 +1,19 @@
+{
+  "name": "Chipotle Pepper AI (Free)",
+  "slug": "chipotle",
+  "aliases": [
+    "pepper"
+  ],
+  "category": "No-auth",
+  "website": "https://amelia.chipotle.com",
+  "api_base_url": "https://amelia.chipotle.com",
+  "popular_models": [
+    "pepper-1"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free — Chipotle's Pepper AI (IPsoft Amelia). Anonymous sessions, no API key. Rate-limited.; No credentials required. Uses Chipotle's public support chatbot via reverse-engineered SockJS/STOMP protocol.",
+  "models": [
+    "pepper-1"
+  ]
+}

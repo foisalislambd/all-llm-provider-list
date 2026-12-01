@@ -1,0 +1,14 @@
+{
+  "name": "oobabooga",
+  "slug": "oobabooga",
+  "aliases": [
+    "ooba"
+  ],
+  "category": "Local",
+  "website": "https://github.com/oobabooga/text-generation-webui",
+  "api_base_url": "http://localhost:5000/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the local oobabooga OpenAI-compatible base URL (default: http://localhost:5000/v1)."
+}

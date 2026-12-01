@@ -1,0 +1,12 @@
+{
+  "name": "Nube.sh",
+  "slug": "nube",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://nube.sh",
+  "api_base_url": "https://ai.nube.sh/api/v1",
+  "popular_models": [],
+  "env_variable": "NUBE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible gateway (LiteLLM). Bring your own API key — models are resolved live from the account (passthrough)."
+}

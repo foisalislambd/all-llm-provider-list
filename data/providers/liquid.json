@@ -1,0 +1,24 @@
+{
+  "name": "Liquid AI",
+  "slug": "liquid",
+  "aliases": [
+    "liquidai",
+    "lfm"
+  ],
+  "category": "IaaS",
+  "website": "https://liquid.ai",
+  "api_base_url": "https://inference.liquid.ai/v1",
+  "popular_models": [
+    "LFM2.5 Instruct",
+    "LFM2-24B"
+  ],
+  "env_variable": "LIQUID_API_KEY",
+  "openai_compatible": true,
+  "notes": "Hybrid efficient architectures",
+  "models": [
+    "lfm2.5-instruct",
+    "lfm2-24b-instruct",
+    "lfm2-1.2b-instruct",
+    "liquid-lfm-40b"
+  ]
+}

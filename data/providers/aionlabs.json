@@ -1,0 +1,26 @@
+{
+  "name": "AionLabs",
+  "slug": "aionlabs",
+  "aliases": [
+    "aion"
+  ],
+  "category": "IaaS",
+  "website": "https://aionlabs.ai",
+  "api_base_url": "https://api.aionlabs.ai/v1",
+  "popular_models": [
+    "Aion 2.0",
+    "Aion-RP"
+  ],
+  "env_variable": "AION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Creative multi-turn fine-tunes",
+  "models": [
+    "aion-2.0",
+    "aion-rp-llama-3.1-8b",
+    "aion-labs/aion-3.0",
+    "aion-labs/aion-3.0-mini",
+    "aion-labs/aion-2.5",
+    "aion-labs/aion-2.0",
+    "aion-labs/aion-rp-llama-3.1-8b"
+  ]
+}

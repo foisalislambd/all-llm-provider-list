@@ -1,0 +1,23 @@
+{
+  "name": "FrogBot",
+  "slug": "frogbot",
+  "aliases": [
+    "frogbot-ai"
+  ],
+  "category": "Aggregator",
+  "website": "https://frogbot.ai",
+  "api_base_url": "https://app.frogbot.ai/api",
+  "popular_models": [
+    "claude-sonnet-4",
+    "gpt-4o",
+    "gemini-2.5-pro"
+  ],
+  "env_variable": "FROGBOT_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; unified AI subscription for chat, embeddings, audio, and images",
+  "models": [
+    "claude-sonnet-4",
+    "gpt-4o",
+    "gemini-2.5-pro"
+  ]
+}

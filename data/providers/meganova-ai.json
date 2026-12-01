@@ -1,0 +1,12 @@
+{
+  "name": "MegaNova AI",
+  "slug": "meganova-ai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://meganova.ai",
+  "api_base_url": "https://api.meganova.ai/v1",
+  "popular_models": [],
+  "env_variable": "MEGANOVA_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free signup without a card. Published Tier 1 per-model quotas total 550 requests/day; they are not a shared global pool, and paid overage can apply if enabled.; Create a MegaNova API key, then use https://api.meganova.ai/v1 as the OpenAI-compatible base URL."
+}

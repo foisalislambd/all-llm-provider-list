@@ -1,0 +1,21 @@
+{
+  "name": "LLM.Kiwi",
+  "slug": "llm-kiwi",
+  "aliases": [
+    "llmkiwi"
+  ],
+  "category": "Gateway",
+  "website": "https://llm.kiwi",
+  "api_base_url": "https://api.llm.kiwi/v1",
+  "popular_models": [
+    "auto",
+    "hrLLM"
+  ],
+  "env_variable": "LLM_KIWI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan exposes auto and hrLLM; the published 40 requests/hour limit applies to hrLLM.; Create a free LLM.Kiwi key, then use https://api.llm.kiwi/v1 as the OpenAI-compatible base URL.",
+  "models": [
+    "auto",
+    "hrLLM"
+  ]
+}

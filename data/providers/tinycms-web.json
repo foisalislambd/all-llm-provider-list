@@ -1,0 +1,45 @@
+{
+  "name": "TinyCMS Web (Free/Sub)",
+  "slug": "tinycms-web",
+  "aliases": [
+    "tcw"
+  ],
+  "category": "Web Cookie",
+  "website": "https://site.tinycms.xyz",
+  "api_base_url": "https://gov.freegpt.win/api/openai/oneapi/v1",
+  "popular_models": [
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.5"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free tier has access to GPT 5.4, Gemini 3.5, and Grok 4.20 models. No login required. Subscription grants 300 requests/day for advanced models.; Go to site.tinycms.xyz, open DevTools → Application → Local Storage, copy the value of 'app-config-uuid' (starts with 'R'), and paste it here.",
+  "models": [
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.5",
+    "gpt-5.4-mini",
+    "gpt-5.4-nano",
+    "gpt-5.3-thinking-free",
+    "gpt-5.3-free",
+    "gpt-oss-120b",
+    "gemini-3.6-flash",
+    "gemini-3.1-pro-preview",
+    "gemini-3.1-flash-lite-preview",
+    "grok-4.5",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "kimi-k3",
+    "glm-5.2",
+    "qwen3.6-plus",
+    "mimo-v2.5-pro",
+    "mimo-v2.5"
+  ]
+}

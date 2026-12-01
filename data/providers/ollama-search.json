@@ -1,0 +1,12 @@
+{
+  "name": "Ollama Search",
+  "slug": "ollama-search",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://ollama.com/settings/keys",
+  "api_base_url": "https://ollama.com/api",
+  "popular_models": [],
+  "env_variable": "OLLAMA_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Same API key as Ollama Cloud (from ollama.com/settings/keys)"
+}

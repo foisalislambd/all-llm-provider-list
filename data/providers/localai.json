@@ -1,0 +1,15 @@
+{
+  "name": "LocalAI",
+  "slug": "localai",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://localai.io",
+  "api_base_url": "http://localhost:8080/v1",
+  "popular_models": [
+    "OpenAI-compatible local stack"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Drop-in OpenAI API replacement",
+  "models": []
+}

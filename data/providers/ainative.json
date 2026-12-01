@@ -1,0 +1,30 @@
+{
+  "name": "AINative Studio",
+  "slug": "ainative",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://ainative.studio",
+  "api_base_url": "https://api.ainative.studio/api/v1",
+  "popular_models": [
+    "qwen3-235b-cerebras",
+    "qwen3-32b",
+    "qwen3-14b",
+    "qwen3-8b",
+    "llama-4-maverick",
+    "llama3.1-8b-cerebras"
+  ],
+  "env_variable": "AINATIVE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier ~10M tokens/month (claimed) across Qwen3, Llama 4, DeepSeek R1 and more.; Create a free API key at ainative.studio (no card), then paste it here as a Bearer token.; OpenAI-compatible endpoint at https://api.ainative.studio/api/v1 with a public /models catalog (84 models).",
+  "models": [
+    "qwen3-235b-cerebras",
+    "qwen3-32b",
+    "qwen3-14b",
+    "qwen3-8b",
+    "llama-4-maverick",
+    "llama3.1-8b-cerebras",
+    "deepseek-r1",
+    "nous-coder",
+    "gemini-flash"
+  ]
+}

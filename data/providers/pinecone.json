@@ -1,0 +1,20 @@
+{
+  "name": "Pinecone Inference",
+  "slug": "pinecone",
+  "aliases": [
+    "pinecone-inference"
+  ],
+  "category": "Embeddings",
+  "website": "https://docs.pinecone.io/guides/index-data/indexing-overview",
+  "api_base_url": "https://api.pinecone.io",
+  "popular_models": [
+    "pinecone-sparse-english-v0"
+  ],
+  "env_variable": "PINECONE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Embedding and rerank API, not a chat completions endpoint.",
+  "models": [
+    "llama-text-embed-v2",
+    "pinecone-sparse-english-v0"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "SenseNova",
+  "slug": "sensenova",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://platform.sensenova.cn",
+  "api_base_url": "https://token.sensenova.cn/v1",
+  "popular_models": [
+    "sensenova-6.7-flash-lite",
+    "deepseek-v4-flash",
+    "glm-5.2"
+  ],
+  "env_variable": "SENSENOVA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free SenseTime models. Computer vision leader.; Get API key at platform.sensenova.cn; SenseNova registration appears to require a Chinese (+86) phone number for SMS verification — no international sign-up path is documented, so users outside mainland China may be unable to obtain an API key.",
+  "models": [
+    "sensenova-6.7-flash-lite",
+    "deepseek-v4-flash",
+    "glm-5.2"
+  ]
+}

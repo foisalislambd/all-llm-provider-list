@@ -1,0 +1,19 @@
+{
+  "name": "Unify.ai",
+  "slug": "unify",
+  "aliases": [
+    "unifyai"
+  ],
+  "category": "Gateway",
+  "website": "https://unify.ai",
+  "api_base_url": "https://api.unify.ai/v0",
+  "popular_models": [
+    "ML-routed models"
+  ],
+  "env_variable": "UNIFY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Picks optimal provider per query",
+  "models": [
+    "ml-routed-models"
+  ]
+}

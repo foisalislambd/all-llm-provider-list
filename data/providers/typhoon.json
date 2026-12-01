@@ -1,0 +1,17 @@
+{
+  "name": "Typhoon",
+  "slug": "typhoon",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://docs.opentyphoon.ai",
+  "api_base_url": "https://api.opentyphoon.ai/v1",
+  "popular_models": [
+    "typhoon-v2.5-30b-a3b-instruct"
+  ],
+  "env_variable": "TYPHOON_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free API key with a 5 req/s and 200 req/m rate limit.; Typhoon is OpenAI-compatible on /v1. Built by SCB 10X (Thailand); typhoon-v2.5-30b-a3b-instruct is a thai-first, multilingual model.",
+  "models": [
+    "typhoon-v2.5-30b-a3b-instruct"
+  ]
+}

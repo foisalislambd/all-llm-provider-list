@@ -1,0 +1,31 @@
+{
+  "name": "Tencent Yuanbao (Free)",
+  "slug": "yuanbao-web",
+  "aliases": [
+    "ybw"
+  ],
+  "category": "Web Cookie",
+  "website": "https://yuanbao.tencent.com",
+  "api_base_url": "https://yuanbao.tencent.com/api/chat",
+  "popular_models": [
+    "deepseek-v3",
+    "deepseek-r1",
+    "hunyuan",
+    "hunyuan-t1",
+    "deepseek-v3-search",
+    "deepseek-r1-search"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free consumer web session — DeepSeek V3/R1 and Hunyuan / Hunyuan-T1, optional web search. No subscription required. Rate limits apply.; Log in to yuanbao.tencent.com, then paste the full Cookie header (DevTools → Network → any /api request → Request Headers → Cookie). It must contain hy_user and hy_token.",
+  "models": [
+    "deepseek-v3",
+    "deepseek-r1",
+    "hunyuan",
+    "hunyuan-t1",
+    "deepseek-v3-search",
+    "deepseek-r1-search",
+    "hunyuan-search",
+    "hunyuan-t1-search"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SD WebUI",
+  "slug": "sdwebui",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "api_base_url": "http://localhost:7860",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "No API key required. Configure the local WebUI base URL (default: http://localhost:7860)."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Inception",
+  "slug": "inception",
+  "aliases": [
+    "inceptionlabs",
+    "mercury"
+  ],
+  "category": "IaaS",
+  "website": "https://inceptionlabs.ai",
+  "api_base_url": "https://api.inceptionlabs.ai/v1",
+  "popular_models": [
+    "Mercury-2",
+    "Mercury-Edit-2"
+  ],
+  "env_variable": "INCEPTION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Diffusion language models (dLLMs)",
+  "models": [
+    "mercury-2",
+    "mercury-edit-2"
+  ]
+}

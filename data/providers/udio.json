@@ -1,0 +1,17 @@
+{
+  "name": "Udio",
+  "slug": "udio",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://udio.com",
+  "api_base_url": "https://www.udio.com/api/generate-proxy",
+  "popular_models": [
+    "udio-default"
+  ],
+  "env_variable": "UDIO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Paste session cookie from udio.com (Supabase auth)",
+  "models": [
+    "udio-default"
+  ]
+}

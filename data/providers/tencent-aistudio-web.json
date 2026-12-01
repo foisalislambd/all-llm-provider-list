@@ -1,0 +1,23 @@
+{
+  "name": "Tencent AI Studio (Free)",
+  "slug": "tencent-aistudio-web",
+  "aliases": [
+    "tasw"
+  ],
+  "category": "Web Cookie",
+  "website": "https://aistudio.tencent.ai",
+  "api_base_url": "https://aistudio.tencent.ai/api/chat",
+  "popular_models": [
+    "hy3-g",
+    "hunyuan-default",
+    "hunyuan-3d"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free web session on Tencent AI Studio (aistudio.tencent.ai) — Direct chat with Hunyuan models (hy3-g, HunyuanDefault, Hunyuan3D). Cookie authentication.; Log in to aistudio.tencent.ai, open DevTools -> Network, copy any request Cookie header containing session tokens.",
+  "models": [
+    "hy3-g",
+    "hunyuan-default",
+    "hunyuan-3d"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Relace",
+  "slug": "relace",
+  "aliases": [
+    "relaceai"
+  ],
+  "category": "Gateway",
+  "website": "https://relace.ai",
+  "api_base_url": "https://api.relace.ai/v1",
+  "popular_models": [
+    "Relace Apply 3",
+    "Relace Search"
+  ],
+  "env_variable": "RELACE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Coding APIs; zero data retention default",
+  "models": [
+    "relace-apply-3",
+    "relace-search"
+  ]
+}

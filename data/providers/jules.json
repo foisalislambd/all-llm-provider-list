@@ -1,0 +1,12 @@
+{
+  "name": "Google Jules",
+  "slug": "jules",
+  "aliases": [],
+  "category": "Cloud Agent",
+  "website": "https://jules.google",
+  "api_base_url": "https://jules.google",
+  "popular_models": [],
+  "env_variable": "JULES_API_KEY",
+  "openai_compatible": false,
+  "notes": "Jules API key for creating and managing cloud coding tasks."
+}

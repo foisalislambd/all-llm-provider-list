@@ -1,0 +1,14 @@
+{
+  "name": "Adobe Firefly (Image/Video)",
+  "slug": "adobe-firefly",
+  "aliases": [
+    "firefly"
+  ],
+  "category": "Web Cookie",
+  "website": "https://firefly.adobe.com",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "RECOMMENDED: firefly.adobe.com signed-in → F12 → Network → click firefly-3p.ff.adobe.io (generate-async or models/discovery) → Request Headers → Authorization → copy the token AFTER 'Bearer ' (starts with eyJ…). Cookie-only from firefly.adobe.com mints a GUEST token → 401/403; only multi-domain IMS cookies (adobelogin.com) or that Bearer JWT work. Unofficial/experimental media + Limits."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "PromptQL (Unofficial/Experimental)",
+  "slug": "promptql",
+  "aliases": [
+    "pql"
+  ],
+  "category": "Web Cookie",
+  "website": "https://prompt.ql.app",
+  "api_base_url": "https://data.prompt.ql.app/promptql/playground-v2-hge/v1/graphql",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the Bearer JWT from prompt.ql.app DevTools → Network → graphql → Authorization (token only). Optional projectId + session Cookie for refresh."
+}

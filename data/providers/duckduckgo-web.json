@@ -1,0 +1,29 @@
+{
+  "name": "DuckDuckGo AI Chat",
+  "slug": "duckduckgo-web",
+  "aliases": [
+    "ddgw"
+  ],
+  "category": "No-auth",
+  "website": "https://duckduckgo.com/duckchat",
+  "api_base_url": "https://duck.ai/duckchat/v1/chat",
+  "popular_models": [
+    "gpt-5.4-mini",
+    "gpt-5.6-luna",
+    "claude-haiku-4-5",
+    "mistral-small-2603",
+    "tinfoil/gpt-oss-120b",
+    "tinfoil/gemma4-31b"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free — anonymous access to multiple AI models via DuckDuckGo.; No credentials required — DuckDuckGo AI Chat is anonymous and free.",
+  "models": [
+    "gpt-5.4-mini",
+    "gpt-5.6-luna",
+    "claude-haiku-4-5",
+    "mistral-small-2603",
+    "tinfoil/gpt-oss-120b",
+    "tinfoil/gemma4-31b"
+  ]
+}

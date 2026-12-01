@@ -1,0 +1,17 @@
+{
+  "name": "Factory",
+  "slug": "factory",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://factory.ai",
+  "api_base_url": "https://api.factory.ai/v1",
+  "popular_models": [
+    "auto"
+  ],
+  "env_variable": "FACTORY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Bearer API key for the Factory OpenAI-compatible gateway.; Get your Factory API key at https://app.factory.ai/settings/api-keys, then paste it as a Bearer token. OpenAI-compatible endpoint at https://api.factory.ai/v1.",
+  "models": [
+    "auto"
+  ]
+}

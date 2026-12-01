@@ -1,0 +1,12 @@
+{
+  "name": "Segmind",
+  "slug": "segmind",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://segmind.com",
+  "api_base_url": "https://api.segmind.com/v1",
+  "popular_models": [],
+  "env_variable": "SEGMIND_API_KEY",
+  "openai_compatible": false,
+  "notes": "Free trial credits on signup, no credit card required (per Segmind's public docs).; Use your Segmind API key in the x-api-key header.; Segmind exposes 200+ hosted image and video models (Flux, SDXL, SD3, Kandinsky, Wan, Hunyuan, LTX, Kling, ...) under a single POST /v1/<model> REST call per model."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "MiniMax Token Plan (China)",
+  "slug": "minimax-cn-token-plan",
+  "aliases": [
+    "minimax-cn-anthropic"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.minimaxi.com/docs/token-plan/intro",
+  "api_base_url": "https://api.minimax.cn/anthropic/v1",
+  "popular_models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2.5",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed"
+  ],
+  "env_variable": "MINIMAX_CN_TOKEN_PLAN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Anthropic-compatible MiniMax token plan on minimax.cn.",
+  "models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2.5",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed",
+    "MiniMax-M2",
+    "MiniMax-M2.5-highspeed"
+  ]
+}

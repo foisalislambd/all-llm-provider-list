@@ -1,0 +1,23 @@
+{
+  "name": "Venice",
+  "slug": "venice",
+  "aliases": [
+    "venice-ai",
+    "veniceai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://venice.ai",
+  "api_base_url": "https://api.venice.ai/api/v1",
+  "popular_models": [
+    "llama-3.3-70b",
+    "fluently-xl"
+  ],
+  "env_variable": "VENICE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Privacy-first; web3 auth",
+  "models": [
+    "llama-3.3-70b",
+    "qwen-2.5-72b",
+    "fluently-xl"
+  ]
+}

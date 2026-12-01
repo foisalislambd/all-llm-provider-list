@@ -1,0 +1,20 @@
+{
+  "name": "Lepton AI",
+  "slug": "lepton",
+  "aliases": [
+    "leptonai"
+  ],
+  "category": "IaaS",
+  "website": "https://lepton.ai",
+  "api_base_url": "https://api.lepton.ai/v1",
+  "popular_models": [
+    "Llama 3.3 70B"
+  ],
+  "env_variable": "LEPTON_API_KEY",
+  "openai_compatible": true,
+  "notes": "Fast serverless inference",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "mistral-7b-instruct"
+  ]
+}

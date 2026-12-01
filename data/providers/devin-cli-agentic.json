@@ -1,0 +1,14 @@
+{
+  "name": "Devin CLI Agentic Bridge",
+  "slug": "devin-cli-agentic",
+  "aliases": [
+    "dva"
+  ],
+  "category": "No-auth",
+  "website": "https://docs.devin.ai/work-with-devin/devin-cli",
+  "api_base_url": "No-auth public endpoint",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Authentication is owned by the official Devin CLI in its isolated bridge volume.; This provider accepts only the official Devin CLI over local ACP stdio and never falls back to another provider."
+}

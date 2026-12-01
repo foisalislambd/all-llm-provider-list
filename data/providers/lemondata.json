@@ -1,0 +1,21 @@
+{
+  "name": "LemonData",
+  "slug": "lemondata",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://lemondata.ai",
+  "api_base_url": "https://api.lemondata.ai/v1",
+  "popular_models": [
+    "gpt-4o",
+    "claude-3.5",
+    "open models"
+  ],
+  "env_variable": "LEMONDATA_API_KEY",
+  "openai_compatible": true,
+  "notes": "300+ models; $1 free credits",
+  "models": [
+    "gpt-4o",
+    "claude-3.5-sonnet",
+    "deepseek-r1"
+  ]
+}

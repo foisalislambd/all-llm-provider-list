@@ -1,0 +1,12 @@
+{
+  "name": "Serper Search",
+  "slug": "serper-search",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://serper.dev",
+  "api_base_url": "https://google.serper.dev",
+  "popular_models": [],
+  "env_variable": "SERPER_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "API key from serper.dev dashboard"
+}

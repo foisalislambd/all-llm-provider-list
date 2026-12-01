@@ -1,0 +1,23 @@
+{
+  "name": "AI21 Labs",
+  "slug": "ai21",
+  "aliases": [
+    "ai21labs",
+    "jamba"
+  ],
+  "category": "Frontier",
+  "website": "https://studio.ai21.com",
+  "api_base_url": "https://api.ai21.com/studio/v1",
+  "popular_models": [
+    "Jamba 1.5 Large",
+    "Jamba 1.5 Mini"
+  ],
+  "env_variable": "AI21_API_KEY",
+  "openai_compatible": true,
+  "notes": "Long-context hybrid architecture",
+  "models": [
+    "jamba-1.5-large",
+    "jamba-1.5-mini",
+    "jamba-instruct"
+  ]
+}

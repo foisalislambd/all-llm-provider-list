@@ -1,0 +1,12 @@
+{
+  "name": "DXNT / DX Token",
+  "slug": "dxnt",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.dxnt.com",
+  "api_base_url": "https://www.dxnt.com/v1",
+  "popular_models": [],
+  "env_variable": "DXNT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free accounts are documented at 100 calls/day; the quota may increase through invitations and can vary by account.; Create a DXNT API key, then use https://www.dxnt.com/v1 as the OpenAI-compatible base URL."
+}

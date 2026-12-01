@@ -1,0 +1,14 @@
+{
+  "name": "HyperAgent (Unofficial/Experimental)",
+  "slug": "hyperagent",
+  "aliases": [
+    "ha"
+  ],
+  "category": "Web Cookie",
+  "website": "https://hyperagent.com",
+  "api_base_url": "https://hyperagent.com/api/threads",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the full Cookie header from hyperagent.com (DevTools → Network → any request → Request Headers → Cookie). Session cookies power chat + billing usage."
+}

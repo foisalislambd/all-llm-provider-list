@@ -1,0 +1,12 @@
+{
+  "name": "Galadriel",
+  "slug": "galadriel",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://galadriel.com",
+  "api_base_url": "https://api.galadriel.ai/v1",
+  "popular_models": [],
+  "env_variable": "GALADRIEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "X5Lab",
+  "slug": "x5lab",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://x5lab.dev",
+  "api_base_url": "https://api.x5lab.dev/v1",
+  "popular_models": [],
+  "env_variable": "X5LAB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Use your X5Lab API key (x5-...) in Authorization: Bearer <key>. Fully OpenAI-compatible. API base URL: https://api.x5lab.dev/v1.; X5Lab exposes an OpenAI-compatible chat completions endpoint at https://api.x5lab.dev/v1/chat/completions, plus a live /v1/models catalog."
+}

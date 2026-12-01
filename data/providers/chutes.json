@@ -1,0 +1,25 @@
+{
+  "name": "Chutes",
+  "slug": "chutes",
+  "aliases": [
+    "chutesai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://chutes.ai",
+  "api_base_url": "https://llm.chutes.ai/v1",
+  "popular_models": [
+    "Kimi",
+    "GLM",
+    "Qwen",
+    "MiniMax"
+  ],
+  "env_variable": "CHUTES_API_KEY",
+  "openai_compatible": true,
+  "notes": "Serverless custom model deploy",
+  "models": [
+    "moonshotai/kimi-k2.5",
+    "THUDM/glm-4-9b-chat",
+    "Qwen/Qwen2.5-72B-Instruct",
+    "Qwen2.5-72B-Instruct"
+  ]
+}

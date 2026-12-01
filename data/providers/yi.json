@@ -1,0 +1,17 @@
+{
+  "name": "Yi (01.AI)",
+  "slug": "yi",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://01.ai",
+  "api_base_url": "https://api.lingyiwanwu.com/v1",
+  "popular_models": [
+    "yi-large"
+  ],
+  "env_variable": "YI_API_KEY",
+  "openai_compatible": true,
+  "notes": "No free API tier (2026) — Yi-Light retired; platform.01.ai is pay-as-you-go (Yi-Lightning paid). Open weights are download-only.; Get API key at platform.lingyiwanwu.com",
+  "models": [
+    "yi-large"
+  ]
+}

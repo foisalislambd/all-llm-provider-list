@@ -1,0 +1,37 @@
+{
+  "name": "DeepSeek Web",
+  "slug": "deepseek-web",
+  "aliases": [
+    "ds-web"
+  ],
+  "category": "Web Cookie",
+  "website": "https://chat.deepseek.com",
+  "api_base_url": "https://chat.deepseek.com/api/v0/chat/completion",
+  "popular_models": [
+    "deepseek-v4-pro",
+    "deepseek-v4-pro-think",
+    "deepseek-v4-pro-search",
+    "deepseek-v4-pro-think-search",
+    "deepseek-v4-flash",
+    "deepseek-v4-flash-think"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste your userToken from chat.deepseek.com — DevTools → Application → Local Storage → userToken",
+  "models": [
+    "deepseek-v4-pro",
+    "deepseek-v4-pro-think",
+    "deepseek-v4-pro-search",
+    "deepseek-v4-pro-think-search",
+    "deepseek-v4-flash",
+    "deepseek-v4-flash-think",
+    "deepseek-v4-flash-search",
+    "deepseek-v4-flash-think-search",
+    "deepseek-chat",
+    "deepseek-reasoner",
+    "DeepSeek-R1",
+    "DeepSeek-R1-Search",
+    "DeepSeek-V3.2",
+    "DeepSeek-Search"
+  ]
+}

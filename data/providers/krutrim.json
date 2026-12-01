@@ -1,0 +1,21 @@
+{
+  "name": "Krutrim",
+  "slug": "krutrim",
+  "aliases": [
+    "ola-krutrim"
+  ],
+  "category": "Frontier",
+  "website": "https://cloud.olakrutrim.com",
+  "api_base_url": "https://cloud.olakrutrim.com/v1",
+  "popular_models": [
+    "krutrim-1",
+    "Meta-Llama-3-8B-Instruct"
+  ],
+  "env_variable": "KRUTRIM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Ola Krutrim OpenAI-compatible inference API.",
+  "models": [
+    "krutrim-1",
+    "Meta-Llama-3-8B-Instruct"
+  ]
+}

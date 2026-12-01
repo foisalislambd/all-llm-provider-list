@@ -1,0 +1,29 @@
+{
+  "name": "Inco",
+  "slug": "inco",
+  "aliases": [
+    "inco-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://platform.inco.ai",
+  "api_base_url": "https://api.inco.ai/v1",
+  "popular_models": [
+    "kimi-k3:fast",
+    "glm-5.3:fast",
+    "glm-5.3-flash:fast",
+    "minimax-m3",
+    "deepseek-v4.1-flash:fast"
+  ],
+  "env_variable": "INCO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inco routed inference for Kimi, GLM, MiniMax, and DeepSeek.",
+  "models": [
+    "kimi-k3:fast",
+    "glm-5.3:fast",
+    "glm-5.3-flash:fast",
+    "minimax-m3",
+    "deepseek-v4.1-flash:fast",
+    "minimax-m3:fast",
+    "glm-5.3"
+  ]
+}

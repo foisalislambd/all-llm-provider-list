@@ -1,0 +1,12 @@
+{
+  "name": "GreenPT",
+  "slug": "greenpt",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://greenpt.com",
+  "api_base_url": "https://api.greenpt.ai/v1",
+  "popular_models": [],
+  "env_variable": "GREENPT_API_KEY",
+  "openai_compatible": true,
+  "notes": "API subscription is free to create; inference is billed per token. No free inference allowance is published.; Create a GreenPT API key, then use https://api.greenpt.ai/v1 as the OpenAI-compatible base URL. Review jurisdiction, privacy and regional data-transfer requirements before use."
+}

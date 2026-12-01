@@ -1,0 +1,26 @@
+{
+  "name": "Moonshot AI (China)",
+  "slug": "moonshot-cn",
+  "aliases": [
+    "moonshot-china",
+    "kimi-cn"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.moonshot.cn",
+  "api_base_url": "https://api.moonshot.cn/v1",
+  "popular_models": [
+    "kimi-k2.7-code",
+    "kimi-k2.6",
+    "kimi-k2.7-code-highspeed",
+    "kimi-k3"
+  ],
+  "env_variable": "MOONSHOT_CN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Kimi models on Moonshot's China endpoint.",
+  "models": [
+    "kimi-k2.7-code",
+    "kimi-k2.6",
+    "kimi-k2.7-code-highspeed",
+    "kimi-k3"
+  ]
+}

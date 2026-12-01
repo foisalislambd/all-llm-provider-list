@@ -1,0 +1,23 @@
+{
+  "name": "NextBit",
+  "slug": "nextbit",
+  "aliases": [
+    "nextbit256"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://nextbit256.com",
+  "api_base_url": "https://api.nextbit256.com/v1",
+  "popular_models": [
+    "qwen:3.5-35b",
+    "qwen3:30b",
+    "qwen3:14b"
+  ],
+  "env_variable": "NEXTBIT_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU data centers (Spain)",
+  "models": [
+    "qwen:3.5-35b",
+    "qwen3:30b",
+    "qwen3:14b"
+  ]
+}

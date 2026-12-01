@@ -1,0 +1,19 @@
+{
+  "name": "SGLang",
+  "slug": "sglang",
+  "aliases": [
+    "sglang-server"
+  ],
+  "category": "Local",
+  "website": "https://docs.sglang.io",
+  "api_base_url": "http://localhost:30000/v1",
+  "popular_models": [
+    "meta-llama/Meta-Llama-3-8B-Instruct"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Local OpenAI-compatible server. Default port 30000. Model id is the served model.",
+  "models": [
+    "meta-llama/Meta-Llama-3-8B-Instruct"
+  ]
+}

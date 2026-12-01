@@ -1,0 +1,23 @@
+{
+  "name": "D.Run",
+  "slug": "drun",
+  "aliases": [
+    "d-run"
+  ],
+  "category": "IaaS",
+  "website": "https://www.d.run",
+  "api_base_url": "https://chat.d.run/v1",
+  "popular_models": [
+    "public/deepseek-v3",
+    "public/minimax-m25",
+    "public/deepseek-r1"
+  ],
+  "env_variable": "DRUN_API_KEY",
+  "openai_compatible": true,
+  "notes": "D.Run public model inference (China).",
+  "models": [
+    "public/deepseek-v3",
+    "public/minimax-m25",
+    "public/deepseek-r1"
+  ]
+}

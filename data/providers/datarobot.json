@@ -1,0 +1,12 @@
+{
+  "name": "DataRobot",
+  "slug": "datarobot",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://docs.datarobot.com",
+  "api_base_url": "https://app.datarobot.com/api/v2",
+  "popular_models": [],
+  "env_variable": "DATAROBOT_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use your DataRobot API token. Optional Base URL can be the account root (for LLM Gateway) or a deployment URL under /api/v2/deployments/<id>.; The default gateway catalogs active models from /genai/llmgw/catalog/. Deployment URLs are also supported for direct OpenAI-compatible chat requests."
+}

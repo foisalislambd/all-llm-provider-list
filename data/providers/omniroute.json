@@ -1,0 +1,20 @@
+{
+  "name": "OmniRoute",
+  "slug": "omniroute",
+  "aliases": [
+    "omni-route",
+    "cheaper-inference-gateway"
+  ],
+  "category": "Gateway",
+  "website": "https://github.com/diegosouzapw/OmniRoute",
+  "api_base_url": "http://localhost:3000/v1",
+  "popular_models": [
+    "kimi-k2.7-code",
+    "claude-sonnet-4",
+    "gpt-5.5",
+    "glm-5.3"
+  ],
+  "env_variable": "OMNIROUTE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Open-source MIT AI gateway (352 providers, 1200+ models). Self-hosted OpenAI-compatible endpoint; quota-aware auto-fallback."
+}

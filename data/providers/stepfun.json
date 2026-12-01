@@ -1,0 +1,27 @@
+{
+  "name": "StepFun",
+  "slug": "stepfun",
+  "aliases": [
+    "step"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.stepfun.com",
+  "api_base_url": "https://api.stepfun.com/v1",
+  "popular_models": [
+    "Step 3.5 Flash",
+    "Step-series"
+  ],
+  "env_variable": "STEPFUN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Multilingual agent pipelines",
+  "models": [
+    "step-3.5-flash",
+    "step-3-mini",
+    "step-2-16k",
+    "step-1-8k",
+    "step-3.7-flash",
+    "step-3.5-flash-2603",
+    "step-1o-turbo-vision",
+    "step-1v"
+  ]
+}

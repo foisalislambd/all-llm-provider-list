@@ -1,0 +1,25 @@
+{
+  "name": "Coze (ByteDance)",
+  "slug": "coze",
+  "aliases": [
+    "bytedance",
+    "coze.com"
+  ],
+  "category": "Aggregator",
+  "website": "https://coze.com",
+  "api_base_url": "https://api.coze.com/v1",
+  "popular_models": [
+    "Via bots: GPT-4o",
+    "Gemini",
+    "Claude"
+  ],
+  "env_variable": "COZE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Bot-builder platform with LLM backends",
+  "models": [
+    "bot-backed-gpt-4o",
+    "bot-backed-gemini",
+    "bot-backed-claude",
+    "claude-3-7-sonnet-20250514"
+  ]
+}

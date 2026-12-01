@@ -1,0 +1,15 @@
+{
+  "name": "Jan.ai",
+  "slug": "jan",
+  "aliases": [
+    "janai"
+  ],
+  "category": "Local",
+  "website": "https://jan.ai",
+  "api_base_url": "http://localhost:1337/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "100% offline desktop app",
+  "models": []
+}

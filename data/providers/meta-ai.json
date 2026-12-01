@@ -1,0 +1,27 @@
+{
+  "name": "Meta AI",
+  "slug": "meta-ai",
+  "aliases": [
+    "meta-model-api"
+  ],
+  "category": "Frontier",
+  "website": "https://dev.meta.ai",
+  "api_base_url": "https://api.meta.ai/v1",
+  "popular_models": [
+    "muse-spark-1.3",
+    "muse-spark-1.1",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor",
+    "muse-spark-1.3-contributor"
+  ],
+  "env_variable": "META_MODEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Meta Muse Spark models on api.meta.ai (distinct from the Llama API).",
+  "models": [
+    "muse-spark-1.3",
+    "muse-spark-1.1",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor",
+    "muse-spark-1.3-contributor"
+  ]
+}

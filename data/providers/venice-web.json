@@ -1,0 +1,14 @@
+{
+  "name": "Venice Web (Privacy)",
+  "slug": "venice-web",
+  "aliases": [
+    "ven"
+  ],
+  "category": "Web Cookie",
+  "website": "https://venice.ai",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Paste your session cookie from venice.ai (DevTools → Application → Cookies)"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Xiaomi",
+  "slug": "xiaomi",
+  "aliases": [
+    "mimo",
+    "xiaomi-mimo"
+  ],
+  "category": "Frontier",
+  "website": "https://xiaomi.com",
+  "api_base_url": "https://api.xiaomimimo.com/v1",
+  "popular_models": [
+    "Mimo-v2-pro"
+  ],
+  "env_variable": "XIAOMI_API_KEY",
+  "openai_compatible": true,
+  "notes": "On-device & edge deployments",
+  "models": [
+    "mimo-v2-pro",
+    "mimo-v2.5-pro",
+    "mimo-v2.5"
+  ]
+}

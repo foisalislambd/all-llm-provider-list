@@ -1,0 +1,21 @@
+{
+  "name": "Rime",
+  "slug": "rime",
+  "aliases": [
+    "rime-tts"
+  ],
+  "category": "Audio",
+  "website": "https://docs.rime.ai",
+  "api_base_url": "https://users.rime.ai/v1",
+  "popular_models": [
+    "arcana",
+    "mistv2"
+  ],
+  "env_variable": "RIME_API_KEY",
+  "openai_compatible": false,
+  "notes": "Text-to-speech API.",
+  "models": [
+    "arcana",
+    "mistv2"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kimi Code API Key",
+  "slug": "kimi-coding-apikey",
+  "aliases": [
+    "kmca"
+  ],
+  "category": "Frontier",
+  "website": "https://www.kimi.com/code",
+  "api_base_url": "https://api.kimi.com/coding/v1",
+  "popular_models": [],
+  "env_variable": "KIMI_CODING_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Resemble AI",
+  "slug": "resemble",
+  "aliases": [
+    "resemble-ai"
+  ],
+  "category": "Audio",
+  "website": "https://docs.resemble.ai/welcome",
+  "api_base_url": "https://app.resemble.ai/api/v2",
+  "popular_models": [],
+  "env_variable": "RESEMBLE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Voice cloning and TTS. Voices are project-specific; this is not an OpenAI chat API."
+}

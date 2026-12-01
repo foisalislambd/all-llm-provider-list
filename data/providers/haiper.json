@@ -1,0 +1,21 @@
+{
+  "name": "Haiper",
+  "slug": "haiper",
+  "aliases": [
+    "hp"
+  ],
+  "category": "Image / Video",
+  "website": "https://haiper.ai",
+  "api_base_url": "https://api.haiper.ai/v1",
+  "popular_models": [
+    "gen2",
+    "gen2-image"
+  ],
+  "env_variable": "HAIPER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Get API key at haiper.ai/haiper-api",
+  "models": [
+    "gen2",
+    "gen2-image"
+  ]
+}

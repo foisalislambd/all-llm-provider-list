@@ -1,0 +1,23 @@
+{
+  "name": "Puter.js",
+  "slug": "puter",
+  "aliases": [
+    "puterjs"
+  ],
+  "category": "Specialized",
+  "website": "https://puter.com",
+  "api_base_url": "https://api.puter.com/ai/chat",
+  "popular_models": [
+    "gpt-4o-mini",
+    "claude-3.5-sonnet",
+    "gemini"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "No API key needed; web/Node.js SDK",
+  "models": [
+    "gpt-4o-mini",
+    "claude-3.5-sonnet",
+    "gemini-2.0-flash"
+  ]
+}

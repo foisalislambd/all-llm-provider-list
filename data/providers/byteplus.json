@@ -1,0 +1,25 @@
+{
+  "name": "BytePlus ModelArk",
+  "slug": "byteplus",
+  "aliases": [
+    "bpm"
+  ],
+  "category": "IaaS",
+  "website": "https://console.byteplus.com/ark",
+  "api_base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+  "popular_models": [
+    "seed-2.0",
+    "kimi-k2-thinking",
+    "glm-4.7",
+    "gpt-oss-120b"
+  ],
+  "env_variable": "BYTEPLUS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free credits for new accounts. Seed 2.0, Kimi K2 Thinking, GLM 4.7, GPT-OSS-120B available.",
+  "models": [
+    "seed-2.0",
+    "kimi-k2-thinking",
+    "glm-4.7",
+    "gpt-oss-120b"
+  ]
+}

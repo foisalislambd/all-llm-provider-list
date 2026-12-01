@@ -1,0 +1,20 @@
+{
+  "name": "WebWright",
+  "slug": "webwright",
+  "aliases": [
+    "wren",
+    "wren-r1"
+  ],
+  "category": "Frontier",
+  "website": "https://webwright.ai",
+  "api_base_url": "https://webwright.ai/v1",
+  "popular_models": [
+    "Wren R1"
+  ],
+  "env_variable": "WEBWRIGHT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Wren R1 chat, transcription and web search behind one OpenAI-compatible base URL.",
+  "models": [
+    "wren-r1"
+  ]
+}

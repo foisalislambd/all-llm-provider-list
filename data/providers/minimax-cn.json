@@ -1,0 +1,25 @@
+{
+  "name": "Minimax (China)",
+  "slug": "minimax-cn",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://www.minimaxi.com",
+  "api_base_url": "https://api.minimaxi.com/v1",
+  "popular_models": [
+    "MiniMax-M3",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed",
+    "MiniMax-M2.5",
+    "MiniMax-M2.5-highspeed"
+  ],
+  "env_variable": "MINIMAX_CN_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API.",
+  "models": [
+    "MiniMax-M3",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed",
+    "MiniMax-M2.5",
+    "MiniMax-M2.5-highspeed"
+  ]
+}

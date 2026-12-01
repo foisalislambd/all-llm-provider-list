@@ -1,0 +1,27 @@
+{
+  "name": "NavyAI",
+  "slug": "navy",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://api.navy",
+  "api_base_url": "https://api.navy/v1",
+  "popular_models": [
+    "llama-3.3-70b-instruct",
+    "gemma-4-31b-it",
+    "deepseek-v4-flash",
+    "deepseek-chat",
+    "mistral-small-latest",
+    "llama-4-scout"
+  ],
+  "env_variable": "NAVY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan is one shared 150K tokens/day pool at 20 RPM. Each model carries a token multiplier, so heavier models drain the pool faster (grok-4 at 10x is ~15K real tokens/day).; Create a free API key from the NavyAI dashboard, then paste it here as a Bearer token.; OpenAI-compatible endpoint at https://api.navy/v1 with a live /v1/models catalog that exposes per-model token_multiplier and premium flags. Upstream req…",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "gemma-4-31b-it",
+    "deepseek-v4-flash",
+    "deepseek-chat",
+    "mistral-small-latest",
+    "llama-4-scout"
+  ]
+}

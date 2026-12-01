@@ -1,0 +1,25 @@
+{
+  "name": "SCX.ai",
+  "slug": "scx",
+  "aliases": [
+    "scx-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://platform.scx.ai",
+  "api_base_url": "https://api.scx.ai/v1",
+  "popular_models": [
+    "GLM-5.2",
+    "Qwen3.8-Max",
+    "MiniMax-M2.7",
+    "gpt-oss-120b"
+  ],
+  "env_variable": "SCX_API_KEY",
+  "openai_compatible": true,
+  "notes": "SCX.ai OpenAI-compatible model API.",
+  "models": [
+    "GLM-5.2",
+    "Qwen3.8-Max",
+    "MiniMax-M2.7",
+    "gpt-oss-120b"
+  ]
+}

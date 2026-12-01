@@ -1,0 +1,33 @@
+{
+  "name": "Ollama Cloud",
+  "slug": "ollama-cloud",
+  "aliases": [
+    "ollama.com",
+    "ollamacloud"
+  ],
+  "category": "IaaS",
+  "website": "https://ollama.com",
+  "api_base_url": "https://ollama.com/api",
+  "popular_models": [
+    "gpt-oss:20b-cloud",
+    "gpt-oss:120b"
+  ],
+  "env_variable": "OLLAMA_API_KEY",
+  "openai_compatible": false,
+  "notes": "OpenCode-supported; remote Ollama host; pull cloud models locally first",
+  "models": [
+    "gpt-oss:20b-cloud",
+    "gpt-oss:120b",
+    "gpt-oss:20b",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "kimi-k2.6",
+    "glm-5.1",
+    "glm-5.2",
+    "minimax-m3",
+    "minimax-m2.7",
+    "gemma4:31b",
+    "nemotron-3-super",
+    "qwen3.5:397b"
+  ]
+}

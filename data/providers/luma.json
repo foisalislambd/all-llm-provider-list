@@ -1,0 +1,22 @@
+{
+  "name": "Luma AI",
+  "slug": "luma",
+  "aliases": [
+    "luma-dream-machine",
+    "lumalabs"
+  ],
+  "category": "Image / Video",
+  "website": "https://docs.lumalabs.ai/docs/api",
+  "api_base_url": "https://api.lumalabs.ai/dream-machine/v1",
+  "popular_models": [
+    "ray-2",
+    "ray-flash-2"
+  ],
+  "env_variable": "LUMA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Dream Machine video generation API.",
+  "models": [
+    "ray-2",
+    "ray-flash-2"
+  ]
+}

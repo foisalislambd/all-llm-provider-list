@@ -1,0 +1,12 @@
+{
+  "name": "Nomic",
+  "slug": "nomic",
+  "aliases": [],
+  "category": "Embeddings",
+  "website": "https://nomic.ai",
+  "api_base_url": "https://api-atlas.nomic.ai/v1",
+  "popular_models": [],
+  "env_variable": "NOMIC_API_KEY",
+  "openai_compatible": false,
+  "notes": "Free Nomic Embed API. Open-source embeddings, no credit card required.; Get API key at atlas.nomic.ai"
+}

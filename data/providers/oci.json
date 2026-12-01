@@ -1,0 +1,12 @@
+{
+  "name": "OCI Generative AI",
+  "slug": "oci",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.oracle.com/artificial-intelligence/generative-ai",
+  "api_base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com",
+  "popular_models": [],
+  "env_variable": "OCI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use your OCI Generative AI API key or IAM bearer token. Base URL can be https://inference.generativeai.<region>.oci.oraclecloud.com/openai/v1/.; OCI exposes OpenAI-compatible chat and responses endpoints."
+}

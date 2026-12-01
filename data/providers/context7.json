@@ -1,0 +1,12 @@
+{
+  "name": "Context7 (library docs)",
+  "slug": "context7",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://context7.com",
+  "api_base_url": "https://context7.com",
+  "popular_models": [],
+  "env_variable": "CONTEXT7_API_KEY",
+  "openai_compatible": false,
+  "notes": "API key optional (ctx7sk-...) — anonymous tier works without a key; a key raises the rate limit"
+}

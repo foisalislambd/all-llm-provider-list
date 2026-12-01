@@ -1,0 +1,12 @@
+{
+  "name": "GigaChat (Sber)",
+  "slug": "gigachat",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://developers.sber.ru",
+  "api_base_url": "https://gigachat.devices.sberbank.ru/api/v1",
+  "popular_models": [],
+  "env_variable": "GIGACHAT_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bifrost",
+  "slug": "bifrost",
+  "aliases": [
+    "maximhq-bifrost"
+  ],
+  "category": "Gateway",
+  "website": "https://github.com/maximhq/bifrost",
+  "api_base_url": "http://localhost:8080/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Open-source Go gateway; adaptive load balancing, guardrails, virtual keys."
+}

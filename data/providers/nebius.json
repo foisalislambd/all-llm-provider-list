@@ -1,0 +1,25 @@
+{
+  "name": "Nebius AI Studio",
+  "slug": "nebius",
+  "aliases": [
+    "nebius-studio",
+    "nebius-token-factory",
+    "token-factory"
+  ],
+  "category": "IaaS",
+  "website": "https://studio.nebius.ai",
+  "api_base_url": "https://api.studio.nebius.ai/v1",
+  "popular_models": [
+    "DeepSeek-R1-0528",
+    "Llama 3.3 70B"
+  ],
+  "env_variable": "NEBIUS_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU infrastructure; Token Factory",
+  "models": [
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "deepseek-ai/DeepSeek-R1-0528",
+    "mistralai/Mistral-7B-Instruct-v0.3",
+    "Qwen/Qwen2.5-72B-Instruct"
+  ]
+}

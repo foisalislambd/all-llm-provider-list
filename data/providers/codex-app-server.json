@@ -1,0 +1,14 @@
+{
+  "name": "OpenAI Codex (App-Server)",
+  "slug": "codex-app-server",
+  "aliases": [
+    "cxa"
+  ],
+  "category": "No-auth",
+  "website": "https://developers.openai.com/codex/cli",
+  "api_base_url": "No-auth public endpoint",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "The Codex CLI app-server manages its own ChatGPT sign-in (~/.codex/auth.json, auto-refreshed). Use u201cSign in with ChatGPTu201d if the CLI is not yet authenticated.; OpenAI Codex (App-Server) drives the Codex CLI's local app-server (JSON-RPC over WebSocket). Requires the codex CLI reachable at the…"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "TrueFoundry AI Gateway",
+  "slug": "truefoundry",
+  "aliases": [
+    "truefoundry-gateway"
+  ],
+  "category": "Gateway",
+  "website": "https://www.truefoundry.com/docs/ai-gateway/making-llm-requests-via-gateway",
+  "api_base_url": "https://gateway.truefoundry.ai",
+  "popular_models": [
+    "openai-main/gpt-4o-mini",
+    "anthropic-main/claude-4-sonnet"
+  ],
+  "env_variable": "TRUEFOUNDRY_API_KEY",
+  "openai_compatible": true,
+  "notes": "SaaS gateway. Base URL has no /v1 suffix; model ids are provider_account/model.",
+  "models": [
+    "openai-main/gpt-4o-mini",
+    "anthropic-main/claude-4-sonnet"
+  ]
+}

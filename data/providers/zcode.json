@@ -1,0 +1,14 @@
+{
+  "name": "ZCode (GLM Coding Plan)",
+  "slug": "zcode",
+  "aliases": [
+    "zc"
+  ],
+  "category": "No-auth",
+  "website": "https://zcode.z.ai",
+  "api_base_url": "No-auth public endpoint",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "The local ZCode app-server uses the existing builtin:zai-coding-plan login.; ZCode runs locally through its native app-server."
+}

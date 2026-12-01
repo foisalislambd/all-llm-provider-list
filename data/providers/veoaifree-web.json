@@ -1,0 +1,21 @@
+{
+  "name": "Veo AI Free",
+  "slug": "veoaifree-web",
+  "aliases": [
+    "veo-free"
+  ],
+  "category": "Image / Video",
+  "website": "https://veoaifree.com",
+  "api_base_url": "https://veoaifree.com/wp-admin/admin-ajax.php",
+  "popular_models": [
+    "veo",
+    "seedance"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free video generation — VEO 3.1, Seedance. 6 requests/hour.; No auth required. Rate limited to 6 requests/hour per IP.",
+  "models": [
+    "veo",
+    "seedance"
+  ]
+}

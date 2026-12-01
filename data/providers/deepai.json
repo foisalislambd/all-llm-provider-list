@@ -1,0 +1,17 @@
+{
+  "name": "DeepAI",
+  "slug": "deepai",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://deepai.org",
+  "api_base_url": "https://api.deepai.org",
+  "popular_models": [
+    "text2img"
+  ],
+  "env_variable": "DEEPAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use your DeepAI API key. Get one at deepai.org — requires a Pro subscription ($9.99/mo).; DeepAI uses per-endpoint REST calls (e.g. /api/text2img) instead of OpenAI chat/completions.",
+  "models": [
+    "text2img"
+  ]
+}

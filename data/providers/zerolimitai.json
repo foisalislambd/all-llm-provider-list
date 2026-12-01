@@ -1,0 +1,12 @@
+{
+  "name": "ZeroLimitAI",
+  "slug": "zerolimitai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.zerolimitai.com",
+  "api_base_url": "https://www.zerolimitai.com/api/v1",
+  "popular_models": [],
+  "env_variable": "ZEROLIMITAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Temporary free trial is advertised, but official pages conflict between 3 and 7 days; a 100-calls/day claim is not treated as permanent.; Create a ZeroLimitAI Bearer token, then use https://www.zerolimitai.com/api/v1 as the OpenAI-compatible base URL."
+}

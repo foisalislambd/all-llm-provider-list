@@ -1,0 +1,29 @@
+{
+  "name": "AKI.IO",
+  "slug": "aki",
+  "aliases": [
+    "aki-io"
+  ],
+  "category": "IaaS",
+  "website": "https://aki.io",
+  "api_base_url": "https://aki.io/v1",
+  "popular_models": [
+    "qwen3.8-27b",
+    "deepseek-v4-flash-0731-284b",
+    "qwen3.6-35b",
+    "glm5.3-754b",
+    "mistral4-119b"
+  ],
+  "env_variable": "AKI_IO_API_KEY",
+  "openai_compatible": true,
+  "notes": "AKI.IO OpenAI-compatible inference.",
+  "models": [
+    "qwen3.8-27b",
+    "deepseek-v4-flash-0731-284b",
+    "qwen3.6-35b",
+    "glm5.3-754b",
+    "mistral4-119b",
+    "gpt-oss-120b",
+    "gemma4-26b"
+  ]
+}

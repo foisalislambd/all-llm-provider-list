@@ -1,0 +1,12 @@
+{
+  "name": "Llamafile",
+  "slug": "llamafile",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://github.com/Mozilla-Ocho/llamafile",
+  "api_base_url": "http://127.0.0.1:8080/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the local Llamafile OpenAI-compatible base URL (default: http://127.0.0.1:8080/v1)."
+}

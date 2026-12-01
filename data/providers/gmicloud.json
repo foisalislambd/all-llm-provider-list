@@ -1,0 +1,22 @@
+{
+  "name": "GMICloud",
+  "slug": "gmicloud",
+  "aliases": [
+    "gmi"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://gmicloud.ai",
+  "api_base_url": "https://api.gmi-serving.com/v1",
+  "popular_models": [
+    "GLM-5.1-FP8",
+    "DeepSeek-V3.2"
+  ],
+  "env_variable": "GMI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise H100 GPU cloud",
+  "models": [
+    "glm-5.1-fp8",
+    "deepseek-v3.2",
+    "claude-sonnet-4"
+  ]
+}

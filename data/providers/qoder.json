@@ -1,0 +1,32 @@
+{
+  "name": "Qoder",
+  "slug": "qoder",
+  "aliases": [
+    "if"
+  ],
+  "category": "OAuth",
+  "website": "https://qoder.com",
+  "api_base_url": "https://api.qoder.com/v1",
+  "popular_models": [
+    "qwen3.8-max-preview",
+    "qwen3.7-max",
+    "qwen3.7-plus",
+    "kimi-k3",
+    "kimi-k2.7-code",
+    "glm-5.2"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "OAuth / IDE subscription. Sign in through the official CLI or app; no separate API key in most cases.",
+  "models": [
+    "qwen3.8-max-preview",
+    "qwen3.7-max",
+    "qwen3.7-plus",
+    "kimi-k3",
+    "kimi-k2.7-code",
+    "glm-5.2",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "minimax-m3"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Azure Cognitive Services",
+  "slug": "azure-cognitive-services",
+  "aliases": [
+    "azure-cognitive",
+    "azure-ai-services",
+    "azure-ai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://azure.microsoft.com/products/ai-services",
+  "api_base_url": "https://<resource>.cognitiveservices.azure.com/openai/v1",
+  "popular_models": [
+    "gpt-4o",
+    "gpt-4.1",
+    "o3-mini"
+  ],
+  "env_variable": "AZURE_COGNITIVE_SERVICES_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; separate from Azure OpenAI; set AZURE_COGNITIVE_SERVICES_RESOURCE_NAME",
+  "models": [
+    "gpt-4o",
+    "gpt-4.1",
+    "o3-mini"
+  ]
+}

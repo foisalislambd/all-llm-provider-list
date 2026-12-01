@@ -1,0 +1,19 @@
+{
+  "name": "1min.AI",
+  "slug": "oneminai",
+  "aliases": [
+    "1min"
+  ],
+  "category": "Gateway",
+  "website": "https://1min.ai",
+  "api_base_url": "https://api.1min.ai/api/chat-with-ai",
+  "popular_models": [
+    "gpt-4o-mini"
+  ],
+  "env_variable": "ONEMINAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Create an API key at https://docs.1min.ai/docs/api/create-api-key, then paste it here.; 1min.ai uses a proprietary chat API (single prompt string + SSE) instead of OpenAI chat/completions.",
+  "models": [
+    "gpt-4o-mini"
+  ]
+}

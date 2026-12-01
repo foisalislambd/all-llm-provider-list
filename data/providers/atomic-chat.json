@@ -1,0 +1,21 @@
+{
+  "name": "Atomic Chat",
+  "slug": "atomic-chat",
+  "aliases": [
+    "atomicchat"
+  ],
+  "category": "Local",
+  "website": "https://atomicchat.ai",
+  "api_base_url": "http://127.0.0.1:1337/v1",
+  "popular_models": [
+    "qwen-coder",
+    "deepseek-coder"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; desktop app with local OpenAI-compatible server",
+  "models": [
+    "qwen-coder",
+    "deepseek-coder"
+  ]
+}

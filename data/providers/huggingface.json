@@ -1,0 +1,27 @@
+{
+  "name": "HuggingFace Inference",
+  "slug": "huggingface",
+  "aliases": [
+    "hf",
+    "hugging face",
+    "hugging-face"
+  ],
+  "category": "IaaS",
+  "website": "https://huggingface.co",
+  "api_base_url": "https://router.huggingface.co/v1",
+  "popular_models": [
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "Qwen/Qwen2.5-72B-Instruct"
+  ],
+  "env_variable": "HUGGINGFACE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Huge model catalog; free tier available",
+  "models": [
+    "meta-llama/llama-3.1-8b-instruct",
+    "meta-llama/llama-3.2-11b-instruct",
+    "mistralai/mistral-7b-instruct",
+    "google/gemma-2-9b-it",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "deepseek-ai/DeepSeek-V3"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Z.ai Web",
+  "slug": "zai-web",
+  "aliases": [
+    "zw"
+  ],
+  "category": "Web Cookie",
+  "website": "https://chat.z.ai",
+  "api_base_url": "https://chat.z.ai",
+  "popular_models": [
+    "glm-5.3-flash",
+    "glm-5.3",
+    "glm-5.2"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Consumer web session for the four models currently visible in chat.z.ai. Distinct from the API-key zai/glm providers.; Copy the \"token\" value from chat.z.ai → DevTools → Application → Local Storage. Do not copy cookies",
+  "models": [
+    "glm-5.3-flash",
+    "glm-5.3",
+    "glm-5.2"
+  ]
+}

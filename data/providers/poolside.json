@@ -1,0 +1,23 @@
+{
+  "name": "Poolside",
+  "slug": "poolside",
+  "aliases": [
+    "laguna"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://poolside.ai",
+  "api_base_url": "https://divers.poolsi.de/openai/v1/",
+  "popular_models": [
+    "Laguna XS.2",
+    "Laguna M.1"
+  ],
+  "env_variable": "POOLSIDE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Code generation focus",
+  "models": [
+    "laguna-xs.2",
+    "laguna-m.1",
+    "poolside/laguna-xs-2.1",
+    "poolside/laguna-s-2.1"
+  ]
+}

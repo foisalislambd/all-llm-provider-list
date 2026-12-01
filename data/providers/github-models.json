@@ -1,0 +1,22 @@
+{
+  "name": "GitHub Models",
+  "slug": "github-models",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://github.com/marketplace/models",
+  "api_base_url": "https://models.inference.ai.azure.com",
+  "popular_models": [
+    "gpt-4o",
+    "Meta-Llama-3.1-70B-Instruct"
+  ],
+  "env_variable": "GITHUB_TOKEN",
+  "openai_compatible": true,
+  "notes": "Free tier with GitHub PAT",
+  "models": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "Meta-Llama-3.1-70B-Instruct",
+    "Meta-Llama-3.1-405B-Instruct",
+    "Mistral-large"
+  ]
+}

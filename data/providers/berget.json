@@ -1,0 +1,36 @@
+{
+  "name": "Berget.AI",
+  "slug": "berget",
+  "aliases": [
+    "berget-ai"
+  ],
+  "category": "IaaS",
+  "website": "https://berget.ai",
+  "api_base_url": "https://api.berget.ai/v1",
+  "popular_models": [
+    "Qwen/Qwen3.8-27B-FP8",
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "zai-org/GLM-5.3-Flash",
+    "moonshotai/Kimi-K3",
+    "google/gemma-4-31B-it"
+  ],
+  "env_variable": "BERGET_API_KEY",
+  "openai_compatible": true,
+  "notes": "Swedish inference API for open-weight models.",
+  "models": [
+    "Qwen/Qwen3.8-27B-FP8",
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "zai-org/GLM-5.3-Flash",
+    "moonshotai/Kimi-K3",
+    "google/gemma-4-31B-it",
+    "BAAI/bge-reranker-v2-m3",
+    "Qwen/Qwen3.5-2B",
+    "convaiinnovations/laya",
+    "KBLab/kb-whisper-large",
+    "NbAiLab/nb-whisper-large",
+    "klang/pianissimo",
+    "Systran/faster-whisper-large-v3",
+    "intfloat/multilingual-e5-large-instruct",
+    "intfloat/multilingual-e5-large"
+  ]
+}

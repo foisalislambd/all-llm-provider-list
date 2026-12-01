@@ -1,0 +1,25 @@
+{
+  "name": "SEA-LION",
+  "slug": "sealion",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://sea-lion.ai",
+  "api_base_url": "https://api.sea-lion.ai/v1",
+  "popular_models": [
+    "aisingapore/Llama-SEA-LION-v3.5-70B-R",
+    "aisingapore/Llama-SEA-LION-v3-70B-IT",
+    "aisingapore/Gemma-SEA-LION-v4-27B-IT",
+    "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+    "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+  ],
+  "env_variable": "SEALION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Permanently free at 10 RPM — AI Singapore's Southeast-Asian models (Llama/Qwen/Gemma SEA-LION).; Sign in at sea-lion.ai with Google (no card, no region wall), create an API key, then paste it here.",
+  "models": [
+    "aisingapore/Llama-SEA-LION-v3.5-70B-R",
+    "aisingapore/Llama-SEA-LION-v3-70B-IT",
+    "aisingapore/Gemma-SEA-LION-v4-27B-IT",
+    "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+    "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+  ]
+}

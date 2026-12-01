@@ -1,0 +1,25 @@
+{
+  "name": "Microsoft 365 Copilot (BizChat)",
+  "slug": "copilot-m365-web",
+  "aliases": [
+    "m365copilot"
+  ],
+  "category": "Web Cookie",
+  "website": "https://m365.cloud.microsoft/chat",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [
+    "copilot-m365",
+    "copilot-m365-claude-opus",
+    "copilot-m365-gpt-5-6-reasoning",
+    "copilot-m365-gpt-5-5-chat"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Sign in at m365.cloud.microsoft/chat, then open DevTools → Network → filter 'WS' → click the Chathub WebSocket connection. Copy both the access_token query parameter AND the account-specific Chathub path segment from its request URL (wss://…/Chathub/<path>?…&access_token=…). It is NOT an Authorization: Bearer header on an XHR/Fetch request. The token is short-lived; this is an unofficial integration. Optional: sto…",
+  "models": [
+    "copilot-m365",
+    "copilot-m365-claude-opus",
+    "copilot-m365-gpt-5-6-reasoning",
+    "copilot-m365-gpt-5-5-chat"
+  ]
+}

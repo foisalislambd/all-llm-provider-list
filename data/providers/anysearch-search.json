@@ -1,0 +1,14 @@
+{
+  "name": "AnySearch",
+  "slug": "anysearch-search",
+  "aliases": [
+    "anysearch"
+  ],
+  "category": "Search",
+  "website": "https://anysearch.com",
+  "api_base_url": "https://api.anysearch.com",
+  "popular_models": [],
+  "env_variable": "ANYSEARCH_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Optional API key from anysearch.com (as_sk_...) - free 1000/day; keyless tier has lower limits"
+}

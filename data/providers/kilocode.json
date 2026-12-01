@@ -1,0 +1,38 @@
+{
+  "name": "Kilo Code",
+  "slug": "kilocode",
+  "aliases": [
+    "kc"
+  ],
+  "category": "OAuth",
+  "website": "https://kilocode.ai",
+  "api_base_url": "https://api.kilo.ai/api/openrouter",
+  "popular_models": [
+    "openrouter/free",
+    "openai/gpt-5.6-sol",
+    "openai/gpt-5.6-terra",
+    "openai/gpt-5.6-luna",
+    "anthropic/claude-opus-5",
+    "anthropic/claude-sonnet-5"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "OAuth / IDE subscription. Sign in through the official CLI or app; no separate API key in most cases.",
+  "models": [
+    "openrouter/free",
+    "openai/gpt-5.6-sol",
+    "openai/gpt-5.6-terra",
+    "openai/gpt-5.6-luna",
+    "anthropic/claude-opus-5",
+    "anthropic/claude-sonnet-5",
+    "anthropic/claude-haiku-4.5",
+    "google/gemini-3.1-pro-preview",
+    "google/gemini-3.7-flash",
+    "google/gemini-3.5-flash-lite",
+    "qwen/qwen3.8-max",
+    "qwen/qwen3.7-plus",
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4-flash-0731",
+    "moonshotai/kimi-k3"
+  ]
+}

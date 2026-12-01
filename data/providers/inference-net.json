@@ -1,0 +1,22 @@
+{
+  "name": "Inference.net",
+  "slug": "inference-net",
+  "aliases": [
+    "inference.net",
+    "inet"
+  ],
+  "category": "IaaS",
+  "website": "https://inference.net",
+  "api_base_url": "https://api.inference.net/v1",
+  "popular_models": [
+    "DeepSeek-R1",
+    "Llama 3.1 70B"
+  ],
+  "env_variable": "INFERENCE_NET_API_KEY",
+  "openai_compatible": true,
+  "notes": "Decentralized inference network",
+  "models": [
+    "deepseek-ai/DeepSeek-R1",
+    "meta-llama/Llama-3.1-70B-Instruct"
+  ]
+}

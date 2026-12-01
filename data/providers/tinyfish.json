@@ -1,0 +1,14 @@
+{
+  "name": "TinyFish Fetch",
+  "slug": "tinyfish",
+  "aliases": [
+    "tf"
+  ],
+  "category": "Search",
+  "website": "https://docs.tinyfish.ai/fetch-api",
+  "api_base_url": "https://api.tinyfish.ai",
+  "popular_models": [],
+  "env_variable": "TINYFISH_API_KEY",
+  "openai_compatible": false,
+  "notes": "X-API-Key from agent.tinyfish.ai/api-keys; Fetch does not use TinyFish credits."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "KoboldCpp",
+  "slug": "koboldcpp",
+  "aliases": [
+    "kobold-cpp"
+  ],
+  "category": "Local",
+  "website": "https://github.com/LostRuins/koboldcpp",
+  "api_base_url": "http://localhost:5001/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Local GGUF server. OpenAI routes are under /v1. Default port 5001."
+}

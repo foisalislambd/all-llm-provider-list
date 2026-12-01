@@ -1,0 +1,12 @@
+{
+  "name": "Chenzk API",
+  "slug": "chenzk",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://chenzk.top",
+  "api_base_url": "https://chenzk.top/v1",
+  "popular_models": [],
+  "env_variable": "CHENZK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Create an API key at https://chenzk.top/token, then paste it here as a Bearer token. OpenAI-compatible endpoint at https://chenzk.top/v1, with a live /v1/models catalog."
+}

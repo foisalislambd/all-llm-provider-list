@@ -1,0 +1,33 @@
+{
+  "name": "FreeAIAPIKey",
+  "slug": "freeaiapikey",
+  "aliases": [
+    "faik"
+  ],
+  "category": "Gateway",
+  "website": "https://freeaiapikey.com",
+  "api_base_url": "https://api.freeaiapikey.com/v1",
+  "popular_models": [
+    "openai/gpt-4o",
+    "openai/gpt-5.4",
+    "openai/gpt-5.5",
+    "openai/gpt-5.6-sol",
+    "anthropic/claude-opus-4.6",
+    "anthropic/claude-opus-4.7"
+  ],
+  "env_variable": "FREEAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Discounted API proxy for 40+ models including GPT-5, Claude Opus 4.6, Claude Sonnet 4.6, Qwen 3.5. Get your API key at https://freeaiapikey.com/dashboard. Base URL: https://freeaiapikey.com/v1.",
+  "models": [
+    "openai/gpt-4o",
+    "openai/gpt-5.4",
+    "openai/gpt-5.5",
+    "openai/gpt-5.6-sol",
+    "anthropic/claude-opus-4.6",
+    "anthropic/claude-opus-4.7",
+    "anthropic/claude-opus-4.8",
+    "anthropic/claude-opus-5",
+    "anthropic/claude-sonnet-4.6",
+    "anthropic/claude-sonnet-5"
+  ]
+}

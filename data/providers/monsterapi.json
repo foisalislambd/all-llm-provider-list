@@ -1,0 +1,21 @@
+{
+  "name": "MonsterAPI",
+  "slug": "monsterapi",
+  "aliases": [
+    "monster"
+  ],
+  "category": "IaaS",
+  "website": "https://monsterapi.ai",
+  "api_base_url": "https://api.monsterapi.ai/v1",
+  "popular_models": [
+    "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "meta-llama/Llama-3.3-70B-Instruct"
+  ],
+  "env_variable": "MONSTERAPI_KEY",
+  "openai_compatible": true,
+  "notes": "One-time signup trial credits for decentralized GPU inference (no recurring free plan). No credit card required.; Get API key at monsterapi.ai",
+  "models": [
+    "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "meta-llama/Llama-3.3-70B-Instruct"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ModelScope",
+  "slug": "modelscope",
+  "aliases": [
+    "ms"
+  ],
+  "category": "IaaS",
+  "website": "https://modelscope.cn",
+  "api_base_url": "https://api-inference.modelscope.cn/v1",
+  "popular_models": [],
+  "env_variable": "MODELSCOPE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier via ModelScope API-Inference — Alibaba account required."
+}

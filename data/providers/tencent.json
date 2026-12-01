@@ -1,0 +1,27 @@
+{
+  "name": "Tencent Hunyuan",
+  "slug": "tencent",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://hunyuan.tencent.com",
+  "api_base_url": "https://api.hunyuan.cloud.tencent.com/v1",
+  "popular_models": [
+    "hunyuan-turbos-latest",
+    "hunyuan-t1-latest",
+    "hunyuan-pro",
+    "hunyuan-vision",
+    "hunyuan-functioncall",
+    "hunyuan-lite"
+  ],
+  "env_variable": "TENCENT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free Hunyuan Lite models. WeChat ecosystem.; Get API key at console.cloud.tencent.com",
+  "models": [
+    "hunyuan-turbos-latest",
+    "hunyuan-t1-latest",
+    "hunyuan-pro",
+    "hunyuan-vision",
+    "hunyuan-functioncall",
+    "hunyuan-lite"
+  ]
+}

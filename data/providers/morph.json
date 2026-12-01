@@ -1,0 +1,25 @@
+{
+  "name": "Morph",
+  "slug": "morph",
+  "aliases": [
+    "morphllm"
+  ],
+  "category": "IaaS",
+  "website": "https://morphllm.com",
+  "api_base_url": "https://api.morphllm.com/v1",
+  "popular_models": [
+    "morph-qwen35-397b",
+    "morph-qwen36-27b"
+  ],
+  "env_variable": "MORPH_API_KEY",
+  "openai_compatible": true,
+  "notes": "Fast code editing & routing",
+  "models": [
+    "morph-qwen35-397b",
+    "morph-qwen36-27b",
+    "morph-apply-v1",
+    "morph-glm52-744b",
+    "morph-minimax3-428b",
+    "morph-dsv4flash"
+  ]
+}

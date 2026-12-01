@@ -1,0 +1,12 @@
+{
+  "name": "Chat Oripe",
+  "slug": "chat-oripe",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://api.oriper.com",
+  "api_base_url": "https://api.oriper.com/v1",
+  "popular_models": [],
+  "env_variable": "CHAT_ORIPE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Official metadata advertises 2M tokens/month, but the public site and documentation were blocked during audit; treat the quota and brand mapping as unconfirmed.; Use https://api.oriper.com/v1 only after confirming the provider's current documentation, terms and key issuance. No quota is guaranteed by this catalog."
+}

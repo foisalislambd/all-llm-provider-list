@@ -1,0 +1,12 @@
+{
+  "name": "Huancheng Public API",
+  "slug": "hcnsec",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://api.hcnsec.cn",
+  "api_base_url": "https://api.hcnsec.cn/v1",
+  "popular_models": [],
+  "env_variable": "HCNSEC_API_KEY",
+  "openai_compatible": true,
+  "notes": "Xinjiang Huancheng Cybersecurity public LLM API platform: free credits with daily check-ins.; Get API key at api.hcnsec.cn"
+}

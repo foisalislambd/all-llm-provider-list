@@ -1,0 +1,19 @@
+{
+  "name": "Hume AI",
+  "slug": "hume",
+  "aliases": [
+    "hume-octave"
+  ],
+  "category": "Audio",
+  "website": "https://dev.hume.ai/docs/text-to-speech-tts/overview",
+  "api_base_url": "https://api.hume.ai",
+  "popular_models": [
+    "octave"
+  ],
+  "env_variable": "HUME_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech and voice API, including Octave TTS.",
+  "models": [
+    "octave"
+  ]
+}

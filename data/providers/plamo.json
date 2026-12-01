@@ -1,0 +1,17 @@
+{
+  "name": "PLaMo",
+  "slug": "plamo",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://plamo.preferredai.jp/api",
+  "api_base_url": "https://api.platform.preferredai.jp/v1",
+  "popular_models": [
+    "plamo-3.0-prime"
+  ],
+  "env_variable": "PLAMO_API_KEY",
+  "openai_compatible": true,
+  "notes": "PLaMo is OpenAI-compatible at https://api.platform.preferredai.jp/v1. Built by Preferred Networks and optimized for Japanese. Docs are primarily in Japanese.",
+  "models": [
+    "plamo-3.0-prime"
+  ]
+}

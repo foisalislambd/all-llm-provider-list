@@ -1,0 +1,41 @@
+{
+  "name": "Vultr Inference",
+  "slug": "vultr",
+  "aliases": [
+    "vultr-inference"
+  ],
+  "category": "IaaS",
+  "website": "https://www.vultr.com",
+  "api_base_url": "https://api.vultrinference.com/v1",
+  "popular_models": [
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash",
+    "glm-5.2",
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "env_variable": "VULTR_API_KEY",
+  "openai_compatible": true,
+  "notes": "Vultr serverless inference, OpenAI-compatible.",
+  "models": [
+    "bge-reranker-v2-m3",
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash",
+    "glm-5.2",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "glm-5.x-menthol",
+    "laguna-s-2.1",
+    "mimo-v2.6-flash-rl",
+    "mimo-v2.6-pro-rl",
+    "minimax-m3",
+    "muse-glimmer-30b",
+    "nemotron-3-nano-omni-30b-a3b-reasoning",
+    "nemotron-3.5-content-safety",
+    "qwen3.8-27b",
+    "qwen3.8-flash-next",
+    "vultron-retriever-core-qwen3.5-4.5b",
+    "vultron-retriever-flash-qwen3.5-0.8b",
+    "z-image-turbo"
+  ]
+}

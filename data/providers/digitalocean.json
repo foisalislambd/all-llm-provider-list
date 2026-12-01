@@ -1,0 +1,20 @@
+{
+  "name": "DigitalOcean",
+  "slug": "digitalocean",
+  "aliases": [
+    "digitalocean-inference",
+    "do-ai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://digitalocean.com",
+  "api_base_url": "https://inference.do-ai.run/v1/",
+  "popular_models": [
+    "Llama 3 8B Instruct"
+  ],
+  "env_variable": "DIGITALOCEAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Integrates with App Platform",
+  "models": [
+    "llama3-8b-instruct"
+  ]
+}

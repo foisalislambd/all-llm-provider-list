@@ -1,0 +1,16 @@
+{
+  "name": "Vercel AI Gateway",
+  "slug": "vercel-ai-gateway",
+  "aliases": [
+    "vercel",
+    "vag"
+  ],
+  "category": "Gateway",
+  "website": "https://vercel.com/docs/ai-gateway",
+  "api_base_url": "https://ai-gateway.vercel.sh/v1",
+  "popular_models": [],
+  "env_variable": "VERCEL_AI_GATEWAY_KEY",
+  "openai_compatible": true,
+  "notes": "Bundled with Vercel platform",
+  "models": []
+}

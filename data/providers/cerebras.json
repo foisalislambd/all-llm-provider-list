@@ -1,0 +1,27 @@
+{
+  "name": "Cerebras",
+  "slug": "cerebras",
+  "aliases": [
+    "cerebras-ai"
+  ],
+  "category": "IaaS",
+  "website": "https://cerebras.ai",
+  "api_base_url": "https://api.cerebras.ai/v1",
+  "popular_models": [
+    "Llama 3.3 70B",
+    "GPT-OSS 120B",
+    "Qwen 3 32B"
+  ],
+  "env_variable": "CEREBRAS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Wafer-scale engine throughput",
+  "models": [
+    "llama-3.3-70b",
+    "llama3.1-8b",
+    "llama-3.1-70b",
+    "qwen-3-32b",
+    "gpt-oss-120b",
+    "zai-glm-4.7",
+    "gemma-4-31b"
+  ]
+}

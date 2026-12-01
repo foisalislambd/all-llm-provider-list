@@ -1,0 +1,23 @@
+{
+  "name": "AI Horde",
+  "slug": "aihorde",
+  "aliases": [
+    "horde"
+  ],
+  "category": "No-auth",
+  "website": "https://aihorde.net",
+  "api_base_url": "https://oai.aihorde.net/v1",
+  "popular_models": [
+    "aphrodite/TheDrummer/Cydonia-24B-v4.3",
+    "aphrodite/TheDrummer/Skyfall-31B-v4.2",
+    "google/gemma-4-31b"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Crowdsourced inference from volunteer GPUs. Throughput is a shared queue, not a quota: there is no RPM/RPD cap, but waits grow when the network is busy.; No API key required — uses AI Horde's documented anonymous key. Adding a free aihorde.net key is optional and only buys higher queue priority (kudos).; AI Horde routes to volunteer-run workers, so chat and image jobs can take minutes and tool calling is unavailab…",
+  "models": [
+    "aphrodite/TheDrummer/Cydonia-24B-v4.3",
+    "aphrodite/TheDrummer/Skyfall-31B-v4.2",
+    "google/gemma-4-31b"
+  ]
+}

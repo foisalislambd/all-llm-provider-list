@@ -1,0 +1,21 @@
+{
+  "name": "Thinking Machines",
+  "slug": "thinking-machines",
+  "aliases": [
+    "tinker"
+  ],
+  "category": "Frontier",
+  "website": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
+  "api_base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
+  "popular_models": [
+    "thinkingmachines/Inkling:peft:262144",
+    "thinkingmachines/Inkling"
+  ],
+  "env_variable": "TINKER_API_KEY",
+  "openai_compatible": false,
+  "notes": "Anthropic-compatible Tinker API for Thinking Machines models.",
+  "models": [
+    "thinkingmachines/Inkling:peft:262144",
+    "thinkingmachines/Inkling"
+  ]
+}

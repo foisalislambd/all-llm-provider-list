@@ -1,0 +1,14 @@
+{
+  "name": "Zed IDE",
+  "slug": "zed",
+  "aliases": [
+    "zd"
+  ],
+  "category": "OAuth",
+  "website": "https://zed.dev",
+  "api_base_url": "OAuth (provider-specific)",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Zed stores LLM provider credentials (OpenAI, Anthropic, Google, Mistral, xAI) in the OS keychain. Use the Import button below to discover and import them automatically."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "iFlytek Spark",
+  "slug": "iflytek",
+  "aliases": [
+    "sparkdesk"
+  ],
+  "category": "Frontier",
+  "website": "https://xinghuo.xfyun.cn",
+  "api_base_url": "https://spark-api-open.xf-yun.com/v1",
+  "popular_models": [
+    "4.0Ultra",
+    "generalv3.5",
+    "max-32k",
+    "generalv3",
+    "pro-128k",
+    "lite"
+  ],
+  "env_variable": "IFLYTEK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Spark Lite is free (2 QPS rate-limited), but iFlytek ToS §2.4(3) prohibits programmatic extraction and requires Chinese real-name auth — use with caution.; Get API key at console.xfyun.cn",
+  "models": [
+    "4.0Ultra",
+    "generalv3.5",
+    "max-32k",
+    "generalv3",
+    "pro-128k",
+    "lite"
+  ]
+}

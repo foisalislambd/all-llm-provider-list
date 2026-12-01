@@ -1,0 +1,12 @@
+{
+  "name": "NVIDIA Triton",
+  "slug": "triton",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://developer.nvidia.com/triton-inference-server",
+  "api_base_url": "http://localhost:8000/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the Triton OpenAI-compatible base URL (default: http://localhost:8000/v1)."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lyceum",
+  "slug": "lyceum",
+  "aliases": [
+    "lyceum-technology"
+  ],
+  "category": "IaaS",
+  "website": "https://docs.lyceum.technology/docs/inference/serverless",
+  "api_base_url": "https://api.lyceum.technology/openai/v1",
+  "popular_models": [
+    "z-ai/glm-5.2"
+  ],
+  "env_variable": "LYCEUM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Lyceum serverless OpenAI-compatible inference.",
+  "models": [
+    "z-ai/glm-5.2"
+  ]
+}
