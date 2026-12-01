@@ -51,6 +51,12 @@ python llm_lookup.py new-provider --models
 
 You still should not commit the files that `scripts/build.py` or `scripts/generate_readme.py` rewrite (`README.md`, `data/providers.json`, `data/static_models.json`, `data/id_map.json`).
 
+## Auto-merge
+
+PRs that only add new files under `data/providers/*.json`, and that pass the validate check, are squash-merged automatically. Edits to an existing provider file are auto-merged only if you are the GitHub user who originally added that file. Any PR that changes other paths, deletes or renames a provider, or edits someone else's provider stays open for manual review.
+
+New providers receive the next numeric `id` (`max + 1`) and are appended at the end of `data/providers.json`. In the README they appear at the end of their category table, not at the bottom of the page.
+
 ## PR checklist
 
 - Official website and a verified `api_base_url`

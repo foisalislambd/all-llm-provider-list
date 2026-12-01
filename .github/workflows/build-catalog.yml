@@ -2,9 +2,16 @@ name: Build catalog
 
 # Rebuild the published JSON and README whenever main changes.
 # The bot commit includes [skip ci] so this workflow does not loop.
+# workflow_dispatch exists because a GITHUB_TOKEN merge does not fire push
+# workflows; the auto-merge job triggers a rebuild explicitly.
 on:
   push:
     branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: build-catalog-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
