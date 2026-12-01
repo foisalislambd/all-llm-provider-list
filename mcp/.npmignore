@@ -1,0 +1,7 @@
+src/
+test/
+scripts/
+tsconfig.json
+vitest.config.ts
+Dockerfile
+.dockerignore

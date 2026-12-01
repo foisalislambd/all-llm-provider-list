@@ -1,0 +1,66 @@
+{
+  "name": "all-llm-provider-list-mcp",
+  "version": "0.1.1",
+  "description": "MCP server for the All LLM Provider List: search 700+ LLM/AI API providers, base URLs, env vars, model IDs, and get ready-to-run client code.",
+  "license": "MIT",
+  "author": "foisalislambd",
+  "type": "module",
+  "bin": {
+    "all-llm-provider-list-mcp": "dist/index.js"
+  },
+  "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "files": [
+    "dist",
+    "snapshot",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "snapshot": "node scripts/sync-snapshot.mjs",
+    "build": "node scripts/sync-snapshot.mjs && tsc -p tsconfig.json && node scripts/chmod-bin.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && vitest run",
+    "test:unit": "vitest run test/unit.test.ts",
+    "smoke": "node test/smoke.mjs",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "inspector": "npx -y @modelcontextprotocol/inspector node dist/index.js",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "llm",
+    "ai",
+    "providers",
+    "openai-compatible",
+    "api",
+    "catalog",
+    "openrouter",
+    "groq",
+    "litellm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foisalislambd/all-llm-provider-list.git",
+    "directory": "mcp"
+  },
+  "homepage": "https://github.com/foisalislambd/all-llm-provider-list/tree/main/mcp#readme",
+  "bugs": {
+    "url": "https://github.com/foisalislambd/all-llm-provider-list/issues"
+  },
+  "mcpName": "io.github.foisalislambd/all-llm-provider-list",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
