@@ -1,6 +1,6 @@
 # All LLM providers
 
-**506 providers** · 4,736 model IDs · API URLs, env vars, and model names in one place.
+**505 providers** · 4,735 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-01.
 
@@ -96,10 +96,10 @@ print(client.chat.completions.create(
 | [Embeddings](#embeddings) | 5 |
 | [Specialized](#specialized) | 7 |
 | [Local and self-hosted](#local-and-self-hosted) | 27 |
-| Web cookie adapters (in data only) | 35 |
-| **Total** | **506** |
+| Web cookie adapters (in data only) | 34 |
+| **Total** | **505** |
 
-Unofficial **web-cookie / browser-session** adapters (35) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
+Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
 ## Frontier labs
 
