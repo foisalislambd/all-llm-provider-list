@@ -347,9 +347,10 @@ Test a published build: `node test/smoke.mjs npx -y all-ai-provider-list-mcp`.
 
 ### Releasing
 
-1. Bump `version` in `package.json` and `src/version.ts` (a test checks that they match).
-2. Merge to `main`, then push a tag: `git tag mcp-v0.2.0 && git push origin mcp-v0.2.0`.
-3. The **Publish MCP server** workflow (`.github/workflows/mcp-publish.yml`) tests and publishes to npm with [Trusted Publishing](https://docs.npmjs.com/trusted-publishers) (OIDC) and provenance. It needs no npm token or repository secret. The package's trusted publisher on npmjs.com must be GitHub Actions, repository `foisalislambd/all-ai-provider-list`, workflow `mcp-publish.yml`.
+1. Bump `version` in `package.json` and `src/version.ts` (a test checks that they match) and merge the change to `main`.
+2. The **Publish MCP server** workflow (`.github/workflows/mcp-publish.yml`) then creates the `mcp-vX.Y.Z` tag, a [GitHub Release](https://github.com/foisalislambd/all-ai-provider-list/releases) titled `MCP vX.Y.Z` (notes from commits since the previous MCP tag), and publishes to npm with [Trusted Publishing](https://docs.npmjs.com/trusted-publishers) (OIDC) and provenance. It needs no npm token or repository secret. If that version is already tagged or already on npm, the job succeeds and skips the work that is already done.
+3. You can still tag by hand if you need to: `git tag mcp-v0.2.0 && git push origin mcp-v0.2.0` (the tag must match `mcp/package.json`). The same workflow creates the GitHub Release if it is missing and publishes.
+4. The package's trusted publisher on npmjs.com must be GitHub Actions, repository `foisalislambd/all-ai-provider-list`, workflow `mcp-publish.yml`. Do not rename that workflow file.
 
 ## License
 
