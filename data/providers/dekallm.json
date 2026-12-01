@@ -1,0 +1,20 @@
+{
+  "name": "Deka LLM (Cloudeka)",
+  "slug": "dekallm",
+  "aliases": [
+    "cloudeka",
+    "deka-llm"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.cloudeka.id/products/deka-llm/",
+  "api_base_url": "https://dekallm.cloudeka.ai/v1",
+  "popular_models": [
+    "meta/llama-4-maverick-instruct"
+  ],
+  "env_variable": "DEKA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Indonesian sovereign LLM API from Lintasarta Cloudeka. Docs: https://docs.cloudeka.ai/guide-for-individual/bahasa/deka-llm/panduan-cepat-api",
+  "models": [
+    "meta/llama-4-maverick-instruct"
+  ]
+}

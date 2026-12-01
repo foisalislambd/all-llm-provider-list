@@ -1,0 +1,13 @@
+{
+  "name": "mistral.rs",
+  "slug": "mistral-rs",
+  "aliases": [
+    "mistralrs"
+  ],
+  "category": "Local",
+  "website": "https://github.com/EricLBuehler/mistral.rs",
+  "api_base_url": "http://localhost:1234/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Rust inference engine with an OpenAI-compatible HTTP server (port set via --port)."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "HPC-AI",
+  "slug": "hpc-ai",
+  "category": "IaaS",
+  "website": "https://hpc-ai.com",
+  "api_base_url": "https://api.hpc-ai.com/inference/v1",
+  "popular_models": [
+    "openai/gpt-5.5",
+    "zai-org/glm-5.2",
+    "anthropic/claude-opus-4.7",
+    "deepseek/deepseek-v4-flash"
+  ],
+  "env_variable": "HPC_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.hpc-ai.com/doc/docs/quickstart/",
+  "models": [
+    "openai/gpt-5.5",
+    "zai-org/glm-5.2",
+    "anthropic/claude-opus-4.7",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+    "moonshotai/kimi-k2.7-code"
+  ]
+}

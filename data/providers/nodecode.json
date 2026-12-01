@@ -1,0 +1,16 @@
+{
+  "name": "Nodecode",
+  "slug": "nodecode",
+  "category": "Specialized",
+  "website": "https://nodecode.ai",
+  "api_base_url": "https://api.nodecode.ai/v1",
+  "popular_models": [
+    "nodecode-cyber-v1"
+  ],
+  "env_variable": "NODECODE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://nodecode.ai/docs/cyber",
+  "models": [
+    "nodecode-cyber-v1"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "AI Stupid Level",
+  "slug": "aistupidlevel",
+  "category": "Gateway",
+  "website": "https://aistupidlevel.info",
+  "api_base_url": "https://aistupidlevel.info/v1",
+  "popular_models": [
+    "auto-fastest-quality",
+    "auto-coding",
+    "auto-value-coding",
+    "auto-tooling"
+  ],
+  "env_variable": "AISTUPIDLEVEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Benchmark-driven auto router. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://aistupidlevel.info/router/docs",
+  "models": [
+    "auto-fastest-quality",
+    "auto-coding",
+    "auto-value-coding",
+    "auto-tooling",
+    "auto-reasoning",
+    "auto",
+    "auto-value",
+    "auto-value-tooling",
+    "auto-value-reasoning",
+    "auto-best"
+  ]
+}

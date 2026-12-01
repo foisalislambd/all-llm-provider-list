@@ -1,0 +1,20 @@
+{
+  "name": "Typecast",
+  "slug": "typecast",
+  "category": "Audio",
+  "website": "https://typecast.ai",
+  "api_base_url": "https://api.typecast.ai/v1",
+  "popular_models": [
+    "ssfm-v31",
+    "ssfm-v30",
+    "ssfm-v21"
+  ],
+  "env_variable": "TYPECAST_API_KEY",
+  "openai_compatible": false,
+  "notes": "Korean-built expressive TTS API (header X-API-KEY). Docs: https://typecast.ai/docs/quickstart",
+  "models": [
+    "ssfm-v31",
+    "ssfm-v30",
+    "ssfm-v21"
+  ]
+}

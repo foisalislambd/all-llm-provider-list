@@ -1,0 +1,14 @@
+{
+  "name": "TensorRT-LLM (trtllm-serve)",
+  "slug": "trtllm-serve",
+  "aliases": [
+    "tensorrt-llm",
+    "trtllm"
+  ],
+  "category": "Local",
+  "website": "https://nvidia.github.io/TensorRT-LLM",
+  "api_base_url": "http://localhost:8000/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "NVIDIA TensorRT-LLM OpenAI-compatible server."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "TwelveLabs",
+  "slug": "twelvelabs",
+  "aliases": [
+    "twelve-labs"
+  ],
+  "category": "Image / Video",
+  "website": "https://www.twelvelabs.io",
+  "api_base_url": "https://api.twelvelabs.io/v1.3",
+  "popular_models": [
+    "marengo3.0",
+    "pegasus1.6"
+  ],
+  "env_variable": "TWELVELABS_API_KEY",
+  "openai_compatible": false,
+  "notes": "Video understanding: Marengo (search/embeddings) and Pegasus (video-to-text). Docs: https://docs.twelvelabs.io",
+  "models": [
+    "marengo3.0",
+    "pegasus1.6"
+  ]
+}

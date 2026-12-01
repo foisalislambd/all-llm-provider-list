@@ -1,0 +1,23 @@
+{
+  "name": "Ezkielyna",
+  "slug": "ezkielyna",
+  "category": "Gateway",
+  "website": "https://ezkielyna.store",
+  "api_base_url": "https://api.ezkielyna.store/v1",
+  "popular_models": [
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "step-5-preview",
+    "deepseek-v4-pro"
+  ],
+  "env_variable": "EZKIELYNA_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ezkielyna.store/models",
+  "models": [
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "step-5-preview",
+    "deepseek-v4-pro",
+    "glm-5.3-flash"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Xpersona",
+  "slug": "xpersona",
+  "category": "Specialized",
+  "website": "https://xpersona.co",
+  "api_base_url": "https://www.xpersona.co/v1",
+  "popular_models": [
+    "xpersona-frieren-coder",
+    "gpt-5.4-mini",
+    "gpt-5.5",
+    "claude-sonnet-4-6"
+  ],
+  "env_variable": "XPERSONA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://www.xpersona.co/docs",
+  "models": [
+    "xpersona-frieren-coder",
+    "gpt-5.4-mini",
+    "gpt-5.5",
+    "claude-sonnet-4-6",
+    "claude-haiku-4-5",
+    "gpt-5.6",
+    "gemini-3.5-flash",
+    "claude-opus-4-8",
+    "gpt-5.6-sol",
+    "xpersona-gpt-5.5",
+    "claude-fable-5",
+    "gpt-5.6-terra",
+    "gpt-5.4"
+  ]
+}

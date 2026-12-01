@@ -1,0 +1,30 @@
+{
+  "name": "Huawei Cloud MAAS",
+  "slug": "huawei-maas",
+  "category": "Sovereign / Cloud",
+  "website": "https://support.huaweicloud.com",
+  "api_base_url": "https://api.modelarts-maas.com/openai/v1",
+  "popular_models": [
+    "openpangu-2.0-flash",
+    "glm-5.1",
+    "deepseek-v4-flash",
+    "glm-5.3"
+  ],
+  "env_variable": "MAAS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Huawei Cloud ModelArts MaaS (OpenAI-compatible); serves openPangu and open models. Regional cloud model-as-a-service endpoint. Docs: https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+  "models": [
+    "openpangu-2.0-flash",
+    "glm-5.1",
+    "deepseek-v4-flash",
+    "glm-5.3",
+    "openpangu-2.0-pro",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-1017",
+    "glm-5.2"
+  ],
+  "aliases": [
+    "huawei-cloud",
+    "modelarts-maas"
+  ]
+}

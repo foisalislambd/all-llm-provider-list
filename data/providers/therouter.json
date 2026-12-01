@@ -1,0 +1,16 @@
+{
+  "name": "TheRouter",
+  "slug": "therouter",
+  "category": "Gateway",
+  "website": "https://therouter.ai",
+  "api_base_url": "https://api.therouter.ai/v1",
+  "popular_models": [
+    "openai/gpt-4o-mini"
+  ],
+  "env_variable": "THEROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://therouter.ai/docs/quickstart/",
+  "models": [
+    "openai/gpt-4o-mini"
+  ]
+}

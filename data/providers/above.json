@@ -1,0 +1,28 @@
+{
+  "name": "above.dev",
+  "slug": "above",
+  "category": "Gateway",
+  "website": "https://above.dev",
+  "api_base_url": "https://api.above.dev/v1",
+  "popular_models": [
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "deepseek-v4.1-flash",
+    "mimo-v2.6-pro"
+  ],
+  "env_variable": "ABOVE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://above.dev/docs",
+  "models": [
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "deepseek-v4.1-flash",
+    "mimo-v2.6-pro",
+    "glm-5.2-fast",
+    "deepseek-v4-pro",
+    "mimo-v2.6-pro-ultraspeed",
+    "glm-5.2",
+    "glm-5.3-flash",
+    "mimo-v2.6-flash"
+  ]
+}

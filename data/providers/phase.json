@@ -1,0 +1,18 @@
+{
+  "name": "Phase Router",
+  "slug": "phase",
+  "category": "Gateway",
+  "website": "https://router.phase.xyz",
+  "api_base_url": "https://router.phase.xyz/v1",
+  "popular_models": [
+    "qwen3-coder-480b",
+    "gpt-oss-120b"
+  ],
+  "env_variable": "PHASE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://router.phase.xyz/models",
+  "models": [
+    "qwen3-coder-480b",
+    "gpt-oss-120b"
+  ]
+}

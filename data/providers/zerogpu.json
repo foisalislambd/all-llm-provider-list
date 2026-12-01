@@ -1,0 +1,27 @@
+{
+  "name": "ZeroGPU",
+  "slug": "zerogpu",
+  "category": "IaaS",
+  "website": "https://zerogpu.ai",
+  "api_base_url": "https://api.zerogpu.ai/v1",
+  "popular_models": [
+    "gpt-4.1-mini",
+    "qwen3-30b-a3b-fp8",
+    "llama-3.1-8b-instruct-fast",
+    "qwen3.6-35b-a3b"
+  ],
+  "env_variable": "ZEROGPU_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.zerogpu.ai/docs/model-catalog",
+  "models": [
+    "gpt-4.1-mini",
+    "qwen3-30b-a3b-fp8",
+    "llama-3.1-8b-instruct-fast",
+    "qwen3.6-35b-a3b",
+    "deepseek-v4.1-flash",
+    "gpt-oss-120b",
+    "gpt-5.4-nano",
+    "gpt-5.6-luna",
+    "glm-5.3-flash"
+  ]
+}

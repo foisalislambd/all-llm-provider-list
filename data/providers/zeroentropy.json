@@ -1,0 +1,16 @@
+{
+  "name": "ZeroEntropy",
+  "slug": "zeroentropy",
+  "category": "Embeddings",
+  "website": "https://www.zeroentropy.dev",
+  "api_base_url": "https://api.zeroentropy.dev/v1",
+  "popular_models": [
+    "zerank-2"
+  ],
+  "env_variable": "ZEROENTROPY_API_KEY",
+  "openai_compatible": false,
+  "notes": "Rerankers and retrieval API (POST /models/rerank); EU host eu-api.zeroentropy.dev. Docs: https://docs.zeroentropy.dev",
+  "models": [
+    "zerank-2"
+  ]
+}

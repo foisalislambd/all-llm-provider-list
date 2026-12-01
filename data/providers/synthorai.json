@@ -1,0 +1,30 @@
+{
+  "name": "Synthorai",
+  "slug": "synthorai",
+  "category": "Gateway",
+  "website": "https://synthorai.io",
+  "api_base_url": "https://synthorai.io/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "glm-5.3",
+    "gemini-3.1-pro-preview"
+  ],
+  "env_variable": "SYNTHORAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://synthorai.io/docs/",
+  "models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "glm-5.3",
+    "gemini-3.1-pro-preview",
+    "deepseek-v4.1-flash",
+    "gpt-6.1-sol",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "gpt-6-sol",
+    "kimi-k3",
+    "deepseek-v4-pro",
+    "claude-sonnet-5-5"
+  ]
+}

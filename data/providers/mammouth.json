@@ -1,0 +1,38 @@
+{
+  "name": "Mammouth AI",
+  "slug": "mammouth",
+  "aliases": [
+    "mammouth-ai"
+  ],
+  "category": "Aggregator",
+  "website": "https://mammouth.ai",
+  "api_base_url": "https://api.mammouth.ai/v1",
+  "popular_models": [
+    "mammouth-recommended",
+    "gpt-6-luna",
+    "claude-sonnet-5-5",
+    "glm-5.3"
+  ],
+  "env_variable": "MAMMOUTH_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU (France) multi-model subscription with an OpenAI-compatible API; public catalog at https://api.mammouth.ai/public/models. Docs: https://info.mammouth.ai/docs/api-quick-start/",
+  "models": [
+    "mammouth-recommended",
+    "gpt-6-luna",
+    "claude-sonnet-5-5",
+    "glm-5.3",
+    "claude-fable-5.2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-pro",
+    "gemini-4-hydrogen",
+    "glm-5.3-flash",
+    "gpt-6.2-sol",
+    "grok-4.7",
+    "kimi-k3.1-pro",
+    "mistral-large-4",
+    "qwen3.8-27b",
+    "text-embedding-3-small"
+  ]
+}

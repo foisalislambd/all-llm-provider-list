@@ -1,0 +1,10 @@
+{
+  "name": "GPUStack",
+  "slug": "gpustack",
+  "category": "Local",
+  "website": "https://gpustack.ai",
+  "api_base_url": "http://localhost/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Self-hosted GPU cluster manager serving models over an OpenAI-compatible API (key from the GPUStack UI). Docs: https://docs.gpustack.ai"
+}

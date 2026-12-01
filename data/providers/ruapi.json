@@ -1,0 +1,28 @@
+{
+  "name": "RuAPI",
+  "slug": "ruapi",
+  "category": "Gateway",
+  "website": "https://ruapi.ai",
+  "api_base_url": "https://www.ruapi.ai/v1",
+  "popular_models": [
+    "gpt-5.4-mini",
+    "gpt-6-luna",
+    "gpt-5.5",
+    "deepseek-flash"
+  ],
+  "env_variable": "RUAPI_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.ruapi.ai/pricing?lng=en",
+  "models": [
+    "gpt-5.4-mini",
+    "gpt-6-luna",
+    "gpt-5.5",
+    "deepseek-flash",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "gpt-5.6-terra",
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+  ]
+}

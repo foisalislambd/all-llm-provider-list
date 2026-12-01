@@ -1,0 +1,21 @@
+{
+  "name": "WaveSpeedAI",
+  "slug": "wavespeed",
+  "aliases": [
+    "wavespeed-ai"
+  ],
+  "category": "Image / Video",
+  "website": "https://wavespeed.ai",
+  "api_base_url": "https://api.wavespeed.ai/api/v3",
+  "popular_models": [
+    "wavespeed-ai/z-image/turbo",
+    "minimax/speech-2.6-hd"
+  ],
+  "env_variable": "WAVESPEED_API_KEY",
+  "openai_compatible": false,
+  "notes": "Fast image/video/audio generation; POST /api/v3/{model_id}. Docs: https://wavespeed.ai/docs/rest-api",
+  "models": [
+    "wavespeed-ai/z-image/turbo",
+    "minimax/speech-2.6-hd"
+  ]
+}

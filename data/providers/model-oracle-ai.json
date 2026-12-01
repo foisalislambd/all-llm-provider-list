@@ -1,0 +1,32 @@
+{
+  "name": "Model Oracle AI",
+  "slug": "model-oracle-ai",
+  "category": "Gateway",
+  "website": "https://modeloracle.com",
+  "api_base_url": "https://api.modeloracle.com/api/v1",
+  "popular_models": [
+    "gpt-5.4-mini",
+    "gpt-4.1-mini",
+    "gpt-5.5",
+    "gpt-4.1"
+  ],
+  "env_variable": "MODEL_ORACLE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://modeloracle.com/setup/",
+  "models": [
+    "gpt-5.4-mini",
+    "gpt-4.1-mini",
+    "gpt-5.5",
+    "gpt-4.1",
+    "claude-haiku-4.5",
+    "auto",
+    "gpt-5.4-nano",
+    "deepseek-v4-pro",
+    "claude-opus-4.8",
+    "glm-5.2",
+    "claude-fable-5",
+    "gpt-5",
+    "gpt-5.4",
+    "claude-sonnet-5"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Synthesia",
+  "slug": "synthesia",
+  "category": "Image / Video",
+  "website": "https://www.synthesia.io",
+  "api_base_url": "https://api.synthesia.io/v2",
+  "env_variable": "SYNTHESIA_API_KEY",
+  "openai_compatible": false,
+  "notes": "AI avatar video generation API. Docs: https://docs.synthesia.io"
+}

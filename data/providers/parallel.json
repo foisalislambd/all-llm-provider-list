@@ -1,0 +1,20 @@
+{
+  "name": "Parallel",
+  "slug": "parallel",
+  "aliases": [
+    "parallel-web",
+    "parallel-ai"
+  ],
+  "category": "Search",
+  "website": "https://parallel.ai",
+  "api_base_url": "https://api.parallel.ai",
+  "popular_models": [
+    "speed"
+  ],
+  "env_variable": "PARALLEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Web search, extract and deep-research Task APIs; Chat API is OpenAI-compatible (model speed). Docs: https://docs.parallel.ai",
+  "models": [
+    "speed"
+  ]
+}

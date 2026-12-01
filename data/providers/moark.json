@@ -1,0 +1,30 @@
+{
+  "name": "Moark",
+  "slug": "moark",
+  "category": "Sovereign / Cloud",
+  "website": "https://moark.com",
+  "api_base_url": "https://moark.com/v1",
+  "popular_models": [
+    "GLM-5.3",
+    "MiniMax-M2.7",
+    "DeepSeek-V4-Flash",
+    "deepseek-v4-flash-0731"
+  ],
+  "env_variable": "MOARK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Moark (formerly Gitee AI / 模力方舟), Chinese MaaS from OSChina. Regional cloud model-as-a-service endpoint. Docs: https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
+  "models": [
+    "GLM-5.3",
+    "MiniMax-M2.7",
+    "DeepSeek-V4-Flash",
+    "deepseek-v4-flash-0731",
+    "DeepSeek-V4-Pro",
+    "kimi-k3",
+    "Qwen3.6-Flash",
+    "Kimi-K2.6"
+  ],
+  "aliases": [
+    "gitee-ai",
+    "moark-ai"
+  ]
+}

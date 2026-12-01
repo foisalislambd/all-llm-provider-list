@@ -1,0 +1,23 @@
+{
+  "name": "Munito AI",
+  "slug": "munito",
+  "category": "Sovereign / Cloud",
+  "website": "https://munito.ai",
+  "api_base_url": "https://api.munito.ai/inference/v1",
+  "popular_models": [
+    "deepseek-ai/deepseek-v4-flash",
+    "deepseek-ai/deepseek-v4.1-flash-1017",
+    "zai-org/glm-5.3-flash",
+    "aleph-alpha/kolibri-1"
+  ],
+  "env_variable": "MUNITO_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU endpoint: https://api.eu.munito.ai/inference/v1. Regional cloud model-as-a-service endpoint. Docs: https://docs.munito.ai/models",
+  "models": [
+    "deepseek-ai/deepseek-v4-flash",
+    "deepseek-ai/deepseek-v4.1-flash-1017",
+    "zai-org/glm-5.3-flash",
+    "aleph-alpha/kolibri-1",
+    "qwen/qwen3.8-27b"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cheapllm.shop",
+  "slug": "cheapllm",
+  "category": "IaaS",
+  "website": "https://cheapllm.shop",
+  "api_base_url": "https://cheapllm.shop/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash-1017"
+  ],
+  "env_variable": "CHEAPLLM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://cheapllm.shop/docs",
+  "models": [
+    "deepseek-v4.1-flash-1017"
+  ]
+}

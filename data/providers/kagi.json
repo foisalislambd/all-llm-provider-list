@@ -1,0 +1,13 @@
+{
+  "name": "Kagi API",
+  "slug": "kagi",
+  "aliases": [
+    "kagi-search"
+  ],
+  "category": "Search",
+  "website": "https://kagi.com",
+  "api_base_url": "https://kagi.com/api/v0",
+  "env_variable": "KAGI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Kagi Search, FastGPT and Universal Summarizer APIs. Docs: https://help.kagi.com/kagi/api/search.html"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ModelsLab",
+  "slug": "modelslab",
+  "aliases": [
+    "stablediffusionapi"
+  ],
+  "category": "Image / Video",
+  "website": "https://modelslab.com",
+  "api_base_url": "https://modelslab.com/api/v6",
+  "env_variable": "MODELSLAB_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image, video, audio and LLM generation APIs (formerly Stable Diffusion API). Docs: https://docs.modelslab.com"
+}

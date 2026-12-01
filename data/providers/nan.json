@@ -1,0 +1,29 @@
+{
+  "name": "NaN",
+  "slug": "nan",
+  "category": "Gateway",
+  "website": "https://nan.builders",
+  "api_base_url": "https://api.nan.builders/v1",
+  "popular_models": [
+    "gemma4",
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "kimi-k3.1-pro"
+  ],
+  "env_variable": "NAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://nan.builders/docs/models",
+  "models": [
+    "gemma4",
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "kimi-k3.1-pro",
+    "glm5.3-flash",
+    "qwen3.8-flash",
+    "hy4",
+    "deepseek-v4-pro",
+    "glm5.3",
+    "qwen3.6",
+    "mimo-v2.6-flash"
+  ]
+}

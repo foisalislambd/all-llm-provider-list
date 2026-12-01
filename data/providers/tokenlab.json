@@ -1,0 +1,16 @@
+{
+  "name": "TokenLab",
+  "slug": "tokenlab",
+  "category": "Gateway",
+  "website": "https://tokenlab.sh",
+  "api_base_url": "https://api.tokenlab.sh/v1",
+  "popular_models": [
+    "grok-4.20-non-reasoning"
+  ],
+  "env_variable": "TOKENLAB_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://tokenlab.sh/docs",
+  "models": [
+    "grok-4.20-non-reasoning"
+  ]
+}

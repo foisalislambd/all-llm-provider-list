@@ -1,0 +1,13 @@
+{
+  "name": "D-ID",
+  "slug": "d-id",
+  "aliases": [
+    "did"
+  ],
+  "category": "Image / Video",
+  "website": "https://www.d-id.com",
+  "api_base_url": "https://api.d-id.com",
+  "env_variable": "DID_API_KEY",
+  "openai_compatible": false,
+  "notes": "Talking-head avatar video and real-time agents API. Docs: https://docs.d-id.com"
+}

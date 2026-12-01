@@ -1,0 +1,34 @@
+{
+  "name": "AbliteratedLLM",
+  "slug": "abliteratedllm",
+  "category": "Specialized",
+  "website": "https://abliteratedllm.dev",
+  "api_base_url": "https://api.abliteratedllm.dev/v1",
+  "popular_models": [
+    "qwen3.8-max",
+    "ember-1",
+    "glm-5.3",
+    "minimax-m3"
+  ],
+  "env_variable": "ABLITERATEDLLM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://abliteratedllm.dev/docs/models",
+  "models": [
+    "qwen3.8-max",
+    "ember-1",
+    "glm-5.3",
+    "minimax-m3",
+    "glm-5.3-fast",
+    "qwen3.8-2.4t-a95b",
+    "kimi-k3.1-pro",
+    "glm-5.3-cyber-abliterated",
+    "deepseek-v4.1-flash-1017-ultrafast",
+    "deepseek-v4.1-flash-original",
+    "deepseek-v4.1-flash-1017",
+    "glm-5.3-flash-abliterated",
+    "kimi-k3-fast",
+    "muse-spark-open",
+    "kimi-k3",
+    "glm-5.3-flash"
+  ]
+}

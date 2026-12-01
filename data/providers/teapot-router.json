@@ -1,0 +1,25 @@
+{
+  "name": "Teapot Router",
+  "slug": "teapot-router",
+  "category": "Gateway",
+  "website": "https://teapotrouter.com",
+  "api_base_url": "https://api.teapotrouter.com/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "gpt-6.1-sol"
+  ],
+  "env_variable": "TEAPOT_ROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://teapotrouter.com/docs",
+  "models": [
+    "claude-opus-5",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "gpt-6.1-sol",
+    "claude-opus-5-5",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5"
+  ]
+}

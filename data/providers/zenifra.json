@@ -1,0 +1,31 @@
+{
+  "name": "Zenifra",
+  "slug": "zenifra",
+  "category": "Gateway",
+  "website": "https://zenifra.com",
+  "api_base_url": "https://ai.zenifra.com/v1",
+  "popular_models": [
+    "zenifra/qwen3.7-plus",
+    "zenifra/glm-5.1",
+    "zenifra/qwen3.8-max",
+    "zenifra/kimi-k2.5"
+  ],
+  "env_variable": "ZENIFRA_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.zenifra.com",
+  "models": [
+    "zenifra/qwen3.7-plus",
+    "zenifra/glm-5.1",
+    "zenifra/qwen3.8-max",
+    "zenifra/kimi-k2.5",
+    "zenifra/qwen3.6-plus",
+    "zenifra/qwen3.7-max",
+    "zenifra/qwen3.6-flash",
+    "zenifra/deepseek-v4-flash-0731",
+    "zenifra/qwen3.8-flash",
+    "zenifra/kimi-k2.7-code",
+    "zenifra/kimi-k3",
+    "zenifra/deepseek-v4-pro",
+    "zenifra/glm-5.2"
+  ]
+}

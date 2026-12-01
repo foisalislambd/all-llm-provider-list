@@ -1,0 +1,22 @@
+{
+  "name": "LucidQuery",
+  "slug": "lucidquery",
+  "category": "Frontier",
+  "website": "https://lucidquery.com",
+  "api_base_url": "https://api.lucidquery.com/v1",
+  "popular_models": [
+    "lucidquery-agi-01-swift",
+    "lucidquery-agi-01-frontier",
+    "lucidnova-rf1-100b",
+    "lucidquery-nexus-coder"
+  ],
+  "env_variable": "LUCIDQUERY_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model API. Docs: https://lucidquery.com/docs",
+  "models": [
+    "lucidquery-agi-01-swift",
+    "lucidquery-agi-01-frontier",
+    "lucidnova-rf1-100b",
+    "lucidquery-nexus-coder"
+  ]
+}

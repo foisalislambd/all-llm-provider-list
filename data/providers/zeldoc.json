@@ -1,0 +1,16 @@
+{
+  "name": "Zeldoc",
+  "slug": "zeldoc",
+  "category": "Specialized",
+  "website": "https://zeldoc.ai",
+  "api_base_url": "https://api.zeldoc.ai/v1",
+  "popular_models": [
+    "zdev"
+  ],
+  "env_variable": "ZELDOC_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://docs.zeldoc.ai",
+  "models": [
+    "zdev"
+  ]
+}

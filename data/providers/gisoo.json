@@ -1,0 +1,34 @@
+{
+  "name": "Gisoo",
+  "slug": "gisoo",
+  "category": "Gateway",
+  "website": "https://gisoo.pro",
+  "api_base_url": "https://gisoo.pro/api/v1",
+  "popular_models": [
+    "gemini-3.5-flash-lite",
+    "gpt-4.1",
+    "gemini-3.8-flash",
+    "gpt-6-astra"
+  ],
+  "env_variable": "GISOO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://gisoo.pro/docs/models",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gpt-4.1",
+    "gemini-3.8-flash",
+    "gpt-6-astra",
+    "gemini-3.1-pro-preview",
+    "claude-fable-5-1",
+    "gemini-4-argon",
+    "gpt-5-mini",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "deepseek-v4-pro",
+    "gpt-5.6-terra",
+    "claude-sonnet-5-5",
+    "alibaba/glm-5.3"
+  ]
+}

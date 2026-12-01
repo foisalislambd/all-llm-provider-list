@@ -1,0 +1,21 @@
+{
+  "name": "StreamLake (Kuaishou Vanchin)",
+  "slug": "streamlake",
+  "aliases": [
+    "kwaikat",
+    "vanchin",
+    "wanqing"
+  ],
+  "category": "Frontier",
+  "website": "https://www.streamlake.ai",
+  "api_base_url": "https://vanchin.streamlake.ai/api/gateway/v1/endpoints",
+  "popular_models": [
+    "kat-coder-pro-v2.5"
+  ],
+  "env_variable": "STREAMLAKE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Kuaishou KwaiKAT models (KAT-Coder). Coding Plan endpoint: https://vanchin.streamlake.ai/api/gateway/coding/v1. Docs: https://www.streamlake.ai/document/DOC/mg6k6nlp8j6qxicx4c9",
+  "models": [
+    "kat-coder-pro-v2.5"
+  ]
+}

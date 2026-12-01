@@ -1,0 +1,22 @@
+{
+  "name": "sync.",
+  "slug": "sync-so",
+  "aliases": [
+    "sync-labs",
+    "synclabs"
+  ],
+  "category": "Image / Video",
+  "website": "https://sync.so",
+  "api_base_url": "https://api.sync.so/v2",
+  "popular_models": [
+    "lipsync-2-pro",
+    "lipsync-2"
+  ],
+  "env_variable": "SYNC_API_KEY",
+  "openai_compatible": false,
+  "notes": "Lip-sync video API (header x-api-key). Docs: https://sync.so/docs",
+  "models": [
+    "lipsync-2-pro",
+    "lipsync-2"
+  ]
+}

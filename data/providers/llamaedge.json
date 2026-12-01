@@ -1,0 +1,10 @@
+{
+  "name": "LlamaEdge",
+  "slug": "llamaedge",
+  "category": "Local",
+  "website": "https://llamaedge.com",
+  "api_base_url": "http://localhost:8080/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "WasmEdge-based portable LLM API server, OpenAI-compatible."
+}

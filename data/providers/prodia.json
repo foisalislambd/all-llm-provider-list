@@ -1,0 +1,20 @@
+{
+  "name": "Prodia",
+  "slug": "prodia",
+  "category": "Image / Video",
+  "website": "https://prodia.com",
+  "api_base_url": "https://inference.prodia.com/v2",
+  "popular_models": [
+    "inference.flux.dev.txt2img.v2",
+    "inference.flux.schnell.txt2img.v2",
+    "inference.flux.dev.img2img.v2"
+  ],
+  "env_variable": "PRODIA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Fast image generation job API (POST /job). Docs: https://docs.prodia.com",
+  "models": [
+    "inference.flux.dev.txt2img.v2",
+    "inference.flux.schnell.txt2img.v2",
+    "inference.flux.dev.img2img.v2"
+  ]
+}

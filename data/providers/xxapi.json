@@ -1,0 +1,34 @@
+{
+  "name": "xxapi",
+  "slug": "xxapi",
+  "category": "Gateway",
+  "website": "https://xxapi.ai",
+  "api_base_url": "https://xxapi.ai/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "claude-fable-5-1"
+  ],
+  "env_variable": "XXAPI_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.xxapi.ai/opencode",
+  "models": [
+    "claude-opus-5",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "claude-fable-5-1",
+    "claude-opus-4-7",
+    "gpt-6.1-sol",
+    "claude-opus-4-8",
+    "claude-opus-5-5",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "claude-haiku-4-5-20251001",
+    "gpt-5.6-luna",
+    "claude-fable-5",
+    "gpt-5.6-terra",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5"
+  ]
+}

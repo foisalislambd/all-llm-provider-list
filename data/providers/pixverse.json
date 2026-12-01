@@ -1,0 +1,16 @@
+{
+  "name": "PixVerse",
+  "slug": "pixverse",
+  "category": "Image / Video",
+  "website": "https://pixverse.ai",
+  "api_base_url": "https://app-api.pixverse.ai/openapi/v2",
+  "popular_models": [
+    "v5"
+  ],
+  "env_variable": "PIXVERSE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Video generation API (header API-KEY + Ai-trace-id). Docs: https://docs.platform.pixverse.ai",
+  "models": [
+    "v5"
+  ]
+}

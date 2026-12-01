@@ -1,0 +1,24 @@
+{
+  "name": "Infersia",
+  "slug": "infersia",
+  "category": "Gateway",
+  "website": "https://infersia.com",
+  "api_base_url": "https://api.infersia.com/v1",
+  "popular_models": [
+    "reflection/beam-1.0-501b-a23b",
+    "tencent/hy4-preview",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "minimax/minimax-m3.1-flash"
+  ],
+  "env_variable": "INFERSIA_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://infersia.com/models",
+  "models": [
+    "reflection/beam-1.0-501b-a23b",
+    "tencent/hy4-preview",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "minimax/minimax-m3.1-flash",
+    "xiaomi/mimo-v2.6-pro",
+    "xiaomi/mimo-v2.6-flash"
+  ]
+}

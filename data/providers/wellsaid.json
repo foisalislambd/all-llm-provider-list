@@ -1,0 +1,19 @@
+{
+  "name": "WellSaid Labs",
+  "slug": "wellsaid",
+  "aliases": [
+    "wellsaid-labs"
+  ],
+  "category": "Audio",
+  "website": "https://wellsaidlabs.com",
+  "api_base_url": "https://api.wellsaidlabs.com/v1",
+  "popular_models": [
+    "caruso"
+  ],
+  "env_variable": "WELLSAID_API_KEY",
+  "openai_compatible": false,
+  "notes": "Enterprise TTS (POST /tts/stream, header X-Api-Key). Docs: https://docs.wellsaidlabs.com",
+  "models": [
+    "caruso"
+  ]
+}

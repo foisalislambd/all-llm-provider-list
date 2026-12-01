@@ -1,0 +1,16 @@
+{
+  "name": "Pareto by Unbiased",
+  "slug": "unbiased",
+  "category": "Specialized",
+  "website": "https://unbiased.ai",
+  "api_base_url": "https://api.unbiased.ai/v1",
+  "popular_models": [
+    "pareto"
+  ],
+  "env_variable": "UNBIASED_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://unbiased.ai",
+  "models": [
+    "pareto"
+  ]
+}

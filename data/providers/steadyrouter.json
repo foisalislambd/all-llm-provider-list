@@ -1,0 +1,38 @@
+{
+  "name": "SteadyRouter",
+  "slug": "steadyrouter",
+  "category": "Gateway",
+  "website": "https://steadyrouter.com",
+  "api_base_url": "https://api.steadyrouter.com/v1",
+  "popular_models": [
+    "gpt-5.4-mini",
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "gemini-3.8-flash"
+  ],
+  "env_variable": "STEADYROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.steadyrouter.com/site/docs.html",
+  "models": [
+    "gpt-5.4-mini",
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "gemini-3.8-flash",
+    "grok-4.7",
+    "gpt-6-astra",
+    "claude-fable-5-1",
+    "gemini-4-argon",
+    "deepseek-v4.1-flash",
+    "gpt-6.1-sol",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "qwen3.8-flash",
+    "gpt-image-2-c",
+    "kimi-k3",
+    "glm-5.3-flash",
+    "MiniMax-M3",
+    "kimi-k2.6",
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+  ]
+}

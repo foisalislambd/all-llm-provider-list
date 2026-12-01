@@ -1,0 +1,35 @@
+{
+  "name": "The Grid AI",
+  "slug": "the-grid-ai",
+  "category": "Specialized",
+  "website": "https://thegrid.ai",
+  "api_base_url": "https://api.thegrid.ai/v1",
+  "popular_models": [
+    "agent-prime",
+    "agent-max",
+    "bytedance-pro-latest",
+    "text-prime"
+  ],
+  "env_variable": "THEGRID_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://thegrid.ai/docs",
+  "models": [
+    "agent-prime",
+    "agent-max",
+    "bytedance-pro-latest",
+    "text-prime",
+    "gemini-pro-latest",
+    "kimi-latest",
+    "deepseek-pro-latest",
+    "minimax-latest",
+    "code-prime",
+    "text-max",
+    "agent-standard",
+    "code-standard",
+    "glm-latest",
+    "code-max",
+    "gpt-sol-latest",
+    "claude-opus-latest",
+    "text-standard"
+  ]
+}

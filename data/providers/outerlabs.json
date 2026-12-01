@@ -1,0 +1,36 @@
+{
+  "name": "Outer Labs",
+  "slug": "outerlabs",
+  "category": "Gateway",
+  "website": "https://outerlabs.ai",
+  "api_base_url": "https://api.outerlabs.ai/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "claude-sonnet-4-6",
+    "claude-fable-5-2"
+  ],
+  "env_variable": "OUTERLABS_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://outerlabs.ai/docs",
+  "models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "claude-sonnet-4-6",
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "claude-fable-5-1",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-5.6-luna",
+    "claude-fable-5",
+    "gpt-5.6-terra",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5"
+  ]
+}

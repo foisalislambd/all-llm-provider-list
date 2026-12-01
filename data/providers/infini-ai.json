@@ -1,0 +1,20 @@
+{
+  "name": "Infini-AI GenStudio",
+  "slug": "infini-ai",
+  "aliases": [
+    "infinigence",
+    "genstudio"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://cloud.infini-ai.com",
+  "api_base_url": "https://cloud.infini-ai.com/maas/v1",
+  "popular_models": [
+    "kimi-k2.6"
+  ],
+  "env_variable": "INFINI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Infinigence (无问芯穹) GenStudio MaaS, China. List models at GET /maas/v1/models. Docs: https://docs.infini-ai.com/gen-studio/api/get-started/",
+  "models": [
+    "kimi-k2.6"
+  ]
+}

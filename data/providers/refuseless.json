@@ -1,0 +1,23 @@
+{
+  "name": "Refuseless",
+  "slug": "refuseless",
+  "category": "Specialized",
+  "website": "https://refuseless.com",
+  "api_base_url": "https://api.refuseless.com/v1",
+  "popular_models": [
+    "minimax-m3.1-flash",
+    "deepseek-v4.1-flash-fast",
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated"
+  ],
+  "env_variable": "REFUSELESS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://docs.refuseless.com/models",
+  "models": [
+    "minimax-m3.1-flash",
+    "deepseek-v4.1-flash-fast",
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated"
+  ]
+}

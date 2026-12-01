@@ -1,0 +1,10 @@
+{
+  "name": "SerpApi",
+  "slug": "serpapi",
+  "category": "Search",
+  "website": "https://serpapi.com",
+  "api_base_url": "https://serpapi.com",
+  "env_variable": "SERPAPI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Real-time Google/Bing/etc. SERP API (GET /search.json?engine=google). Docs: https://serpapi.com/search-api"
+}

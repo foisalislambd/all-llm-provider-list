@@ -1,0 +1,20 @@
+{
+  "name": "ASI:One",
+  "slug": "asi1",
+  "aliases": [
+    "asi-one",
+    "fetch-ai"
+  ],
+  "category": "Frontier",
+  "website": "https://asi1.ai",
+  "api_base_url": "https://api.asi1.ai/v1",
+  "popular_models": [
+    "asi1"
+  ],
+  "env_variable": "ASI_ONE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Agentic LLM from Fetch.ai / ASI Alliance. Docs: https://docs.asi1.ai/documentation/getting-started/quickstart",
+  "models": [
+    "asi1"
+  ]
+}

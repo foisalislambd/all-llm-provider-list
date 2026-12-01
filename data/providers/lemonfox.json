@@ -1,0 +1,18 @@
+{
+  "name": "Lemonfox.ai",
+  "slug": "lemonfox",
+  "category": "Audio",
+  "website": "https://www.lemonfox.ai",
+  "api_base_url": "https://api.lemonfox.ai/v1",
+  "popular_models": [
+    "deepseek-v4-flash",
+    "mimo-v2.5-pro"
+  ],
+  "env_variable": "LEMONFOX_API_KEY",
+  "openai_compatible": true,
+  "notes": "Cheap OpenAI-compatible Whisper STT, TTS and open LLM chat. Docs: https://www.lemonfox.ai/apis/chat",
+  "models": [
+    "deepseek-v4-flash",
+    "mimo-v2.5-pro"
+  ]
+}

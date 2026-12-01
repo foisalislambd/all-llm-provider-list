@@ -1,0 +1,18 @@
+{
+  "name": "HUMAIN",
+  "slug": "humain",
+  "category": "Frontier",
+  "website": "https://www.humain.com",
+  "api_base_url": "https://api.node.humainaic.com/v1",
+  "popular_models": [
+    "humain-m3-preview",
+    "humain-m3-research-preview"
+  ],
+  "env_variable": "HUMAIN_API_KEY",
+  "openai_compatible": true,
+  "notes": "HUMAIN (Saudi Arabia) first-party models. First-party model API. Docs: https://platform.node.humain.com",
+  "models": [
+    "humain-m3-preview",
+    "humain-m3-research-preview"
+  ]
+}

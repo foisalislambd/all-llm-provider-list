@@ -1,0 +1,13 @@
+{
+  "name": "exo",
+  "slug": "exo",
+  "aliases": [
+    "exo-labs"
+  ],
+  "category": "Local",
+  "website": "https://github.com/exo-explore/exo",
+  "api_base_url": "http://localhost:52415/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Run models across a cluster of home devices; ChatGPT-compatible API on port 52415."
+}

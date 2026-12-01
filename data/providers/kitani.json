@@ -1,0 +1,27 @@
+{
+  "name": "Kitani",
+  "slug": "kitani",
+  "category": "IaaS",
+  "website": "https://kitani.ai",
+  "api_base_url": "https://api.kitani.ai/v1",
+  "popular_models": [
+    "meta-llama/llama-3.1-8b-instruct",
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017-thinking",
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "env_variable": "KITANI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://kitani.ai/docs",
+  "models": [
+    "meta-llama/llama-3.1-8b-instruct",
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v4.1-flash-1017-thinking",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "z-ai/glm-5.3",
+    "z-ai/glm-5.3-flash",
+    "mistralai/mistral-nemo-instruct-2407",
+    "mistralai/ministral-8b-2512",
+    "google/gemma-4-12b-it"
+  ]
+}

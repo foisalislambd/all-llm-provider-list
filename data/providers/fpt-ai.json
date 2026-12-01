@@ -1,0 +1,40 @@
+{
+  "name": "FPT AI Marketplace",
+  "slug": "fpt-ai",
+  "aliases": [
+    "fpt-cloud",
+    "fpt-ai-factory"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://marketplace.fptcloud.com",
+  "api_base_url": "https://mkp-api.fptcloud.com/v1",
+  "popular_models": [
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4.1-Flash",
+    "Qwen3.6-27B",
+    "FPT.AI-VITs"
+  ],
+  "env_variable": "FPT_API_KEY",
+  "openai_compatible": true,
+  "notes": "FPT Smart Cloud (Vietnam) AI marketplace; LLMs plus Vietnamese TTS/ASR.",
+  "models": [
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4.1-Flash",
+    "Qwen3.6-27B",
+    "FPT.AI-VITs",
+    "FPT.TTS-pro",
+    "FPT.TTS-ultra",
+    "GLM-5.2",
+    "GLM-5.3-Flash",
+    "Quyet-1.0-Large",
+    "Qwen2.5-VL-7B-Instruct",
+    "Qwen3.8-27B",
+    "Saola-Small-32B",
+    "Vietnamese_Embedding",
+    "bge-reranker-v2-m3",
+    "gemma-4-26B-A4B-it",
+    "gemma-4-31B-it",
+    "gpt-oss-120b",
+    "multilingual-e5-large"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "T-Systems AI Foundation Services",
+  "slug": "t-systems",
+  "aliases": [
+    "telekom-llmhub",
+    "aifs",
+    "llmhub"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://docs.llmhub.t-systems.net",
+  "api_base_url": "https://llm-server.llmhub.t-systems.net/v2",
+  "popular_models": [
+    "GLM-5.3",
+    "DeepSeek-V4.1-Flash",
+    "GLM-5.3-Flash",
+    "gpt-oss-120b"
+  ],
+  "env_variable": "T_SYSTEMS_LLMHUB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Deutsche Telekom sovereign LLM hub; open models hosted on T Cloud in Germany. Docs: https://docs.llmhub.t-systems.net/reference/api-endpoints/",
+  "models": [
+    "GLM-5.3",
+    "DeepSeek-V4.1-Flash",
+    "GLM-5.3-Flash",
+    "gpt-oss-120b",
+    "Qwen3.8-27B-FP8"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Vancine",
+  "slug": "vancine",
+  "category": "Gateway",
+  "website": "https://vancine.com",
+  "api_base_url": "https://vancine.com/v1",
+  "popular_models": [
+    "qwen3.8-max",
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "qwen3.8-flash"
+  ],
+  "env_variable": "VANCINE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://vancine.com/docs",
+  "models": [
+    "qwen3.8-max",
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "qwen3.8-flash",
+    "kimi-k3",
+    "hy4-preview",
+    "glm-5.3-flash",
+    "MiniMax-M3"
+  ]
+}

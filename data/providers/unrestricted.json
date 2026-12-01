@@ -1,0 +1,20 @@
+{
+  "name": "Unrestricted",
+  "slug": "unrestricted",
+  "category": "Specialized",
+  "website": "https://unrestricted.sh",
+  "api_base_url": "https://api.unrestricted.sh/v1",
+  "popular_models": [
+    "qwen3.8-27b-uncensored",
+    "deepseek-v4.1-flash-uncensored",
+    "glm-5.3-flash-uncensored"
+  ],
+  "env_variable": "UNRESTRICTED_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored models. Specialized model API. Docs: https://unrestricted.sh/reference",
+  "models": [
+    "qwen3.8-27b-uncensored",
+    "deepseek-v4.1-flash-uncensored",
+    "glm-5.3-flash-uncensored"
+  ]
+}

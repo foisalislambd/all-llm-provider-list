@@ -1,0 +1,26 @@
+{
+  "name": "Diffbot LLM",
+  "slug": "diffbot",
+  "category": "Specialized",
+  "website": "https://www.diffbot.com",
+  "api_base_url": "https://llm.diffbot.com/rag/v1",
+  "popular_models": [
+    "gpt-3.5",
+    "gpt-4",
+    "diffbot-tiny",
+    "diffbot-small"
+  ],
+  "env_variable": "DIFFBOT_API_TOKEN",
+  "openai_compatible": true,
+  "notes": "Knowledge-graph and web-grounded LLM with citations, OpenAI-compatible. Docs: https://docs.diffbot.com/reference/diffbot-llm",
+  "models": [
+    "gpt-3.5",
+    "gpt-4",
+    "diffbot-tiny",
+    "diffbot-small",
+    "diffbot-small-xl",
+    "diffbot-coder",
+    "diffbot-search-agent",
+    "diffbot-search-agent-q"
+  ]
+}

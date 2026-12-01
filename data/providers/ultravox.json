@@ -1,0 +1,20 @@
+{
+  "name": "Ultravox",
+  "slug": "ultravox",
+  "category": "Audio",
+  "website": "https://www.ultravox.ai",
+  "api_base_url": "https://api.ultravox.ai/api",
+  "popular_models": [
+    "fixie-ai/ultravox",
+    "ultravox-v0.7",
+    "ultravox-v0.6"
+  ],
+  "env_variable": "ULTRAVOX_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-native voice AI (calls API, header X-API-Key). Docs: https://docs.ultravox.ai",
+  "models": [
+    "fixie-ai/ultravox",
+    "ultravox-v0.7",
+    "ultravox-v0.6"
+  ]
+}

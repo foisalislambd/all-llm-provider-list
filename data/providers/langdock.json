@@ -1,0 +1,16 @@
+{
+  "name": "Langdock",
+  "slug": "langdock",
+  "category": "Sovereign / Cloud",
+  "website": "https://langdock.com",
+  "api_base_url": "https://api.langdock.com/openai/eu/v1",
+  "popular_models": [
+    "gpt-5-mini"
+  ],
+  "env_variable": "LANGDOCK_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU workspace platform with OpenAI/Anthropic/Google/Mistral-compatible completion APIs; regions eu, us, global, ch (swap the path segment). Models depend on the workspace (GET /models). Docs: https://docs.langdock.com/en/developer/completion-api/openai",
+  "models": [
+    "gpt-5-mini"
+  ]
+}

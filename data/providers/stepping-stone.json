@@ -1,0 +1,33 @@
+{
+  "name": "stepping stone AG",
+  "slug": "stepping-stone",
+  "category": "Sovereign / Cloud",
+  "website": "https://stepping-stone.ch",
+  "api_base_url": "https://llm.stoney-cloud.com/v1",
+  "popular_models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "NVIDIA/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "zai-org/GLM-5.3-Flash"
+  ],
+  "env_variable": "STONEY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Swiss hosting provider (stoney cloud) LLM API. Regional cloud model-as-a-service endpoint. Docs: https://www.stepping-stone.ch/en/products/artificial-intelligence",
+  "models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "NVIDIA/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M2.5",
+    "lightonai/LightOnOCR-2-1B",
+    "apertus-ai/Apertus-v1.5-8B",
+    "opendatalab/MinerU2.5-2509-1.2B",
+    "google/gemma-4-31B-it",
+    "BAAI/bge-reranker-v2-m3",
+    "BAAI/bge-m3",
+    "Qwen/Qwen3.5-35B-A3B-FP8",
+    "Qwen/Qwen3.8-27B",
+    "Qwen/Qwen3-Coder-Next",
+    "allenai/olmOCR-2-7B"
+  ]
+}

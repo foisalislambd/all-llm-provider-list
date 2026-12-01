@@ -1,0 +1,18 @@
+{
+  "name": "Contextual AI",
+  "slug": "contextual-ai",
+  "category": "Specialized",
+  "website": "https://contextual.ai",
+  "api_base_url": "https://api.contextual.ai/v1",
+  "popular_models": [
+    "ctxl-rerank-v1-instruct",
+    "v1"
+  ],
+  "env_variable": "CONTEXTUAL_API_KEY",
+  "openai_compatible": false,
+  "notes": "Enterprise RAG platform; component APIs for rerank, grounded generation (GLM), parse. Docs: https://docs.contextual.ai",
+  "models": [
+    "ctxl-rerank-v1-instruct",
+    "v1"
+  ]
+}

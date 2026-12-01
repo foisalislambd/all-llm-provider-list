@@ -1,0 +1,10 @@
+{
+  "name": "FastChat",
+  "slug": "fastchat",
+  "category": "Local",
+  "website": "https://github.com/lm-sys/FastChat",
+  "api_base_url": "http://localhost:8000/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "LMSYS FastChat OpenAI-compatible API server (fastchat.serve.openai_api_server)."
+}

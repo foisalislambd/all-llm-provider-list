@@ -1,0 +1,16 @@
+{
+  "name": "LMNT",
+  "slug": "lmnt",
+  "category": "Audio",
+  "website": "https://lmnt.com",
+  "api_base_url": "https://api.lmnt.com/v1",
+  "popular_models": [
+    "blizzard"
+  ],
+  "env_variable": "LMNT_API_KEY",
+  "openai_compatible": false,
+  "notes": "Low-latency TTS and voice cloning. Docs: https://docs.lmnt.com",
+  "models": [
+    "blizzard"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "abliteration.ai",
+  "slug": "abliteration-ai",
+  "category": "Specialized",
+  "website": "https://abliteration.ai",
+  "api_base_url": "https://api.abliteration.ai/v1",
+  "popular_models": [
+    "abliterated-model",
+    "abliterated-model-large-v2",
+    "abliterated-model-large-flash",
+    "abliterated-model-large"
+  ],
+  "env_variable": "ABLIT_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://docs.abliteration.ai/models",
+  "models": [
+    "abliterated-model",
+    "abliterated-model-large-v2",
+    "abliterated-model-large-flash",
+    "abliterated-model-large"
+  ]
+}

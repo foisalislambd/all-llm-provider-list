@@ -1,0 +1,16 @@
+{
+  "name": "Moondream Cloud",
+  "slug": "moondream",
+  "category": "Specialized",
+  "website": "https://moondream.ai",
+  "api_base_url": "https://api.moondream.ai/v1",
+  "popular_models": [
+    "moondream3.1-9B-A2B"
+  ],
+  "env_variable": "MOONDREAM_API_KEY",
+  "openai_compatible": false,
+  "notes": "Small vision-language model API: /query, /caption, /detect, /point (header X-Moondream-Auth). Docs: https://docs.moondream.ai",
+  "models": [
+    "moondream3.1-9B-A2B"
+  ]
+}

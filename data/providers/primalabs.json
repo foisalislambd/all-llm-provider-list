@@ -1,0 +1,24 @@
+{
+  "name": "PrimaLabs",
+  "slug": "primalabs",
+  "category": "IaaS",
+  "website": "https://primalabs.ai",
+  "api_base_url": "https://api.primalabs.ai/v1",
+  "popular_models": [
+    "primalabs-ai/DeepSeek-V4.1-Flash-1017",
+    "primalabs-ai/Nemotron-3.5-Super-VL-NVFP4",
+    "primalabs-ai/Kimi-K3.1-Pro",
+    "primalabs-ai/GLM-5.3-Flash"
+  ],
+  "env_variable": "PRIMALABS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.primalabs.ai/inference/models",
+  "models": [
+    "primalabs-ai/DeepSeek-V4.1-Flash-1017",
+    "primalabs-ai/Nemotron-3.5-Super-VL-NVFP4",
+    "primalabs-ai/Kimi-K3.1-Pro",
+    "primalabs-ai/GLM-5.3-Flash",
+    "primalabs-ai/Nemotron-3.5-Lightning-NVFP4",
+    "primalabs-ai/MiMo-V2.6-Pro"
+  ]
+}

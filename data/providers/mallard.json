@@ -1,0 +1,16 @@
+{
+  "name": "Mallard AI",
+  "slug": "mallard",
+  "category": "IaaS",
+  "website": "https://mallardai.co.uk",
+  "api_base_url": "https://api.mallardai.co.uk/v1",
+  "popular_models": [
+    "qwen/qwen3.6-35b-a3b"
+  ],
+  "env_variable": "MALLARD_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://mallardai.co.uk/docs/",
+  "models": [
+    "qwen/qwen3.6-35b-a3b"
+  ]
+}

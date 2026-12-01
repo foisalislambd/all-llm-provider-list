@@ -1,0 +1,38 @@
+{
+  "name": "Boundless",
+  "slug": "boundless",
+  "category": "Gateway",
+  "website": "https://inference.boundless.network",
+  "api_base_url": "https://api.inference.boundless.network/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "deepseek-v4-pro-0813",
+    "glm-5.3"
+  ],
+  "env_variable": "BOUNDLESS_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://inference.boundless.network/models",
+  "models": [
+    "claude-opus-5",
+    "gpt-6-luna",
+    "deepseek-v4-pro-0813",
+    "glm-5.3",
+    "minimax-m3",
+    "claude-opus-5.5",
+    "deepseek-v4.1-flash",
+    "claude-fable-5.1",
+    "mimo-v2.6-pro",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "qwen3.8-flash",
+    "gpt-5.6-luna",
+    "kimi-k3",
+    "glm-5.2",
+    "qwen3.6",
+    "nemotron3-super",
+    "dsv4",
+    "glm-5.3-flash",
+    "mimo-v2.6-flash"
+  ]
+}

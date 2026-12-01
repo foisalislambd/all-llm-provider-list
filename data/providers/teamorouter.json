@@ -1,0 +1,28 @@
+{
+  "name": "TeamoRouter",
+  "slug": "teamorouter",
+  "category": "Gateway",
+  "website": "https://teamorouter.com",
+  "api_base_url": "https://api.teamorouter.com/v1",
+  "popular_models": [
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "glm-5.3",
+    "kimi-k3.1-pro"
+  ],
+  "env_variable": "TEAMOROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://teamorouter.com/docs/api-integration",
+  "models": [
+    "qwen3.8-max",
+    "deepseek-v4-flash",
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "gpt-6-astra",
+    "gpt-6.1-sol",
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "deepseek-flash-1017",
+    "claude-sonnet-5-5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "klokintegration.se",
+  "slug": "klokintegration",
+  "category": "Specialized",
+  "website": "https://klokintegration.se",
+  "api_base_url": "https://api-gw.klok.ipaas.se/proxy/kloker-key/v1",
+  "popular_models": [
+    "Kloker-Integration-Developer",
+    "Kloker-Integration-Architect",
+    "Kloker"
+  ],
+  "env_variable": "KLOKINTEGRATION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://klokintegration.se/docs/ai-api",
+  "models": [
+    "Kloker-Integration-Developer",
+    "Kloker-Integration-Architect",
+    "Kloker"
+  ]
+}

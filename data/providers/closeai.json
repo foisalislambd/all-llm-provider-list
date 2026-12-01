@@ -1,0 +1,16 @@
+{
+  "name": "CloseAI",
+  "slug": "closeai",
+  "category": "Aggregator",
+  "website": "https://www.closeai-asia.com",
+  "api_base_url": "https://api.openai-proxy.org/v1",
+  "popular_models": [
+    "gpt-4o"
+  ],
+  "env_variable": "CLOSEAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Asia-focused enterprise relay for OpenAI/Anthropic/Google models. Docs: https://doc.closeai-asia.com",
+  "models": [
+    "gpt-4o"
+  ]
+}

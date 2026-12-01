@@ -1,0 +1,10 @@
+{
+  "name": "Valyu",
+  "slug": "valyu",
+  "category": "Search",
+  "website": "https://www.valyu.ai",
+  "api_base_url": "https://api.valyu.ai/v1",
+  "env_variable": "VALYU_API_KEY",
+  "openai_compatible": false,
+  "notes": "Search API over web plus proprietary/academic/financial sources (POST /search, header x-api-key). Docs: https://docs.valyu.ai"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundry Local",
+  "slug": "foundry-local",
+  "category": "Local",
+  "website": "https://foundrylocal.ai",
+  "api_base_url": "http://localhost:5273/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Microsoft on-device model runtime with OpenAI-compatible API; port is assigned dynamically (`foundry service status`). Docs: https://learn.microsoft.com/azure/ai-foundry/foundry-local/"
+}

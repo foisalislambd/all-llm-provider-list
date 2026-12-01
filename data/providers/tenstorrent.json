@@ -1,0 +1,22 @@
+{
+  "name": "Tenstorrent",
+  "slug": "tenstorrent",
+  "category": "IaaS",
+  "website": "https://console.tenstorrent.com",
+  "api_base_url": "https://console.tenstorrent.com/v1",
+  "popular_models": [
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M3.1-Flash",
+    "Qwen/Qwen3.8-27B"
+  ],
+  "env_variable": "TENSTORRENT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Tenstorrent cloud inference on Tenstorrent hardware. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://console.tenstorrent.com",
+  "models": [
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M3.1-Flash",
+    "Qwen/Qwen3.8-27B"
+  ]
+}

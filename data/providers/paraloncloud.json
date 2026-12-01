@@ -1,0 +1,16 @@
+{
+  "name": "ParalonCloud",
+  "slug": "paraloncloud",
+  "category": "IaaS",
+  "website": "https://paraloncloud.com",
+  "api_base_url": "https://paraloncloud.com/v1",
+  "popular_models": [
+    "qwen3.8-27b"
+  ],
+  "env_variable": "PARALONCLOUD_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://paraloncloud.com/docs/inference-api",
+  "models": [
+    "qwen3.8-27b"
+  ]
+}

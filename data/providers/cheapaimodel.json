@@ -1,0 +1,23 @@
+{
+  "name": "cheapaimodel",
+  "slug": "cheapaimodel",
+  "category": "Gateway",
+  "website": "https://cheapaimodel.ai",
+  "api_base_url": "https://api.cheapaimodel.ai/v1",
+  "popular_models": [
+    "glm-5.3",
+    "deepseek-v4-1-flash",
+    "grok-4.7",
+    "kimi-k3"
+  ],
+  "env_variable": "CHEAPAIMODEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://cheapaimodel.ai/docs",
+  "models": [
+    "glm-5.3",
+    "deepseek-v4-1-flash",
+    "grok-4.7",
+    "kimi-k3",
+    "glm-5.3-flash"
+  ]
+}

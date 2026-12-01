@@ -1,0 +1,37 @@
+{
+  "name": "CheapestToken",
+  "slug": "cheapest-token",
+  "category": "Gateway",
+  "website": "https://cheapest-token.com",
+  "api_base_url": "https://api.cheapest-token.com/v1",
+  "popular_models": [
+    "gpt-6-luna",
+    "qwen3.8-max",
+    "gpt-5.5",
+    "deepseek-v4-pro-0813"
+  ],
+  "env_variable": "CHEAPEST_TOKEN_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://cheapest-token.com/docs/opencode",
+  "models": [
+    "gpt-6-luna",
+    "qwen3.8-max",
+    "gpt-5.5",
+    "deepseek-v4-pro-0813",
+    "glm-5.3",
+    "grok-4.7",
+    "gpt-6-astra",
+    "minimax-m3.1-flash",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "grok-4.6",
+    "deepseek-v4.1-flash-1017",
+    "nemotron-3.5-super-vl",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-5.6-luna",
+    "kimi-k3",
+    "glm-5.3-flash",
+    "gpt-5.6-terra"
+  ]
+}

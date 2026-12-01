@@ -1,0 +1,25 @@
+{
+  "name": "GraphN",
+  "slug": "graphn",
+  "category": "IaaS",
+  "website": "https://graphn.ai",
+  "api_base_url": "https://model.graphn.ai/v1",
+  "popular_models": [
+    "qwen3.8-27b",
+    "glm-5.3",
+    "qwen3-80b",
+    "deepseek-v4.1-flash"
+  ],
+  "env_variable": "GRAPHN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://graphn.ai/docs/getting-started",
+  "models": [
+    "qwen3.8-27b",
+    "glm-5.3",
+    "qwen3-80b",
+    "deepseek-v4.1-flash",
+    "gemma-4-e4b",
+    "qwen3-vl",
+    "gpt-oss-120b"
+  ]
+}

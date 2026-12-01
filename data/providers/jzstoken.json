@@ -1,0 +1,40 @@
+{
+  "name": "JZSTOKEN",
+  "slug": "jzstoken",
+  "category": "Gateway",
+  "website": "https://jzstoken.com",
+  "api_base_url": "https://jzstoken.com/api/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "claude-sonnet-5.5",
+    "qwen3.8-max",
+    "gpt-5.5"
+  ],
+  "env_variable": "JZSTOKEN_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://jzstoken.com",
+  "models": [
+    "claude-opus-5",
+    "claude-sonnet-5.5",
+    "qwen3.8-max",
+    "gpt-5.5",
+    "deepseek-v4-flash",
+    "glm-5.3",
+    "claude-opus-5.5",
+    "kimi-k3.1-pro",
+    "grok-4.7",
+    "gpt-6-astra",
+    "claude-opus-4-7",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "claude-opus-4-8",
+    "deepseek-v4.1-flash-1017",
+    "gpt-5.6-sol",
+    "claude-haiku-4-5-20251001",
+    "kimi-k3",
+    "deepseek-v4-pro",
+    "kimi-k2.6",
+    "gpt-5.6-terra",
+    "claude-sonnet-5"
+  ]
+}

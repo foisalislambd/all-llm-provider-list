@@ -1,0 +1,20 @@
+{
+  "name": "Respan (Keywords AI)",
+  "slug": "respan",
+  "aliases": [
+    "keywordsai",
+    "keywords-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://www.respan.ai",
+  "api_base_url": "https://gateway.respan.ai/v1",
+  "popular_models": [
+    "gpt-5.5"
+  ],
+  "env_variable": "RESPAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Keywords AI rebranded as Respan (2026). LLM gateway with tracing/evals; also Anthropic and Google formats. Legacy base: https://api.respan.ai/api. Docs: https://www.respan.ai/docs/ai-gateway/quickstart",
+  "models": [
+    "gpt-5.5"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "engy",
+  "slug": "engy",
+  "category": "Gateway",
+  "website": "https://engy.ai",
+  "api_base_url": "https://api.engy.ai/v1",
+  "popular_models": [
+    "qwen3.8-27b",
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "qwen3.6-35b-a3b"
+  ],
+  "env_variable": "ENGY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://engy.ai/pricing",
+  "models": [
+    "qwen3.8-27b",
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "qwen3.6-35b-a3b",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash-1017",
+    "kimi-k3",
+    "glm-5.2",
+    "glm-5.3-flash"
+  ]
+}

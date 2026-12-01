@@ -1,0 +1,18 @@
+{
+  "name": "AI Power Grid",
+  "slug": "aipg",
+  "category": "IaaS",
+  "website": "https://aipowergrid.io",
+  "api_base_url": "https://api.aipowergrid.io/v1",
+  "popular_models": [
+    "qwen38-flash-next-nvfp4",
+    "gpt-oss-120b"
+  ],
+  "env_variable": "AIPG_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://aipowergrid.io/docs/integrations",
+  "models": [
+    "qwen38-flash-next-nvfp4",
+    "gpt-oss-120b"
+  ]
+}
