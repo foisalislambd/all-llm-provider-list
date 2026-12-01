@@ -687,9 +687,10 @@ Env var names are in the tables above and in `python llm_lookup.py <slug>`.
 
 PRs welcome for new endpoints or corrected model IDs. See [docs/contributing.md](docs/contributing.md).
 
+Add a provider by creating `data/providers/<slug>.json`. Do not edit this README, `data/providers.json`, or `data/static_models.json` — they are generated after merge. Do not include an `id`; slugs are the identifier.
+
 ```bash
 python llm_lookup.py <slug> --models
-python scripts/sync_models.py
 ```
 
 ## License

@@ -6764,6 +6764,7 @@
     "notes": "Paste a Cursor user API key (crsr_...) from cursor.com/dashboard/api.; no IDE or cursor-agent install is needed. Usage bills to the Cursor plan that owns the key.; Same agent protocol and model catalog as the Cursor IDE provider."
   },
   {
+    "id": 395,
     "name": "OmniRoute",
     "slug": "omniroute",
     "aliases": [
@@ -6781,10 +6782,10 @@
     ],
     "env_variable": "OMNIROUTE_API_KEY",
     "openai_compatible": true,
-    "notes": "Open-source MIT AI gateway (352 providers, 1200+ models). Self-hosted OpenAI-compatible endpoint; quota-aware auto-fallback.",
-    "id": 395
+    "notes": "Open-source MIT AI gateway (352 providers, 1200+ models). Self-hosted OpenAI-compatible endpoint; quota-aware auto-fallback."
   },
   {
+    "id": 396,
     "name": "Bifrost",
     "slug": "bifrost",
     "aliases": [
@@ -6796,10 +6797,10 @@
     "popular_models": [],
     "env_variable": null,
     "openai_compatible": true,
-    "notes": "Open-source Go gateway; adaptive load balancing, guardrails, virtual keys.",
-    "id": 396
+    "notes": "Open-source Go gateway; adaptive load balancing, guardrails, virtual keys."
   },
   {
+    "id": 397,
     "name": "Dasha Compute",
     "slug": "dasha-compute",
     "aliases": [
@@ -6816,10 +6817,10 @@
     ],
     "env_variable": null,
     "openai_compatible": false,
-    "notes": "OpenAI-compatible API on a network of Apple-silicon Macs; providers paid per job in USDC.",
-    "id": 397
+    "notes": "OpenAI-compatible API on a network of Apple-silicon Macs; providers paid per job in USDC."
   },
   {
+    "id": 398,
     "name": "Jev API Pro",
     "slug": "jev-api-pro",
     "aliases": [
@@ -6834,8 +6835,7 @@
     ],
     "env_variable": "JEV_API_PRO_API_KEY",
     "openai_compatible": false,
-    "notes": "Independent REST API for TypeSafe's Jev decision model (via OpenRouter); POST /decisions returns a typed label, confidence, and needsReview flag. Custom API format; keys need a paid access period.",
-    "id": 398
+    "notes": "Independent REST API for TypeSafe's Jev decision model (via OpenRouter); POST /decisions returns a typed label, confidence, and needsReview flag. Custom API format; keys need a paid access period."
   },
   {
     "id": 399,
