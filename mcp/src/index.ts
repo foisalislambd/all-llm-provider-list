@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { webcrypto } from "node:crypto";
 import { createServer as createHttpServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
@@ -6,6 +7,11 @@ import { CatalogStore, type LoaderOptions } from "./data.js";
 import { createServer } from "./server.js";
 import { clientConfig, CLIENTS } from "./clients.js";
 import { VERSION } from "./version.js";
+
+// Node 18 has no global `crypto`; the SDK's HTTP transport expects Web Crypto.
+if (!(globalThis as { crypto?: unknown }).crypto) {
+  Object.defineProperty(globalThis, "crypto", { value: webcrypto, configurable: true });
+}
 
 const HELP = `all-llm-provider-list-mcp v${VERSION}
 MCP server for 700+ LLM / AI API providers (github.com/foisalislambd/all-llm-provider-list)
