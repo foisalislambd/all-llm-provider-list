@@ -1,0 +1,43 @@
+{
+  "name": "Cloudflare AI Playground",
+  "slug": "cloudflare-playground",
+  "aliases": [
+    "cfp"
+  ],
+  "category": "No-auth",
+  "website": "https://playground.ai.cloudflare.com",
+  "api_base_url": "https://playground.ai.cloudflare.com",
+  "popular_models": [
+    "zai-org/glm-5.2",
+    "moonshotai/kimi-k2.7-code",
+    "moonshotai/kimi-k2.6",
+    "deepseek-ai/deepseek-v4-pro-0813",
+    "deepseek-ai/deepseek-v4-flash-0731",
+    "zai-org/glm-4.7-flash"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free — Cloudflare's AI Playground: GLM 5.2, Kimi K2.7 Code, DeepSeek V4 Pro, gpt-oss-120B and 16 more. No account, no API key.; No credentials required — anonymous browser sessions over a reverse-engineered cf_agent WebSocket protocol (Playwright transport).; Cloudflare AI Playground uses a reverse-engineered anonymous WebSocket protocol (no official API). Requires Playwright with a Chromium browser on first reque…",
+  "models": [
+    "zai-org/glm-5.2",
+    "moonshotai/kimi-k2.7-code",
+    "moonshotai/kimi-k2.6",
+    "deepseek-ai/deepseek-v4-pro-0813",
+    "deepseek-ai/deepseek-v4-flash-0731",
+    "zai-org/glm-4.7-flash",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "meta-llama/llama-3.3-70b-instruct-fp8-fast",
+    "meta/llama-3.1-8b-instruct-fp8",
+    "meta/llama-4-scout-17b-16e-instruct",
+    "nvidia/nemotron-3-120b-a12b",
+    "qwen/qwen2.5-coder-32b-instruct",
+    "qwen/qwen3-30b-a3b-fp8",
+    "qwen/qwq-32b",
+    "deepseek-ai/deepseek-r1-distill-qwen-32b",
+    "google/gemma-4-26b-a4b-it",
+    "mistralai/mistral-small-3.1-24b-instruct",
+    "ibm-granite/granite-4.0-h-micro",
+    "aisingapore/gemma-sea-lion-v4-27b-it"
+  ]
+}

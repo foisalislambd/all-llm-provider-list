@@ -1,0 +1,30 @@
+{
+  "name": "Ollama",
+  "slug": "ollama",
+  "aliases": [
+    "ollama-local"
+  ],
+  "category": "Local",
+  "website": "https://ollama.com",
+  "api_base_url": "http://localhost:11434/v1",
+  "popular_models": [
+    "llama3.3",
+    "qwen2.5",
+    "gemma"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Easiest local setup; 50+ models",
+  "models": [
+    "llama3.3",
+    "llama3.2",
+    "llama3.1",
+    "qwen2.5",
+    "qwen3",
+    "gemma3",
+    "mistral",
+    "deepseek-r1",
+    "phi4",
+    "codellama"
+  ]
+}

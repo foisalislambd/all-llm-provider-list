@@ -1,0 +1,17 @@
+{
+  "name": "Dify",
+  "slug": "dify",
+  "aliases": [],
+  "category": "Specialized",
+  "website": "https://dify.ai",
+  "api_base_url": "https://api.dify.ai",
+  "popular_models": [
+    "auto"
+  ],
+  "env_variable": "DIFY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free open-source AI app builder + RAG platform.; Get API key from your Dify instance.",
+  "models": [
+    "auto"
+  ]
+}

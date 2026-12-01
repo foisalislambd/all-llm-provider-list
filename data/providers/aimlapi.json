@@ -1,0 +1,30 @@
+{
+  "name": "AIMLAPI",
+  "slug": "aimlapi",
+  "aliases": [
+    "ai-ml-api",
+    "aiml"
+  ],
+  "category": "Aggregator",
+  "website": "https://aimlapi.com",
+  "api_base_url": "https://api.aimlapi.com/v1",
+  "popular_models": [
+    "gpt-4o",
+    "claude-3-5-sonnet",
+    "gemini"
+  ],
+  "env_variable": "AIMLAPI_KEY",
+  "openai_compatible": true,
+  "notes": "300+ models; free tier available",
+  "models": [
+    "gpt-4o",
+    "claude-3-5-sonnet",
+    "gemini-2.5-flash",
+    "llama-3.3-70b",
+    "claude-3-5-sonnet-20241022",
+    "gemini-1.5-pro",
+    "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+    "deepseek-chat",
+    "mistral-large-latest"
+  ]
+}

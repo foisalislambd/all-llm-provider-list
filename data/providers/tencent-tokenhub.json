@@ -1,0 +1,23 @@
+{
+  "name": "Tencent TokenHub",
+  "slug": "tencent-tokenhub",
+  "aliases": [
+    "tokenhub"
+  ],
+  "category": "Frontier",
+  "website": "https://cloud.tencent.com/document/product/1823/130050",
+  "api_base_url": "https://tokenhub.tencentmaas.com/v1",
+  "popular_models": [
+    "hy3-preview",
+    "hy3",
+    "hy4-preview"
+  ],
+  "env_variable": "TENCENT_TOKENHUB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Tencent MaaS TokenHub for Hunyuan models.",
+  "models": [
+    "hy3-preview",
+    "hy3",
+    "hy4-preview"
+  ]
+}

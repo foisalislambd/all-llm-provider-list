@@ -1,0 +1,17 @@
+{
+  "name": "DGrid",
+  "slug": "dgrid",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://dgrid.ai",
+  "api_base_url": "https://api.dgrid.ai/v1",
+  "popular_models": [
+    "dgridai/free"
+  ],
+  "env_variable": "DGRID_API_KEY",
+  "openai_compatible": true,
+  "notes": "DGrid Free Models Router: 10 requests/minute and 100 requests/day. A $5 lifetime top-up unlocks up to 20 requests/minute and 1,000 requests/day.; Create a DGrid API key at https://dgrid.ai, then use https://api.dgrid.ai/v1 as the OpenAI-compatible base URL.",
+  "models": [
+    "dgridai/free"
+  ]
+}

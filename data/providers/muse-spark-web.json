@@ -1,0 +1,23 @@
+{
+  "name": "Muse Spark Web (Meta AI)",
+  "slug": "muse-spark-web",
+  "aliases": [
+    "ms-web"
+  ],
+  "category": "Web Cookie",
+  "website": "https://www.meta.ai",
+  "api_base_url": "https://www.meta.ai/api/graphql",
+  "popular_models": [
+    "muse-spark",
+    "muse-spark-thinking",
+    "muse-spark-contemplating"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free with login — Meta AI platform with Llama models.; Paste your ecto_1_sess cookie AND the ecto1:... WS auth token from meta.ai. Capture the ecto1: token in DevTools → Network → WS → the clippy request's Authorization query param. Example: ecto_1_sess=4240a308...NVDg0; ecto1:ABCD...",
+  "models": [
+    "muse-spark",
+    "muse-spark-thinking",
+    "muse-spark-contemplating"
+  ]
+}

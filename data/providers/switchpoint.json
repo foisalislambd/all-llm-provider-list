@@ -1,0 +1,20 @@
+{
+  "name": "Switchpoint",
+  "slug": "switchpoint",
+  "aliases": [
+    "ppq",
+    "payperq"
+  ],
+  "category": "Gateway",
+  "website": "https://switchpoint.ai",
+  "api_base_url": "https://api.ppq.ai",
+  "popular_models": [
+    "switchpoint/router"
+  ],
+  "env_variable": "SWITCHPOINT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Request-aware provider selection",
+  "models": [
+    "switchpoint/router"
+  ]
+}

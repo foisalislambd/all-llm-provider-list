@@ -1,0 +1,19 @@
+{
+  "name": "Clarifai",
+  "slug": "clarifai",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://clarifai.com",
+  "api_base_url": "Custom endpoints",
+  "popular_models": [
+    "Multimodal models"
+  ],
+  "env_variable": "CLARIFAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Data labeling & classification",
+  "models": [
+    "claude-3.5-sonnet",
+    "gpt-4o",
+    "llama-3.3-70b"
+  ]
+}

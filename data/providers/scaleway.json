@@ -1,0 +1,28 @@
+{
+  "name": "Scaleway",
+  "slug": "scaleway",
+  "aliases": [
+    "scaleway-generative-apis",
+    "scw"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://console.scaleway.com",
+  "api_base_url": "https://api.scaleway.ai/v1",
+  "popular_models": [
+    "Llama 3.3 70B",
+    "DeepSeek-R1"
+  ],
+  "env_variable": "SCALEWAY_API_KEY",
+  "openai_compatible": true,
+  "notes": "European cloud; GDPR-compliant",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "deepseek-r1",
+    "qwen3-235b-a22b-instruct-2507",
+    "llama-3.1-70b-instruct",
+    "llama-3.1-8b-instruct",
+    "mistral-small-3.2-24b-instruct-2506",
+    "deepseek-v3-0324",
+    "gpt-oss-120b"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Baichuan",
+  "slug": "baichuan",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://www.baichuan-ai.com",
+  "api_base_url": "https://api.baichuan-ai.com/v1",
+  "popular_models": [
+    "Baichuan4-Turbo",
+    "Baichuan4-Air",
+    "Baichuan4",
+    "Baichuan3-Turbo",
+    "Baichuan3-Turbo-128k"
+  ],
+  "env_variable": "BAICHUAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free Baichuan models. Popular Chinese LLM startup.; Get API key at platform.baichuan-ai.com",
+  "models": [
+    "Baichuan4-Turbo",
+    "Baichuan4-Air",
+    "Baichuan4",
+    "Baichuan3-Turbo",
+    "Baichuan3-Turbo-128k"
+  ]
+}

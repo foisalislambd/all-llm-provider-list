@@ -1,0 +1,19 @@
+{
+  "name": "Bria AI",
+  "slug": "bria",
+  "aliases": [
+    "bria-api"
+  ],
+  "category": "Image / Video",
+  "website": "https://docs.bria.ai/image-generation",
+  "api_base_url": "https://engine.prod.bria-api.com/v1",
+  "popular_models": [
+    "fibo"
+  ],
+  "env_variable": "BRIA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image generation and editing API.",
+  "models": [
+    "fibo"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "FastRouter",
+  "slug": "fastrouter",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://fastrouter.ai",
+  "api_base_url": "https://api.fastrouter.ai/api/v1",
+  "popular_models": [],
+  "env_variable": "FASTROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Models with the :free suffix allow 10 requests/day per organization and model; availability may change.; Create a FastRouter API key, then use https://api.fastrouter.ai/api/v1 as the OpenAI-compatible base URL."
+}

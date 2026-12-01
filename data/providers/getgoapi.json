@@ -1,0 +1,14 @@
+{
+  "name": "GoAPI",
+  "slug": "getgoapi",
+  "aliases": [
+    "ggo"
+  ],
+  "category": "Aggregator",
+  "website": "https://api.getgoapi.com",
+  "api_base_url": "https://api.getgoapi.com/v1",
+  "popular_models": [],
+  "env_variable": "GETGOAPI_KEY",
+  "openai_compatible": false,
+  "notes": "Multi-vendor model marketplace under one API key."
+}

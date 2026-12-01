@@ -1,0 +1,12 @@
+{
+  "name": "Auriko",
+  "slug": "auriko",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.auriko.ai",
+  "api_base_url": "https://api.auriko.ai/v1",
+  "popular_models": [],
+  "env_variable": "AURIKO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan publishes 1,000 Platform RPM and 10,000 BYOK RPM. Platform inference still passes through provider cost; this is not a free-token pool or unlimited free inference.; Create an Auriko key with the ak_ prefix, then use https://api.auriko.ai/v1 as the OpenAI-compatible base URL. BYOK and platform credits have different cost semantics."
+}

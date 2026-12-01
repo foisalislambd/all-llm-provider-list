@@ -1,0 +1,25 @@
+{
+  "name": "Wafer",
+  "slug": "wafer",
+  "aliases": [
+    "waferai",
+    "pass.wafer.ai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://wafer.ai",
+  "api_base_url": "https://pass.wafer.ai/v1",
+  "popular_models": [
+    "Qwen3.5-397B-A17B",
+    "GLM-5.1"
+  ],
+  "env_variable": "WAFER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Fast serverless; Claude Code compatible",
+  "models": [
+    "Qwen3.5-397B-A17B",
+    "GLM-5.1",
+    "deepseek-v3.2",
+    "DeepSeek-V4-Pro",
+    "MiniMax-M2.7"
+  ]
+}

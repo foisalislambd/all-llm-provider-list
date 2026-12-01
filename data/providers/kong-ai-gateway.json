@@ -1,0 +1,19 @@
+{
+  "name": "Kong AI Gateway",
+  "slug": "kong-ai-gateway",
+  "aliases": [
+    "kong"
+  ],
+  "category": "Gateway",
+  "website": "https://konghq.com/products/kong-ai-gateway",
+  "api_base_url": "Self-hosted / enterprise",
+  "popular_models": [
+    "Enterprise routing"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "For existing Kong infrastructure",
+  "models": [
+    "enterprise-routed-models"
+  ]
+}

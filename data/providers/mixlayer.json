@@ -1,0 +1,17 @@
+{
+  "name": "Mixlayer",
+  "slug": "mixlayer",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.mixlayer.com",
+  "api_base_url": "https://models.mixlayer.ai/v1",
+  "popular_models": [
+    "qwen/qwen3.5-4b-free"
+  ],
+  "env_variable": "MIXLAYER_API_KEY",
+  "openai_compatible": true,
+  "notes": "The qwen/qwen3.5-4b-free model is free for prototyping and rate-limited; no fixed public RPM or daily quota is confirmed.; Create a Mixlayer API key, then use https://models.mixlayer.ai/v1 as the OpenAI-compatible base URL.",
+  "models": [
+    "qwen/qwen3.5-4b-free"
+  ]
+}

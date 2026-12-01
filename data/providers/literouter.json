@@ -1,0 +1,12 @@
+{
+  "name": "LiteRouter",
+  "slug": "literouter",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://literouter.com",
+  "api_base_url": "https://api.literouter.com/v1",
+  "popular_models": [],
+  "env_variable": "LITEROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free model variants use the :free suffix; daily credit limits vary by model and free input is capped at 5,000 tokens.; Create a LiteRouter API key, then use https://api.literouter.com/v1 as the OpenAI-compatible base URL."
+}

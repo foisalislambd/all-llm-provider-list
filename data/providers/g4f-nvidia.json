@@ -1,0 +1,23 @@
+{
+  "name": "g4f.space — NVIDIA",
+  "slug": "g4f-nvidia",
+  "aliases": [
+    "g4fnv"
+  ],
+  "category": "Gateway",
+  "website": "https://g4f.space",
+  "api_base_url": "https://g4f.space/api/nvidia/v1",
+  "popular_models": [
+    "nvidia/nemotron-3-nano-30b-a3b",
+    "z-ai/glm-5.2",
+    "minimaxai/minimax-m2.7"
+  ],
+  "env_variable": "G4F_NVIDIA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Anonymous access to NVIDIA NIM requires proof-of-work cake credits from g4f.dev/chat; alternatively, use a g4f.dev member API key. Limits vary.; Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).; Its Terms and Privacy links were unavailable when last ve…",
+  "models": [
+    "nvidia/nemotron-3-nano-30b-a3b",
+    "z-ai/glm-5.2",
+    "minimaxai/minimax-m2.7"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Devin Desktop",
+  "slug": "devin-desktop",
+  "aliases": [],
+  "category": "OAuth",
+  "website": "https://devin.ai",
+  "api_base_url": "https://server.codeium.com",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste an existing Devin API key from an authenticated Devin session. Key export availability and steps vary by Devin version and account."
+}

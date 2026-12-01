@@ -1,0 +1,24 @@
+{
+  "name": "io.net",
+  "slug": "io-net",
+  "aliases": [
+    "io.net",
+    "ionet"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://io.net",
+  "api_base_url": "https://api.intelligence.io.solutions/api/v1",
+  "popular_models": [
+    "GLM-4.5-Air",
+    "GPT-OSS 120B",
+    "Llama 3.3"
+  ],
+  "env_variable": "IO_NET_API_KEY",
+  "openai_compatible": true,
+  "notes": "DePIN GPU clusters",
+  "models": [
+    "glm-4.5-air",
+    "gpt-oss-120b",
+    "llama-3.3-70b-instruct"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "RunInfra",
+  "slug": "runinfra",
+  "aliases": [
+    "run-infra"
+  ],
+  "category": "IaaS",
+  "website": "https://runinfra.ai",
+  "api_base_url": "https://api.runinfra.ai/v1",
+  "popular_models": [
+    "Inferact/Qwen3.8-2.4T-A95B-NVFP4",
+    "Qwen/Qwen3.8-27B",
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "zai-org/GLM-5.3-Flash"
+  ],
+  "env_variable": "RUNINFRA_GATEWAY_KEY",
+  "openai_compatible": true,
+  "notes": "RunInfra gateway for open-weight models.",
+  "models": [
+    "Inferact/Qwen3.8-2.4T-A95B-NVFP4",
+    "Qwen/Qwen3.8-27B",
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "zai-org/GLM-5.3-Flash",
+    "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "ornith-ai/Ornith-1.5-35B-A3B"
+  ]
+}

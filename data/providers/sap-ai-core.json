@@ -1,0 +1,27 @@
+{
+  "name": "SAP AI Core",
+  "slug": "sap-ai-core",
+  "aliases": [
+    "sap-aicore",
+    "aicore",
+    "sap"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.sap.com/products/artificial-intelligence/ai-core.html",
+  "api_base_url": "https://api.ai.<region>.<landscape>.ml.hana.ondemand.com/v2",
+  "popular_models": [
+    "gpt-4o",
+    "claude-sonnet-4",
+    "gemini-2.5-pro",
+    "llama-3.3-70b"
+  ],
+  "env_variable": "AICORE_SERVICE_KEY",
+  "openai_compatible": false,
+  "notes": "OpenCode-supported; 40+ models via BTP; service key JSON auth",
+  "models": [
+    "gpt-4o",
+    "claude-sonnet-4",
+    "gemini-2.5-pro",
+    "meta-llama-3.3-70b-instruct"
+  ]
+}

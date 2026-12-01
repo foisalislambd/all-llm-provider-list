@@ -1,0 +1,12 @@
+{
+  "name": "Bytez",
+  "slug": "bytez",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://bytez.com",
+  "api_base_url": "https://api.bytez.com/models/v2/openai/v1",
+  "popular_models": [],
+  "env_variable": "BYTEZ_API_KEY",
+  "openai_compatible": true,
+  "notes": "$1 free credits, refreshes every 4 weeks"
+}

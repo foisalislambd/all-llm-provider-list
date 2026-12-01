@@ -1,0 +1,14 @@
+{
+  "name": "Google Programmable Search",
+  "slug": "google-pse-search",
+  "aliases": [
+    "google-pse"
+  ],
+  "category": "Search",
+  "website": "https://developers.google.com/custom-search/v1/overview",
+  "api_base_url": "https://www.googleapis.com/customsearch/v1",
+  "popular_models": [],
+  "env_variable": "GOOGLE_PSE_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Requires a Google API key and your Programmable Search Engine ID (cx)"
+}

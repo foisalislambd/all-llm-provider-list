@@ -1,0 +1,33 @@
+{
+  "name": "Cohere",
+  "slug": "cohere",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://cohere.com",
+  "api_base_url": "https://api.cohere.com/v2",
+  "popular_models": [
+    "Command R+",
+    "Embed v4",
+    "Rerank 3.5"
+  ],
+  "env_variable": "COHERE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Enterprise search & RAG",
+  "models": [
+    "command-r-plus",
+    "command-r",
+    "command-r7b",
+    "command-a",
+    "embed-v4.0",
+    "embed-english-v3.0",
+    "embed-multilingual-v3.0",
+    "rerank-v3.5",
+    "rerank-english-v3.0",
+    "command-a-reasoning-08-2025",
+    "command-a-vision-07-2025",
+    "command-a-03-2025",
+    "command-r7b-12-2024",
+    "command-r-plus-08-2024",
+    "command-r-08-2024"
+  ]
+}

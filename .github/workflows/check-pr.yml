@@ -1,0 +1,24 @@
+name: Check provider PR
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate provider files and PR paths
+        run: python scripts/validate.py --diff-base "${{ github.event.pull_request.base.sha }}"

@@ -1,0 +1,19 @@
+{
+  "name": "CloudRift",
+  "slug": "cloudrift",
+  "aliases": [
+    "cloud-rift"
+  ],
+  "category": "IaaS",
+  "website": "https://www.cloudrift.ai",
+  "api_base_url": "https://inference.cloudrift.ai/v1",
+  "popular_models": [
+    "Qwen/Qwen3.8-27B-FP8"
+  ],
+  "env_variable": "CLOUDRIFT_API_KEY",
+  "openai_compatible": true,
+  "notes": "CloudRift OpenAI-compatible inference.",
+  "models": [
+    "Qwen/Qwen3.8-27B-FP8"
+  ]
+}

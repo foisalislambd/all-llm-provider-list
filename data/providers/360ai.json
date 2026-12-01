@@ -1,0 +1,12 @@
+{
+  "name": "360 AI",
+  "slug": "360ai",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://ai.360.cn",
+  "api_base_url": "https://api.360.cn/v1",
+  "popular_models": [],
+  "env_variable": "AI360_API_KEY",
+  "openai_compatible": false,
+  "notes": "Free 360 AI Brain models. Major Chinese security company.; Get API key at ai.360.cn"
+}

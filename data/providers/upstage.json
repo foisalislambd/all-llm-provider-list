@@ -1,0 +1,22 @@
+{
+  "name": "Upstage",
+  "slug": "upstage",
+  "aliases": [
+    "solar"
+  ],
+  "category": "Frontier",
+  "website": "https://console.upstage.ai",
+  "api_base_url": "https://api.upstage.ai/v1/solar",
+  "popular_models": [
+    "Solar Pro 3",
+    "Solar Mini"
+  ],
+  "env_variable": "UPSTAGE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Korean AI lab; strong document AI",
+  "models": [
+    "solar-pro3",
+    "solar-mini",
+    "solar-1-mini-chat"
+  ]
+}

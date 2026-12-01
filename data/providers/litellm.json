@@ -1,0 +1,15 @@
+{
+  "name": "LiteLLM",
+  "slug": "litellm",
+  "aliases": [
+    "berriai"
+  ],
+  "category": "Gateway",
+  "website": "https://github.com/BerriAI/litellm",
+  "api_base_url": "http://localhost:4000/v1",
+  "popular_models": [],
+  "env_variable": "LITELLM_MASTER_KEY",
+  "openai_compatible": true,
+  "notes": "Open-source; self-host or cloud",
+  "models": []
+}

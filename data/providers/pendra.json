@@ -1,0 +1,28 @@
+{
+  "name": "Pendra",
+  "slug": "pendra",
+  "aliases": [
+    "pendra-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://pendra.ai",
+  "api_base_url": "https://api.pendra.ai/api/v1",
+  "popular_models": [
+    "llama3.3:70b",
+    "qwen3-coder:30b",
+    "gpt-oss:120b",
+    "qwen3.6:27b",
+    "glm-4.7-flash"
+  ],
+  "env_variable": "PENDRA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Pendra OpenAI-compatible router.",
+  "models": [
+    "llama3.3:70b",
+    "qwen3-coder:30b",
+    "gpt-oss:120b",
+    "qwen3.6:27b",
+    "glm-4.7-flash",
+    "deepseek-v4-flash"
+  ]
+}

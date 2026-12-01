@@ -1,0 +1,26 @@
+{
+  "name": "Perplexity",
+  "slug": "perplexity",
+  "aliases": [
+    "sonar",
+    "pplx"
+  ],
+  "category": "Frontier",
+  "website": "https://docs.perplexity.ai",
+  "api_base_url": "https://api.perplexity.ai",
+  "popular_models": [
+    "Sonar",
+    "Sonar Pro",
+    "Sonar Reasoning"
+  ],
+  "env_variable": "PERPLEXITY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Search-grounded answers with citations",
+  "models": [
+    "sonar",
+    "sonar-pro",
+    "sonar-reasoning",
+    "sonar-reasoning-pro",
+    "sonar-deep-research"
+  ]
+}

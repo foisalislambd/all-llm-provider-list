@@ -1,0 +1,12 @@
+{
+  "name": "Recraft",
+  "slug": "recraft",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://recraft.ai",
+  "api_base_url": "https://external.api.recraft.ai/v1",
+  "popular_models": [],
+  "env_variable": "RECRAFT_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image or video generation API."
+}

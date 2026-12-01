@@ -1,0 +1,19 @@
+{
+  "name": "Runware",
+  "slug": "runware",
+  "aliases": [
+    "runware-ai"
+  ],
+  "category": "Image / Video",
+  "website": "https://docs.runware.ai",
+  "api_base_url": "https://api.runware.ai/v1",
+  "popular_models": [
+    "runware:100@1"
+  ],
+  "env_variable": "RUNWARE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Multimodal task-array API, not OpenAI chat completions.",
+  "models": [
+    "runware:100@1"
+  ]
+}

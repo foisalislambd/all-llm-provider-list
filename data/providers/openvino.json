@@ -1,0 +1,14 @@
+{
+  "name": "OpenVINO Model Server",
+  "slug": "openvino",
+  "aliases": [
+    "ovms"
+  ],
+  "category": "Local",
+  "website": "https://docs.openvino.ai",
+  "api_base_url": "http://localhost:8000/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Local OpenVINO Model Server OpenAI front end. Default REST port 8000, also used by vLLM. Model id is the name configured on the server."
+}

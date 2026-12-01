@@ -1,0 +1,14 @@
+{
+  "name": "CLIProxyAPI",
+  "slug": "cliproxyapi",
+  "aliases": [
+    "cpa"
+  ],
+  "category": "Gateway",
+  "website": "https://github.com/router-for-me/CLIProxyAPI",
+  "api_base_url": "http://localhost:8317/v1",
+  "popular_models": [],
+  "env_variable": "CLIPROXYAPI_KEY",
+  "openai_compatible": false,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy."
+}

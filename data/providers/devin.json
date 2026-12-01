@@ -1,0 +1,12 @@
+{
+  "name": "Devin",
+  "slug": "devin",
+  "aliases": [],
+  "category": "Cloud Agent",
+  "website": "https://devin.ai",
+  "api_base_url": "https://api.devin.ai",
+  "popular_models": [],
+  "env_variable": "DEVIN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Devin API key for cloud agent sessions."
+}

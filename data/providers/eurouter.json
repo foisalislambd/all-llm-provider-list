@@ -1,0 +1,12 @@
+{
+  "name": "EURouter",
+  "slug": "eurouter",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://eurouter.ai",
+  "api_base_url": "https://api.eurouter.ai/v1",
+  "popular_models": [],
+  "env_variable": "EUROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Create an EURouter API key, then use https://api.eurouter.ai/v1 as the OpenAI-compatible base URL. Models are served by third-party upstreams listed per model in the EURouter catalog; check each upstream jurisdiction, privacy and data-transfer terms before use."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Dola Web (ByteDance)",
+  "slug": "doubao-web",
+  "aliases": [
+    "db"
+  ],
+  "category": "Web Cookie",
+  "website": "https://www.dola.com",
+  "api_base_url": "https://www.dola.com/chat/completion",
+  "popular_models": [
+    "dola-speed",
+    "dola-pro"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the full Cookie header from www.dola.com. It should include sessionid, ttwid, and s_v_web_id. If s_v_web_id is unavailable, fp=verify_... from a chat/completion request URL can be used as a fallback.",
+  "models": [
+    "dola-speed",
+    "dola-pro"
+  ]
+}

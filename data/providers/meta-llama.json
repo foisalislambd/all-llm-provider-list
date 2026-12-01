@@ -1,0 +1,14 @@
+{
+  "name": "Meta Llama API",
+  "slug": "meta-llama",
+  "aliases": [
+    "meta"
+  ],
+  "category": "Frontier",
+  "website": "https://llama.developer.meta.com",
+  "api_base_url": "https://api.llama.com/compat/v1",
+  "popular_models": [],
+  "env_variable": "META_LLAMA_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

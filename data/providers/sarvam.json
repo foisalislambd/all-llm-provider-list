@@ -1,0 +1,19 @@
+{
+  "name": "Sarvam AI",
+  "slug": "sarvam",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://docs.sarvam.ai",
+  "api_base_url": "https://api.sarvam.ai/v1",
+  "popular_models": [
+    "sarvam-105b",
+    "sarvam-30b"
+  ],
+  "env_variable": "SARVAM_API_KEY",
+  "openai_compatible": true,
+  "notes": "₹1,000 in free signup credits — never expire; Sarvam AI is OpenAI-compatible on /v1. Models are tuned for Indic languages.",
+  "models": [
+    "sarvam-105b",
+    "sarvam-30b"
+  ]
+}

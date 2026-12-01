@@ -1,0 +1,33 @@
+{
+  "name": "OpenCode Free",
+  "slug": "opencode",
+  "aliases": [
+    "oc"
+  ],
+  "category": "No-auth",
+  "website": "https://opencode.ai",
+  "api_base_url": "https://opencode.ai/zen/v1",
+  "popular_models": [
+    "big-pickle",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor-free",
+    "muse-spark-1.3",
+    "muse-spark-1.3-contributor-free",
+    "deepseek-v4-flash-free"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "No API key required — public OpenCode endpoint with Kimi, GLM, Qwen, MiMo, MiniMax models.; No API key required — uses OpenCode's public free endpoint.; OpenCode Free uses the public OpenCode endpoint (https://opencode.ai/zen/v1). No signup or API key needed. Rate limits apply.",
+  "models": [
+    "big-pickle",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor-free",
+    "muse-spark-1.3",
+    "muse-spark-1.3-contributor-free",
+    "deepseek-v4-flash-free",
+    "mimo-v2.5-free",
+    "hy3-free",
+    "nemotron-3-ultra-free",
+    "north-mini-code-free"
+  ]
+}

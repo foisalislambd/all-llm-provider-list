@@ -1,0 +1,24 @@
+{
+  "name": "Aleph Alpha",
+  "slug": "aleph-alpha",
+  "aliases": [
+    "pharia",
+    "luminous"
+  ],
+  "category": "Frontier",
+  "website": "https://docs.aleph-alpha.com",
+  "api_base_url": "Custom Pharia deployment",
+  "popular_models": [
+    "luminous-supreme-control",
+    "luminous-extended-control",
+    "Pharia-1-LLM-7B-control-aligned"
+  ],
+  "env_variable": "ALEPH_ALPHA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Chat inference is on your own Pharia deployment, not one public base URL.",
+  "models": [
+    "luminous-supreme-control",
+    "luminous-extended-control",
+    "Pharia-1-LLM-7B-control-aligned"
+  ]
+}

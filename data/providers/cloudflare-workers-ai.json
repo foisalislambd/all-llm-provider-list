@@ -1,0 +1,34 @@
+{
+  "name": "Cloudflare Workers AI",
+  "slug": "cloudflare-workers-ai",
+  "aliases": [
+    "workers-ai",
+    "cf-ai",
+    "cloudflare-ai",
+    "cf"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://cloudflare.com",
+  "api_base_url": "https://api.cloudflare.com/client/v4/accounts/{id}/ai/v1",
+  "popular_models": [
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "Gemma 4",
+    "Kimi K2.5"
+  ],
+  "env_variable": "CLOUDFLARE_API_TOKEN",
+  "openai_compatible": true,
+  "notes": "Edge inference; neuron-second billing; needs account ID",
+  "models": [
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "@cf/meta/llama-3.1-8b-instruct",
+    "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "@cf/google/gemma-4-12b-it",
+    "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+    "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+    "@cf/meta/llama-3.2-3b-instruct",
+    "@cf/qwen/qwq-32b",
+    "@cf/zai-org/glm-4.7-flash",
+    "@cf/moonshotai/kimi-k2.6",
+    "@cf/google/gemma-4-26b-a4b-it"
+  ]
+}

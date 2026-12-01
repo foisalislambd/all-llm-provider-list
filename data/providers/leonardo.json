@@ -1,0 +1,21 @@
+{
+  "name": "Leonardo AI",
+  "slug": "leonardo",
+  "aliases": [
+    "leo"
+  ],
+  "category": "Image / Video",
+  "website": "https://leonardo.ai",
+  "api_base_url": "https://cloud.leonardo.ai/api/rest/v1",
+  "popular_models": [
+    "phoenix",
+    "sdxl"
+  ],
+  "env_variable": "LEONARDO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Get API key at leonardo.ai/developer",
+  "models": [
+    "phoenix",
+    "sdxl"
+  ]
+}

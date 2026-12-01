@@ -1,0 +1,17 @@
+{
+  "name": "Yolo-Auto",
+  "slug": "yolo-auto",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://yolo-auto.com",
+  "api_base_url": "https://yolo-auto.com/v1",
+  "popular_models": [
+    "qwen3.6-35b-a3b"
+  ],
+  "env_variable": "YOLO_AUTO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free API access is request-limited and intended for testing; no numeric daily quota is published and free access is not promised indefinitely.; Create a yolo_ API key, then use https://yolo-auto.com/v1 as the OpenAI-compatible base URL.",
+  "models": [
+    "qwen3.6-35b-a3b"
+  ]
+}

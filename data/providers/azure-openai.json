@@ -1,0 +1,27 @@
+{
+  "name": "Azure OpenAI",
+  "slug": "azure-openai",
+  "aliases": [
+    "azure",
+    "microsoft"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://azure.microsoft.com",
+  "api_base_url": "https://<resource>.openai.azure.com/openai/v1",
+  "popular_models": [
+    "GPT-5",
+    "Claude",
+    "Llama"
+  ],
+  "env_variable": "AZURE_OPENAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise Microsoft integration",
+  "models": [
+    "gpt-5.5",
+    "gpt-5.4",
+    "gpt-4.1",
+    "gpt-4o",
+    "o3-mini",
+    "text-embedding-3-large"
+  ]
+}

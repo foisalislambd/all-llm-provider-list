@@ -1,0 +1,12 @@
+{
+  "name": "HelixMind",
+  "slug": "helixmind",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://helixmind.online",
+  "api_base_url": "https://helixmind.online/v1",
+  "popular_models": [],
+  "env_variable": "HELIXMIND_API_KEY",
+  "openai_compatible": true,
+  "notes": "Previously circulated 3 RPM/50 RPD and no-card claims were not confirmed during the 2026-08-02 audit; current quota and billing require account verification.; Create a helix- key and use https://helixmind.online/v1. OpenAI requests use Bearer authentication; the Anthropic-compatible messages endpoint accepts x-api-key."
+}

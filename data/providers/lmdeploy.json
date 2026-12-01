@@ -1,0 +1,19 @@
+{
+  "name": "LMDeploy",
+  "slug": "lmdeploy",
+  "aliases": [
+    "lmdeploy-api-server"
+  ],
+  "category": "Local",
+  "website": "https://lmdeploy.readthedocs.io/en/stable/llm/api_server.html",
+  "api_base_url": "http://localhost:23333/v1",
+  "popular_models": [
+    "internlm/internlm2_5-7b-chat"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Local OpenAI-compatible api_server. Default port 23333.",
+  "models": [
+    "internlm/internlm2_5-7b-chat"
+  ]
+}

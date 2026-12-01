@@ -1,0 +1,29 @@
+{
+  "name": "MiniMax",
+  "slug": "minimax",
+  "aliases": [
+    "minimax-ai"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.minimax.io",
+  "api_base_url": "https://api.minimax.io/v1",
+  "popular_models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2"
+  ],
+  "env_variable": "MINIMAX_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI + Anthropic compatible; agentic",
+  "models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2.1-highspeed",
+    "MiniMax-M2",
+    "MiniMax-Text-01",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed",
+    "MiniMax-M2.5",
+    "MiniMax-M2.5-highspeed"
+  ]
+}

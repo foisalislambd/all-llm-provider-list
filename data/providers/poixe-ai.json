@@ -1,0 +1,12 @@
+{
+  "name": "Poixe AI",
+  "slug": "poixe-ai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://poixe.com",
+  "api_base_url": "https://api.poixe.com/v1",
+  "popular_models": [],
+  "env_variable": "POIXE_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Current public free limits are small and model-group specific: 2 RPM/5 RPD for large-cup models and 20 RPM/50 RPD for small-cup models.; Create a Poixe Bearer key, then use https://api.poixe.com/v1 as the OpenAI-compatible base URL. Treat free model provenance and regional availability as experimental."
+}

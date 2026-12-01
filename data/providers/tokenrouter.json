@@ -1,0 +1,23 @@
+{
+  "name": "TokenRouter",
+  "slug": "tokenrouter",
+  "aliases": [
+    "trk"
+  ],
+  "category": "Gateway",
+  "website": "https://tokenrouter.com",
+  "api_base_url": "https://api.tokenrouter.com/v1",
+  "popular_models": [
+    "minimax-3",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash"
+  ],
+  "env_variable": "TOKENROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier includes the MiniMax 3 model. Get your API key at https://tokenrouter.com.; Use your TokenRouter API key in Authorization: Bearer <key>. Fully OpenAI-compatible. API base URL: https://api.tokenrouter.com/v1.; TokenRouter exposes an OpenAI-compatible chat completions endpoint at https://api.tokenrouter.com/v1/chat/completions, plus a working /v1/models catalog.",
+  "models": [
+    "minimax-3",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash"
+  ]
+}

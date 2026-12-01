@@ -1,0 +1,21 @@
+{
+  "name": "Microsoft Copilot Web",
+  "slug": "copilot-web",
+  "aliases": [],
+  "category": "Web Cookie",
+  "website": "https://copilot.microsoft.com",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [
+    "copilot-pro",
+    "gpt-4-turbo",
+    "gpt-4"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Paste the access_token from an authenticated copilot.microsoft.com request (DevTools → Network → Authorization), or export a HAR while logged in",
+  "models": [
+    "copilot-pro",
+    "gpt-4-turbo",
+    "gpt-4"
+  ]
+}

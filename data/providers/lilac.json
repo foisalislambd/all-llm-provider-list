@@ -1,0 +1,25 @@
+{
+  "name": "Lilac",
+  "slug": "lilac",
+  "aliases": [
+    "getlilac"
+  ],
+  "category": "IaaS",
+  "website": "https://docs.getlilac.com/inference/models",
+  "api_base_url": "https://api.getlilac.com/v1",
+  "popular_models": [
+    "google/gemma-4-31b-it",
+    "minimaxai/minimax-m3",
+    "moonshotai/kimi-k2.6",
+    "zai-org/glm-5.2"
+  ],
+  "env_variable": "LILAC_API_KEY",
+  "openai_compatible": true,
+  "notes": "Lilac hosted open-weight inference.",
+  "models": [
+    "google/gemma-4-31b-it",
+    "minimaxai/minimax-m3",
+    "moonshotai/kimi-k2.6",
+    "zai-org/glm-5.2"
+  ]
+}

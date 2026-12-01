@@ -1,0 +1,29 @@
+{
+  "name": "Magnific",
+  "slug": "magnific",
+  "aliases": [
+    "freepik"
+  ],
+  "category": "Image / Video",
+  "website": "https://www.magnific.com",
+  "api_base_url": "https://api.magnific.com/v1/ai/mystic",
+  "popular_models": [
+    "realism",
+    "fluid",
+    "zen",
+    "flexible",
+    "super_real",
+    "editorial_portraits"
+  ],
+  "env_variable": "MAGNIFIC_API_KEY",
+  "openai_compatible": true,
+  "notes": "One-time ~€5 API credit for new accounts; pay-per-use afterward.; Get an API key at magnific.com/user/api-keys (header x-magnific-api-key). Legacy Freepik developer keys still work.",
+  "models": [
+    "realism",
+    "fluid",
+    "zen",
+    "flexible",
+    "super_real",
+    "editorial_portraits"
+  ]
+}

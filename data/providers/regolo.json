@@ -1,0 +1,19 @@
+{
+  "name": "Regolo AI",
+  "slug": "regolo",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://regolo.ai",
+  "api_base_url": "https://api.regolo.ai",
+  "popular_models": [
+    "regolo-chat",
+    "regolo-fast"
+  ],
+  "env_variable": "REGOLO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Get your Regolo API key from regolo.ai, then paste it here as a Bearer token.; OpenAI-compatible endpoint at https://api.regolo.ai/v1 with dynamic model discovery (19 models).",
+  "models": [
+    "regolo-chat",
+    "regolo-fast"
+  ]
+}

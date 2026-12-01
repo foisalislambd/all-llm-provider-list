@@ -1,0 +1,38 @@
+{
+  "name": "Baidu Qianfan",
+  "slug": "baidu-qianfan",
+  "aliases": [
+    "qianfan",
+    "ernie",
+    "baidu"
+  ],
+  "category": "Frontier",
+  "website": "https://cloud.baidu.com/product/wenxinworkshop",
+  "api_base_url": "https://api.baiduqianfan.ai/v1",
+  "popular_models": [
+    "ERNIE 4.0 Turbo",
+    "ERNIE Speed",
+    "ERNIE Lite"
+  ],
+  "env_variable": "QIANFAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Chinese-language optimized",
+  "models": [
+    "ernie-4.0-turbo-8k",
+    "ernie-4.0-8k",
+    "ernie-speed-128k",
+    "ernie-lite-8k",
+    "ernie-tiny-8k",
+    "ernie-5.1",
+    "ernie-5.0",
+    "ernie-x1.1",
+    "ernie-4.5-turbo-128k",
+    "ernie-4.5-turbo-32k",
+    "ernie-4.5-turbo-vl",
+    "ernie-4.5-21b-a3b",
+    "ernie-4.5-0.3b",
+    "ernie-4.0-turbo-128k",
+    "ernie-3.5-8k",
+    "ernie-speed-8k"
+  ]
+}

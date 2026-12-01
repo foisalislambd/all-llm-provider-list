@@ -1,0 +1,19 @@
+{
+  "name": "g4f.space — Ollama",
+  "slug": "g4f-ollama",
+  "aliases": [
+    "g4foll"
+  ],
+  "category": "Gateway",
+  "website": "https://g4f.space",
+  "api_base_url": "https://g4f.space/api/ollama/v1",
+  "popular_models": [
+    "gemma3:4b"
+  ],
+  "env_variable": "G4F_OLLAMA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Anonymous access to hosted Ollama requires proof-of-work cake credits from g4f.dev/chat; alternatively, use a g4f.dev member API key. Limits vary.; Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).; Its Terms and Privacy links were unavailable when last…",
+  "models": [
+    "gemma3:4b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Perceptron",
+  "slug": "perceptron",
+  "aliases": [
+    "perceptronai"
+  ],
+  "category": "Gateway",
+  "website": "https://perceptron.ai",
+  "api_base_url": "Custom gateway",
+  "popular_models": [
+    "Enterprise routes"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Custom middleware routing",
+  "models": [
+    "custom-enterprise-routes"
+  ]
+}

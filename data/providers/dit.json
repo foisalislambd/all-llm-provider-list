@@ -1,0 +1,21 @@
+{
+  "name": "DIT.ai",
+  "slug": "dit",
+  "aliases": [
+    "dai"
+  ],
+  "category": "Gateway",
+  "website": "https://dit.ai",
+  "api_base_url": "https://api.dit.ai/v1",
+  "popular_models": [
+    "gpt-5.4",
+    "claude-sonnet-4-6"
+  ],
+  "env_variable": "DIT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Use your dit.ai API key in Authorization: Bearer <key>. Fully OpenAI-compatible — a drop-in replacement, just change the base URL to https://api.dit.ai/v1.; dit.ai (Distributed Intelligence Trade) is an OpenAI-compatible router/gateway with dynamic per-request pricing, exposing /v1/chat/completions at https://api.dit.ai/v1.; spend/savings analytics live in the dit.ai dashboard.",
+  "models": [
+    "gpt-5.4",
+    "claude-sonnet-4-6"
+  ]
+}

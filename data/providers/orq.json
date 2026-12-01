@@ -1,0 +1,19 @@
+{
+  "name": "Orq.ai AI Gateway",
+  "slug": "orq",
+  "aliases": [
+    "orq-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://docs.orq.ai/reference/models/list-router-models",
+  "api_base_url": "https://api.orq.ai/v3/router",
+  "popular_models": [
+    "openai/gpt-4o"
+  ],
+  "env_variable": "ORQ_API_KEY",
+  "openai_compatible": true,
+  "notes": "Orq router. https://my.orq.ai/v3/router accepts the same API.",
+  "models": [
+    "openai/gpt-4o"
+  ]
+}

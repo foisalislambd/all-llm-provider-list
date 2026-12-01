@@ -1,0 +1,12 @@
+{
+  "name": "Helyx AI",
+  "slug": "helyxai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://helyxai.space",
+  "api_base_url": "https://helyxai.space/v1",
+  "popular_models": [],
+  "env_variable": "HELYXAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Operational Free plan documents 100,000 tokens/day; the site's separate 2M+ marketing claim conflicts and is not treated as a quota guarantee.; Create a Helyx AI Bearer key, then use https://helyxai.space/v1 as the OpenAI-compatible base URL. Review terms and data retention first."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "MiniMax Token Plan",
+  "slug": "minimax-token-plan",
+  "aliases": [
+    "minimax-anthropic"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.minimax.io/docs/token-plan/intro",
+  "api_base_url": "https://api.minimax.io/anthropic/v1",
+  "popular_models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2.5",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed"
+  ],
+  "env_variable": "MINIMAX_TOKEN_PLAN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Anthropic-compatible MiniMax token plan (minimax.io).",
+  "models": [
+    "MiniMax-M3",
+    "MiniMax-M2.1",
+    "MiniMax-M2.5",
+    "MiniMax-M2.7",
+    "MiniMax-M2.7-highspeed",
+    "MiniMax-M2",
+    "MiniMax-M2.5-highspeed"
+  ]
+}

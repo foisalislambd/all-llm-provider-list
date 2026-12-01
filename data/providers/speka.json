@@ -1,0 +1,12 @@
+{
+  "name": "Speka AI",
+  "slug": "speka",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://speka.me",
+  "api_base_url": "https://speka.me/v1",
+  "popular_models": [],
+  "env_variable": "SPEKA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: $1 monthly usage, 10 RPM, one API key and access to open models and the playground; no card required.; Create a Speka API key, then use https://speka.me/v1 as the OpenAI-compatible base URL. Confirm current model availability and overage settings before use."
+}

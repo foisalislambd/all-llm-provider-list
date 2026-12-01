@@ -1,0 +1,32 @@
+{
+  "name": "Infomaniak AI Services",
+  "slug": "infomaniak",
+  "aliases": [
+    "infomaniak-ai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+  "api_base_url": "https://api.infomaniak.com/2/ai/{product_id}/openai/v1",
+  "popular_models": [
+    "mini_lm_l12_v2",
+    "bge_multilingual_gemma2",
+    "swiss-ai/Apertus-v1.5-70B",
+    "google/gemma-4-31B-it",
+    "Qwen/Qwen3.5-122B-A10B-FP8"
+  ],
+  "env_variable": "INFOMANIAK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Swiss AI Services. Replace {product_id} with your AI product id.",
+  "models": [
+    "mini_lm_l12_v2",
+    "bge_multilingual_gemma2",
+    "swiss-ai/Apertus-v1.5-70B",
+    "google/gemma-4-31B-it",
+    "Qwen/Qwen3.5-122B-A10B-FP8",
+    "Qwen/Qwen3.5-397B-A17B-FP8",
+    "mistralai/Mistral-Small-4-119B-2603",
+    "mistralai/Ministral-3-14B-Instruct-2512",
+    "moonshotai/Kimi-K2.6",
+    "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8"
+  ]
+}

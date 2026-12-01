@@ -1,0 +1,18 @@
+{
+  "name": "Inceptron",
+  "slug": "inceptron",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://inceptron.io",
+  "api_base_url": "Custom endpoint",
+  "popular_models": [
+    "Open-weight LLMs"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Self-configured model hosting",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "qwen2.5-72b-instruct"
+  ]
+}

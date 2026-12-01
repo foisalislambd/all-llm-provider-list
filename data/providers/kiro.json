@@ -1,0 +1,34 @@
+{
+  "name": "Kiro AI",
+  "slug": "kiro",
+  "aliases": [
+    "kr"
+  ],
+  "category": "OAuth",
+  "website": "https://kiro.dev",
+  "api_base_url": "https://codewhisperer.us-east-1.amazonaws.com/generateAssistantResponse",
+  "popular_models": [
+    "claude-sonnet-5",
+    "claude-sonnet-4.5",
+    "claude-haiku-4.5",
+    "deepseek-3.2",
+    "minimax-m2.5",
+    "minimax-m2.1"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Free tier: 50 credits/month (~25K–100K tokens). ⚠️ Kiro ToS prohibits third-party proxy/harness use.",
+  "models": [
+    "claude-sonnet-5",
+    "claude-sonnet-4.5",
+    "claude-haiku-4.5",
+    "deepseek-3.2",
+    "minimax-m2.5",
+    "minimax-m2.1",
+    "glm-5",
+    "qwen3-coder-next",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-5.6-luna"
+  ]
+}

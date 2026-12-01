@@ -1,0 +1,21 @@
+{
+  "name": "Agnes AI",
+  "slug": "agnes",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://agnes-ai.com",
+  "api_base_url": "https://apihub.agnes-ai.com/v1",
+  "popular_models": [
+    "agnes-2.0-flash",
+    "agnes-2.5-flash",
+    "agnes-3.0-flash"
+  ],
+  "env_variable": "AGNES_API_KEY",
+  "openai_compatible": true,
+  "notes": "Permanently free API - no credit card required.; Get API key at agnes-ai.com",
+  "models": [
+    "agnes-2.0-flash",
+    "agnes-2.5-flash",
+    "agnes-3.0-flash"
+  ]
+}

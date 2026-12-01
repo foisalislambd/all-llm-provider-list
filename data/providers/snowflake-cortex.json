@@ -1,0 +1,24 @@
+{
+  "name": "Snowflake Cortex",
+  "slug": "snowflake-cortex",
+  "aliases": [
+    "snowflake",
+    "cortex"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-llm-rest-api",
+  "api_base_url": "https://<account>.snowflakecomputing.com/api/v2/cortex/v1",
+  "popular_models": [
+    "claude-sonnet-4-6",
+    "claude-haiku-4-5",
+    "gpt-5"
+  ],
+  "env_variable": "SNOWFLAKE_CORTEX_TOKEN",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; OAuth or PAT; Claude/OpenAI families with tool calling",
+  "models": [
+    "claude-sonnet-4-6",
+    "claude-haiku-4-5",
+    "gpt-5"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Baseten",
+  "slug": "baseten",
+  "aliases": [
+    "baseten-ai"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://baseten.co",
+  "api_base_url": "https://model-{id}.api.baseten.co/v1",
+  "popular_models": [
+    "Llama 3.3",
+    "DeepSeek-R1"
+  ],
+  "env_variable": "BASETEN_API_KEY",
+  "openai_compatible": true,
+  "notes": "MLOps with Truss packaging",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "deepseek-r1"
+  ]
+}

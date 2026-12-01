@@ -1,0 +1,12 @@
+{
+  "name": "Heroku AI",
+  "slug": "heroku",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.heroku.com",
+  "api_base_url": "https://us.inference.heroku.com/v1",
+  "popular_models": [],
+  "env_variable": "HEROKU_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise or regional cloud inference."
+}

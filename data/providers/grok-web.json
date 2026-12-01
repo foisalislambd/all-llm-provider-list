@@ -1,0 +1,25 @@
+{
+  "name": "Grok Web (Subscription)",
+  "slug": "grok-web",
+  "aliases": [
+    "gw"
+  ],
+  "category": "Web Cookie",
+  "website": "https://grok.com",
+  "api_base_url": "https://grok.com/rest/app-chat/conversations/new",
+  "popular_models": [
+    "fast",
+    "expert",
+    "heavy",
+    "grok-420-computer-use-sa"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the full grok.com cookie line from DevTools → Application → Cookies. Include both `sso` and `sso-rw` (e.g. `sso=...; sso-rw=...`) — Grok's anti-bot rejects `sso` on its own.",
+  "models": [
+    "fast",
+    "expert",
+    "heavy",
+    "grok-420-computer-use-sa"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Suno",
+  "slug": "suno",
+  "aliases": [],
+  "category": "Image / Video",
+  "website": "https://suno.ai",
+  "api_base_url": "https://studio-api.suno.ai/api/generate/v2",
+  "popular_models": [
+    "chirp-fenix",
+    "chirp-crow",
+    "chirp-v4",
+    "chirp-v3-5"
+  ],
+  "env_variable": "SUNO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Paste session cookie from suno.ai (Clerk auth)",
+  "models": [
+    "chirp-fenix",
+    "chirp-crow",
+    "chirp-v4",
+    "chirp-v3-5"
+  ]
+}

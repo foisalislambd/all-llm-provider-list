@@ -1,0 +1,24 @@
+{
+  "name": "Reka AI",
+  "slug": "reka",
+  "aliases": [
+    "rekaai"
+  ],
+  "category": "Frontier",
+  "website": "https://reka.ai",
+  "api_base_url": "https://api.reka.ai/v1",
+  "popular_models": [
+    "Reka Core",
+    "Reka Flash"
+  ],
+  "env_variable": "REKA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Video, audio & text multimodal",
+  "models": [
+    "reka-core",
+    "reka-flash",
+    "reka-edge",
+    "reka-flash-3",
+    "reka-edge-2603"
+  ]
+}

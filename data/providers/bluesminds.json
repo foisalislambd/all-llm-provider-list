@@ -1,0 +1,45 @@
+{
+  "name": "BluesMinds",
+  "slug": "bluesminds",
+  "aliases": [
+    "bm"
+  ],
+  "category": "Gateway",
+  "website": "https://www.bluesminds.com",
+  "api_base_url": "https://api.bluesminds.com/v1",
+  "popular_models": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "gpt-4.1-nano",
+    "claude-sonnet-4-5"
+  ],
+  "env_variable": "BLUESMINDS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free daily pi credits — supports 200+ models including GPT-4o, GPT-4.1, Claude Sonnet 4.5, Gemini 2.0 Flash, DeepSeek V4, Qwen, Kimi K2; Get your API key at https://www.bluesminds.com — OpenAI-compatible endpoint at https://api.bluesminds.com/v1 with free daily credits. VIP models (Claude Opus 4.5, Gemini 2.5 Pro) consume pi credits.",
+  "models": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "gpt-4.1-nano",
+    "claude-sonnet-4-5",
+    "claude-haiku-4-5",
+    "gemini-2.0-flash",
+    "gemini-2.0-flash-exp",
+    "deepseek-reasoner",
+    "deepseek-chat",
+    "qwen-plus",
+    "qwen-turbo",
+    "kimi-k2",
+    "kimi-k2-thinking",
+    "glm-4.7",
+    "glm-4-flash",
+    "minimax-m2.5",
+    "claude-opus-4-5",
+    "gemini-2.5-pro",
+    "grok-3",
+    "qwen-max"
+  ]
+}

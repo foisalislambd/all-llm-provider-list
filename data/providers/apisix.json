@@ -1,0 +1,14 @@
+{
+  "name": "Apache APISIX",
+  "slug": "apisix",
+  "aliases": [
+    "apisix-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://apisix.apache.org",
+  "api_base_url": "Self-hosted / enterprise",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Self-hosted API gateway. The AI plugins can expose an OpenAI-compatible route."
+}

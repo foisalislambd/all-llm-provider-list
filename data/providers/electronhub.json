@@ -1,0 +1,12 @@
+{
+  "name": "Electron Hub",
+  "slug": "electronhub",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://www.electronhub.ai",
+  "api_base_url": "https://api.electronhub.ai/v1",
+  "popular_models": [],
+  "env_variable": "ELECTRONHUB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: 5 RPM, $0.25 weekly credits and 10 Neutrinos/day for :free models; family budgets also apply.; Create a free API key at https://app.electronhub.ai, then use https://api.electronhub.ai/v1 as the OpenAI-compatible base URL."
+}

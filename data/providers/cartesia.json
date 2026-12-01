@@ -1,0 +1,12 @@
+{
+  "name": "Cartesia",
+  "slug": "cartesia",
+  "aliases": [],
+  "category": "Audio",
+  "website": "https://cartesia.ai",
+  "api_base_url": "https://api.cartesia.ai",
+  "popular_models": [],
+  "env_variable": "CARTESIA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

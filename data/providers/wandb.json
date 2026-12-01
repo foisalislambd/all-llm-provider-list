@@ -1,0 +1,19 @@
+{
+  "name": "Weights & Biases",
+  "slug": "wandb",
+  "aliases": [
+    "weights-and-biases"
+  ],
+  "category": "Gateway",
+  "website": "https://wandb.ai",
+  "api_base_url": "https://api.inference.wandb.ai/v1",
+  "popular_models": [
+    "Model benchmarking"
+  ],
+  "env_variable": "WANDB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Experiment tracking",
+  "models": [
+    "evaluation-registry"
+  ]
+}

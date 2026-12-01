@@ -1,0 +1,20 @@
+{
+  "name": "Inflection",
+  "slug": "inflection",
+  "aliases": [
+    "pi"
+  ],
+  "category": "Frontier",
+  "website": "https://inflection.ai",
+  "api_base_url": "Custom webhooks",
+  "popular_models": [
+    "Pi-series"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Conversational assistant focus",
+  "models": [
+    "inflection-3-pi",
+    "inflection-3-productivity"
+  ]
+}

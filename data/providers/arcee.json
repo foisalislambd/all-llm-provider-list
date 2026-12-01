@@ -1,0 +1,23 @@
+{
+  "name": "Arcee AI",
+  "slug": "arcee",
+  "aliases": [
+    "arceeai",
+    "trinity",
+    "arcee-ai"
+  ],
+  "category": "IaaS",
+  "website": "https://arcee.ai",
+  "api_base_url": "https://conductor.arcee.ai/v1",
+  "popular_models": [
+    "Trinity-Large",
+    "Caller-Large"
+  ],
+  "env_variable": "ARCEE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise fine-tuned models",
+  "models": [
+    "arcee-ai/trinity-large-preview",
+    "arcee-ai/caller-large"
+  ]
+}

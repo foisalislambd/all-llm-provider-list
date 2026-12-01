@@ -1,0 +1,21 @@
+{
+  "name": "Cortecs",
+  "slug": "cortecs",
+  "aliases": [
+    "cortecs-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://cortecs.ai",
+  "api_base_url": "https://api.cortecs.ai/v1",
+  "popular_models": [
+    "kimi-k2-instruct",
+    "gpt-5-mini"
+  ],
+  "env_variable": "CORTECS_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; EU GDPR-compliant LLM router with speed/cost/balanced routing",
+  "models": [
+    "kimi-k2-instruct",
+    "gpt-5-mini"
+  ]
+}

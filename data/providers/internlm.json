@@ -1,0 +1,25 @@
+{
+  "name": "InternLM (Intern-S1)",
+  "slug": "internlm",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://internlm.intern-ai.org.cn",
+  "api_base_url": "https://chat.intern-ai.org.cn/api/v1",
+  "popular_models": [
+    "intern-s1-pro",
+    "intern-s1",
+    "intern-s1-mini",
+    "internvl3.5-latest",
+    "intern-latest"
+  ],
+  "env_variable": "INTERNLM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free monthly quota ~1M input / 3M output tokens (~10 RPM)",
+  "models": [
+    "intern-s1-pro",
+    "intern-s1",
+    "intern-s1-mini",
+    "internvl3.5-latest",
+    "intern-latest"
+  ]
+}

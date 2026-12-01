@@ -1,0 +1,19 @@
+{
+  "name": "LongCat AI",
+  "slug": "longcat",
+  "aliases": [
+    "lc"
+  ],
+  "category": "Frontier",
+  "website": "https://longcat.chat/platform/docs",
+  "api_base_url": "https://api.longcat.chat/openai/v1",
+  "popular_models": [
+    "LongCat-2.0"
+  ],
+  "env_variable": "LONGCAT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free: one-time 10M-token grant after account signup + KYC verification (LongCat-2.0). One-time only — not a recurring daily/monthly allowance.",
+  "models": [
+    "LongCat-2.0"
+  ]
+}

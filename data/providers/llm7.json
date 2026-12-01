@@ -1,0 +1,23 @@
+{
+  "name": "LLM7.io",
+  "slug": "llm7",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://llm7.io",
+  "api_base_url": "https://api.llm7.io/v1",
+  "popular_models": [
+    "gpt-4o-mini-2024-07-18",
+    "gpt-4.1-nano-2025-04-14",
+    "deepseek-r1-0528",
+    "qwen2.5-coder-32b-instruct"
+  ],
+  "env_variable": "LLM7_API_KEY",
+  "openai_compatible": true,
+  "notes": "No signup required - 2 req/s, 20 RPM, 100 req/hr free tier; Use any non-empty key (for example 'unused'). If older built-in models return model_unavailable, use Available Models → Import from /models or Auto-Sync; verified live model: gemini-3.1-flash-lite.; Works without API key (use 'unused' as key). Get free token at token.llm7.io for higher limits.",
+  "models": [
+    "gpt-4o-mini-2024-07-18",
+    "gpt-4.1-nano-2025-04-14",
+    "deepseek-r1-0528",
+    "qwen2.5-coder-32b-instruct"
+  ]
+}

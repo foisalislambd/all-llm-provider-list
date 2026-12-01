@@ -1,0 +1,23 @@
+{
+  "name": "AkashML",
+  "slug": "akashml",
+  "aliases": [
+    "akash"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://akash.network",
+  "api_base_url": "https://api.akashml.com/v1",
+  "popular_models": [
+    "Llama 3",
+    "Qwen",
+    "DeepSeek"
+  ],
+  "env_variable": "AKASHML_API_KEY",
+  "openai_compatible": true,
+  "notes": "Decentralized GPU marketplace",
+  "models": [
+    "llama-3.3-70b-instruct",
+    "qwen2.5-72b-instruct",
+    "deepseek-r1"
+  ]
+}

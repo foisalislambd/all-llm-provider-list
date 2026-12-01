@@ -1,0 +1,30 @@
+{
+  "name": "OpenVecta",
+  "slug": "openvecta",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://openvecta.com",
+  "api_base_url": "https://api.openvecta.com/v1",
+  "popular_models": [
+    "glm-4.7-flash",
+    "claude-sonnet-4.6",
+    "deepseek-v4-flash",
+    "gpt-oss-120b",
+    "gemma-4-31b",
+    "kimi-k2.6"
+  ],
+  "env_variable": "OPENVECTA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free credits on signup for OpenAI-compatible inference across LLMs, embeddings, and reasoning models",
+  "models": [
+    "glm-4.7-flash",
+    "claude-sonnet-4.6",
+    "deepseek-v4-flash",
+    "gpt-oss-120b",
+    "gemma-4-31b",
+    "kimi-k2.6",
+    "llama-3.3-70b-instruct",
+    "llama-4-maverick",
+    "nemotron-3-super-120b"
+  ]
+}

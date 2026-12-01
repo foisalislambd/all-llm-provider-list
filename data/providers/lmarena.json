@@ -1,0 +1,14 @@
+{
+  "name": "Arena (Free)",
+  "slug": "lmarena",
+  "aliases": [
+    "lma"
+  ],
+  "category": "Web Cookie",
+  "website": "https://arena.ai",
+  "api_base_url": "https://arena.ai/nextjs-api/stream/create-evaluation",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free model comparison platform (formerly LMArena) at arena.ai — Direct-chat catalog of chat models (GPT, Claude, Gemini, Llama, …). No subscription required.; Paste the full Cookie header from arena.ai (DevTools → Network → request → Cookie). Include arena-auth-prod-v1.0/.1… and cf_clearance/__cf_bm when present.; if Arena still 403s, set providerSpecificData.recaptchaV3Toke…"
+}

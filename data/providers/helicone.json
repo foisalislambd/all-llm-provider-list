@@ -1,0 +1,15 @@
+{
+  "name": "Helicone",
+  "slug": "helicone",
+  "aliases": [
+    "helicone-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://helicone.ai",
+  "api_base_url": "https://ai-gateway.helicone.ai/v1",
+  "popular_models": [],
+  "env_variable": "HELICONE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Observability-first AI gateway",
+  "models": []
+}

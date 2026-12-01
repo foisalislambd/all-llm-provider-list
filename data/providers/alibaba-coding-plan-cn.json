@@ -1,0 +1,34 @@
+{
+  "name": "Alibaba Coding Plan (China)",
+  "slug": "alibaba-coding-plan-cn",
+  "aliases": [
+    "dashscope-coding-plan-cn"
+  ],
+  "category": "Frontier",
+  "website": "https://help.aliyun.com/zh/model-studio/coding-plan",
+  "api_base_url": "https://coding.dashscope.aliyuncs.com/v1",
+  "popular_models": [
+    "qwen3.7-max",
+    "qwen3-coder-next",
+    "qwen3.5-plus",
+    "glm-5",
+    "kimi-k2.5"
+  ],
+  "env_variable": "ALIBABA_CODING_PLAN_CN_API_KEY",
+  "openai_compatible": true,
+  "notes": "China Alibaba Model Studio coding-plan endpoint.",
+  "models": [
+    "qwen3.7-max",
+    "qwen3-coder-next",
+    "qwen3.5-plus",
+    "glm-5",
+    "kimi-k2.5",
+    "qwen3-max-2026-01-23",
+    "qwen3.6-flash",
+    "qwen3-coder-plus",
+    "MiniMax-M2.5",
+    "glm-4.7",
+    "qwen3.6-plus",
+    "qwen3.7-plus"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Infermatic",
+  "slug": "infermatic",
+  "aliases": [
+    "totalgpt"
+  ],
+  "category": "IaaS",
+  "website": "https://infermatic.ai",
+  "api_base_url": "https://api.totalgpt.ai",
+  "popular_models": [
+    "Rocinante",
+    "Midnight Miqu",
+    "Llama"
+  ],
+  "env_variable": "INFERMATIC_API_KEY",
+  "openai_compatible": true,
+  "notes": "Flat-rate community checkpoints",
+  "models": [
+    "rocinante-12b",
+    "midnight-miqu-70b",
+    "llama-3.3-70b-instruct"
+  ]
+}

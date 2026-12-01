@@ -1,0 +1,46 @@
+{
+  "name": "Google Vertex AI",
+  "slug": "vertex-ai",
+  "aliases": [
+    "gcp",
+    "google-vertex-ai",
+    "vertex"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://cloud.google.com/vertex-ai",
+  "api_base_url": "https://us-central1-aiplatform.googleapis.com/v1/projects",
+  "popular_models": [
+    "Gemini",
+    "Claude",
+    "partner models"
+  ],
+  "env_variable": "GOOGLE_APPLICATION_CREDENTIALS",
+  "openai_compatible": true,
+  "notes": "VPC, IAM, enterprise procurement",
+  "models": [
+    "gemini-3.5-pro",
+    "gemini-3.1-pro",
+    "gemini-2.5-flash",
+    "claude-sonnet-4-6",
+    "llama-3.3-70b",
+    "gemini-3.1-pro-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-3-flash-preview",
+    "gemma-4-31b-it",
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4-Pro",
+    "Qwen3.6-35B-A3B",
+    "GLM-5.1-FP8",
+    "claude-fable-5-1",
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5-v2",
+    "claude-sonnet-4-5",
+    "claude-opus-4-5",
+    "claude-haiku-4-5"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Conol (Unofficial/Experimental)",
+  "slug": "conol-web",
+  "aliases": [
+    "cnl"
+  ],
+  "category": "Web Cookie",
+  "website": "https://conol.ai",
+  "api_base_url": "https://conol.ai/api/sessions",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Use browser sign-in, or paste the full Cookie header from conol.ai. The __Secure-better-auth.session_token cookie is required."
+}

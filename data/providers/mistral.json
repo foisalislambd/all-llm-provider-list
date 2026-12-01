@@ -1,0 +1,31 @@
+{
+  "name": "Mistral AI",
+  "slug": "mistral",
+  "aliases": [
+    "mistralai"
+  ],
+  "category": "Frontier",
+  "website": "https://console.mistral.ai",
+  "api_base_url": "https://api.mistral.ai/v1",
+  "popular_models": [
+    "Mistral Medium 3.5",
+    "Mistral Small 4",
+    "Ministral 3"
+  ],
+  "env_variable": "MISTRAL_API_KEY",
+  "openai_compatible": true,
+  "notes": "EU-hosted; generous experiment tier",
+  "models": [
+    "mistral-large-latest",
+    "mistral-medium-latest",
+    "mistral-small-latest",
+    "ministral-3b-latest",
+    "ministral-8b-latest",
+    "codestral-latest",
+    "pixtral-large-latest",
+    "mistral-embed",
+    "mistral-moderation-latest",
+    "mistral-medium-3-5",
+    "devstral-latest"
+  ]
+}

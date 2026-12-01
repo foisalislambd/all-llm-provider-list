@@ -1,0 +1,14 @@
+{
+  "name": "MLX-LM",
+  "slug": "mlx-lm",
+  "aliases": [
+    "mlx-lm-server"
+  ],
+  "category": "Local",
+  "website": "https://github.com/ml-explore/mlx-lm",
+  "api_base_url": "http://localhost:8080/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Generic mlx_lm.server on port 8080. Separate from the MLX Gemma and MLX Qwen entries, which use their own ports."
+}

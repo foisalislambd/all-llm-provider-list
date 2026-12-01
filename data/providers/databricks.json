@@ -1,0 +1,12 @@
+{
+  "name": "Databricks",
+  "slug": "databricks",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.databricks.com",
+  "api_base_url": "https://adb-0000000000000000.0.azuredatabricks.net/serving-endpoints",
+  "popular_models": [],
+  "env_variable": "DATABRICKS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise or regional cloud inference."
+}

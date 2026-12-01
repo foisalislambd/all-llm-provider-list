@@ -1,0 +1,14 @@
+{
+  "name": "Runway",
+  "slug": "runwayml",
+  "aliases": [
+    "runway"
+  ],
+  "category": "Image / Video",
+  "website": "https://docs.dev.runwayml.com",
+  "api_base_url": "https://api.dev.runwayml.com/v1",
+  "popular_models": [],
+  "env_variable": "RUNWAYML_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use your Runway API key in Authorization: Bearer <key>.; Runway video generation is task-based."
+}

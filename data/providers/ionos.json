@@ -1,0 +1,21 @@
+{
+  "name": "IONOS AI Model Hub",
+  "slug": "ionos",
+  "aliases": [
+    "ionos-cloud"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://docs.ionos.com/cloud/ai/ai-model-hub/how-tos/tool-integration",
+  "api_base_url": "https://openai.inference.de-txl.ionos.com/v1",
+  "popular_models": [
+    "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "openGPT-X/Teuken-7B-instruct-commercial"
+  ],
+  "env_variable": "IONOS_API_TOKEN",
+  "openai_compatible": true,
+  "notes": "IONOS Cloud OpenAI-compatible Model Hub in Germany.",
+  "models": [
+    "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "openGPT-X/Teuken-7B-instruct-commercial"
+  ]
+}

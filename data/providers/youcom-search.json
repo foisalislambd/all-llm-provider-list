@@ -1,0 +1,12 @@
+{
+  "name": "You.com Search",
+  "slug": "youcom-search",
+  "aliases": [],
+  "category": "Search",
+  "website": "https://you.com/business/api",
+  "api_base_url": "https://api.ydc-index.io",
+  "popular_models": [],
+  "env_variable": "YOUCOM_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "X-API-Key from the You.com platform dashboard"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Xiaomi MiMo Token Plan",
+  "slug": "xiaomi-mimo-token-plan",
+  "aliases": [
+    "mimotp"
+  ],
+  "category": "Frontier",
+  "website": "https://mimo.mi.com",
+  "api_base_url": "https://token-plan-sgp.xiaomimimo.com/v1",
+  "popular_models": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5"
+  ],
+  "env_variable": "XIAOMI_MIMO_TOKEN_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API.",
+  "models": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5"
+  ]
+}

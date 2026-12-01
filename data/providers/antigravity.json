@@ -1,0 +1,12 @@
+{
+  "name": "Antigravity",
+  "slug": "antigravity",
+  "aliases": [],
+  "category": "OAuth",
+  "website": "https://antigravity.google",
+  "api_base_url": "OAuth (provider-specific)",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "OAuth / IDE subscription. Sign in through the official CLI or app; no separate API key in most cases."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Empower",
+  "slug": "empower",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://docs.empower.dev",
+  "api_base_url": "https://api.empower.dev/v1",
+  "popular_models": [],
+  "env_variable": "EMPOWER_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key for the Empower OpenAI-compatible endpoint.; Empower exposes OpenAI-compatible chat on https://app.empower.dev/api/v1 with tool-calling support on empower-functions."
+}

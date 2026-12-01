@@ -1,0 +1,14 @@
+{
+  "name": "v0 (Vercel)",
+  "slug": "v0-vercel",
+  "aliases": [
+    "v0"
+  ],
+  "category": "Specialized",
+  "website": "https://v0.dev",
+  "api_base_url": "https://api.v0.dev/v1",
+  "popular_models": [],
+  "env_variable": "V0_VERCEL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized API. See official docs for setup."
+}

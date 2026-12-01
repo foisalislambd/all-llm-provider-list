@@ -1,0 +1,19 @@
+{
+  "name": "Phala",
+  "slug": "phala",
+  "aliases": [
+    "phalanetwork"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://phala.network",
+  "api_base_url": "POST /v1/chat/completions",
+  "popular_models": [
+    "unsloth/Qwen2.5-72B-Instruct"
+  ],
+  "env_variable": "PHALA_API_KEY",
+  "openai_compatible": false,
+  "notes": "TEE confidential execution",
+  "models": [
+    "unsloth/Qwen2.5-72B-Instruct"
+  ]
+}

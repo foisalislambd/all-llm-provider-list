@@ -1,0 +1,27 @@
+{
+  "name": "StepFun Step Plan (China)",
+  "slug": "stepfun-step-plan",
+  "aliases": [
+    "step-plan-cn"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+  "api_base_url": "https://api.stepfun.com/step_plan/v1",
+  "popular_models": [
+    "step-5-preview",
+    "step-router-v1",
+    "step-3.5-flash-2603",
+    "step-3.5-flash",
+    "step-3.7-flash"
+  ],
+  "env_variable": "STEPFUN_STEP_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "StepFun Step Plan on the China platform.",
+  "models": [
+    "step-5-preview",
+    "step-router-v1",
+    "step-3.5-flash-2603",
+    "step-3.5-flash",
+    "step-3.7-flash"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Infercom",
+  "slug": "infercom",
+  "aliases": [
+    "infercom-ai"
+  ],
+  "category": "IaaS",
+  "website": "https://api.infercom.ai",
+  "api_base_url": "https://api.infercom.ai/v1",
+  "popular_models": [
+    "DeepSeek-V3.1",
+    "DeepSeek-V3.2",
+    "Meta-Llama-3.3-70B-Instruct",
+    "MiniMax-M2.7",
+    "gemma-4-31B-it"
+  ],
+  "env_variable": "INFERCOM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Infercom hosted OpenAI-compatible inference.",
+  "models": [
+    "DeepSeek-V3.1",
+    "DeepSeek-V3.2",
+    "E5-Mistral-7B-Instruct",
+    "Meta-Llama-3.3-70B-Instruct",
+    "MiniMax-M2.7",
+    "Whisper-Large-v3",
+    "gemma-4-31B-it",
+    "gpt-oss-120b"
+  ]
+}

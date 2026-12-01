@@ -1,0 +1,31 @@
+{
+  "name": "Muse Code (Meta)",
+  "slug": "muse-code",
+  "aliases": [
+    "mc"
+  ],
+  "category": "Local",
+  "website": "https://github.com/meta-llama/llama-stack",
+  "api_base_url": "http://localhost:8321/v1",
+  "popular_models": [
+    "llama-4-maverick",
+    "llama-4-scout",
+    "llama-3.3-70b",
+    "llama-3.1-405b",
+    "llama-3.1-70b",
+    "llama-3.1-8b"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Use your META_API_KEY env var as a Bearer token. Muse Code CLI uses the OpenAI Responses API wire format (POST /responses).; Muse Code is OpenAI-compatible.",
+  "models": [
+    "llama-4-maverick",
+    "llama-4-scout",
+    "llama-3.3-70b",
+    "llama-3.1-405b",
+    "llama-3.1-70b",
+    "llama-3.1-8b",
+    "llama-3.2-90b-vision",
+    "llama-3.2-11b-vision"
+  ]
+}

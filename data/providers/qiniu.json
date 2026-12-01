@@ -1,0 +1,12 @@
+{
+  "name": "Qiniu",
+  "slug": "qiniu",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.qiniu.com",
+  "api_base_url": "https://api.qnaigc.com/v1",
+  "popular_models": [],
+  "env_variable": "QINIU_API_KEY",
+  "openai_compatible": true,
+  "notes": "Create a Qiniu AI inference API key at https://portal.qiniu.com/ai-inference/api-key, then paste it here as a Bearer token. OpenAI-compatible endpoint at https://api.qnaigc.com/v1, proxying DeepSeek, Claude, Kimi and more behind one key."
+}

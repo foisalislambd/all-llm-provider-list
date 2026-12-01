@@ -1,0 +1,27 @@
+{
+  "name": "Token Kiosk",
+  "slug": "token-kiosk",
+  "aliases": [
+    "tk"
+  ],
+  "category": "Gateway",
+  "website": "https://agent-router.gaib.ai",
+  "api_base_url": "https://agent-router.gaib.ai/v1",
+  "popular_models": [
+    "claude-3-5-sonnet",
+    "deepseek-v3",
+    "deepseek-r1",
+    "kimi-k1.5",
+    "minimax-m6"
+  ],
+  "env_variable": "TOKEN_KIOSK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Use your Token Kiosk API key in Authorization: Bearer <key>. Fully OpenAI-compatible gateway. API base URL: https://agent-router.gaib.ai/v1.; Token Kiosk is a multi-provider agent LLM routing infrastructure exposing an OpenAI-compatible endpoint at https://agent-router.gaib.ai/v1/chat/completions with auto-fallback and latency routing.",
+  "models": [
+    "claude-3-5-sonnet",
+    "deepseek-v3",
+    "deepseek-r1",
+    "kimi-k1.5",
+    "minimax-m6"
+  ]
+}

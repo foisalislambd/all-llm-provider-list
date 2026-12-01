@@ -1,0 +1,41 @@
+{
+  "name": "SCNet Token Plan",
+  "slug": "scnet",
+  "aliases": [
+    "scnet-cn"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html",
+  "api_base_url": "https://api.scnet.cn/api/llm/v1",
+  "popular_models": [
+    "DeepSeek-V4-Flash-0731",
+    "Kimi-K2.6",
+    "MiniMax-M3",
+    "GLM-5.1",
+    "GLM-5.2"
+  ],
+  "env_variable": "SCNET_API_KEY",
+  "openai_compatible": true,
+  "notes": "China SCNet supercomputing token-plan LLM API.",
+  "models": [
+    "DeepSeek-V4-Flash-0731",
+    "Kimi-K2.6",
+    "MiniMax-M3",
+    "GLM-5.1",
+    "GLM-5.2",
+    "Qwen3.8-Max",
+    "Kimi-K3",
+    "DeepSeek-V4-Pro-0813",
+    "DeepSeek-V4.1-Flash",
+    "DeepSeek-V4-Flash",
+    "GLM-5",
+    "GLM-5.3-Flash",
+    "DeepSeek-V4-Pro",
+    "Qwen3.8-Flash",
+    "MiniMax-M2.5",
+    "MiniMax-M2.7",
+    "GLM-5.3",
+    "Kimi-K2.7-Code",
+    "Kimi-K2.5"
+  ]
+}

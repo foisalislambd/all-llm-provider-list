@@ -1,0 +1,12 @@
+{
+  "name": "XInference",
+  "slug": "xinference",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://inference.readthedocs.io",
+  "api_base_url": "http://localhost:9997/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the local XInference OpenAI-compatible base URL (default: http://localhost:9997/v1)."
+}

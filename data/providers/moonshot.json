@@ -1,0 +1,28 @@
+{
+  "name": "Moonshot AI",
+  "slug": "moonshot",
+  "aliases": [
+    "kimi",
+    "moonshot-ai",
+    "moonshotai"
+  ],
+  "category": "Gateway",
+  "website": "https://api.moonshot.ai/v1",
+  "api_base_url": "https://api.moonshot.ai/v1",
+  "popular_models": [
+    "kimi-k2.7-code",
+    "kimi-k2.6"
+  ],
+  "env_variable": "MOONSHOT_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party Kimi gateway",
+  "models": [
+    "kimi-k2.7-code",
+    "kimi-k2.6",
+    "kimi-k2.5",
+    "moonshot-v1-128k",
+    "moonshot-v1-32k",
+    "moonshot-v1-8k",
+    "KIMI_K3_MODEL"
+  ]
+}

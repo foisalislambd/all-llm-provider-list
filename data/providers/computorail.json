@@ -1,0 +1,19 @@
+{
+  "name": "Computorail",
+  "slug": "computorail",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://computorail.com",
+  "api_base_url": "https://api.computorail.net/v1",
+  "popular_models": [
+    "gpt-5.5",
+    "claude-sonnet-4-6"
+  ],
+  "env_variable": "COMPUTORAIL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Multi-provider API aggregator. The OpenAI-compatible base includes /v1; the Anthropic Messages base is https://api.computorail.net without /v1. Model availability and supported features vary by route. Docs: https://docs.computorail.com/en/docs/api Pricing: https://computorail.com/pricing",
+  "models": [
+    "gpt-5.5",
+    "claude-sonnet-4-6"
+  ]
+}

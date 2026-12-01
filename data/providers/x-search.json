@@ -1,0 +1,14 @@
+{
+  "name": "X Search (Grok)",
+  "slug": "x-search",
+  "aliases": [
+    "x_search"
+  ],
+  "category": "Search",
+  "website": "https://docs.x.ai/developers/tools/x-search",
+  "api_base_url": "https://api.x.ai/v1",
+  "popular_models": [],
+  "env_variable": "X_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "SuperGrok OAuth (xai-oauth) or xAI API key. This is Grok X Search, not the X Developer MCP."
+}

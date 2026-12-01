@@ -1,0 +1,19 @@
+{
+  "name": "OpenAdapter",
+  "slug": "openadapter",
+  "aliases": [
+    "oad"
+  ],
+  "category": "Gateway",
+  "website": "https://openadapter.dev",
+  "api_base_url": "https://api.openadapter.in/v1",
+  "popular_models": [
+    "glm-4.7"
+  ],
+  "env_variable": "OPENADAPTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free tier with a generous quota and no credit card — 15+ open-source models with daily quota. Get your API key at https://dashboard.openadapter.in.; Use your OpenAdapter API key in Authorization: Bearer sk-cv-<key>. Fully OpenAI-compatible. API base URL: https://api.openadapter.in/v1.; OpenAdapter exposes an OpenAI-compatible chat completions endpoint at https://api.openadapter.in/v1/chat/completions, aggregating…",
+  "models": [
+    "glm-4.7"
+  ]
+}

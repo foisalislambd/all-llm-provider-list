@@ -1,0 +1,12 @@
+{
+  "name": "IBM watsonx.ai Gateway",
+  "slug": "watsonx",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.ibm.com/products/watsonx-ai",
+  "api_base_url": "https://us-south.ml.cloud.ibm.com/ml/v1",
+  "popular_models": [],
+  "env_variable": "WATSONX_API_KEY",
+  "openai_compatible": false,
+  "notes": "Use your watsonx bearer token. Base URL can be https://<region>.ml.cloud.ibm.com/ml/gateway/v1/ or a self-managed /ml/gateway/v1 endpoint.; The watsonx model gateway exposes OpenAI-compatible /chat/completions and /models under /ml/gateway/v1."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lemonade Server",
+  "slug": "lemonade",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://lemonade-server.ai",
+  "api_base_url": "http://localhost:13305/api/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "API key optional. Configure the local Lemonade OpenAI-compatible base URL (default: http://localhost:13305/api/v1)."
+}

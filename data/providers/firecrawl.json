@@ -1,0 +1,14 @@
+{
+  "name": "Firecrawl",
+  "slug": "firecrawl",
+  "aliases": [
+    "fc"
+  ],
+  "category": "Search",
+  "website": "https://firecrawl.dev",
+  "api_base_url": "https://api.firecrawl.dev/v1",
+  "popular_models": [],
+  "env_variable": "FIRECRAWL_API_KEY",
+  "openai_compatible": false,
+  "notes": "API key from firecrawl.dev/app/api-keys (or set your self-hosted Firecrawl base URL); Free tier: 1,000 credits/month. Powers /v1/web/fetch and /v1/search."
+}

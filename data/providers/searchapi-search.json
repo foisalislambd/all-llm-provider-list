@@ -1,0 +1,14 @@
+{
+  "name": "SearchAPI",
+  "slug": "searchapi-search",
+  "aliases": [
+    "searchapi"
+  ],
+  "category": "Search",
+  "website": "https://www.searchapi.io/docs/google",
+  "api_base_url": "https://www.searchapi.io/api/v1/search",
+  "popular_models": [],
+  "env_variable": "SEARCHAPI_KEY",
+  "openai_compatible": false,
+  "notes": "API key from SearchAPI (query param or Bearer auth)"
+}

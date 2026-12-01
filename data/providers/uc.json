@@ -1,0 +1,14 @@
+{
+  "name": "UC (uncensored.com)",
+  "slug": "uc",
+  "aliases": [
+    "ucn"
+  ],
+  "category": "Web Cookie",
+  "website": "https://uncensored.com",
+  "api_base_url": "https://internal-6.pubyar.com",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Sign in once with an email code to bootstrap a UC (uncensored.com) subscription session.; you only re-run the email login about once a month when the subscription session rolls over."
+}

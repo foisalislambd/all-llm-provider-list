@@ -1,0 +1,17 @@
+{
+  "name": "MLX Qwen 3.8 27B",
+  "slug": "mlx-qwen",
+  "aliases": [],
+  "category": "Local",
+  "website": "https://github.com/ml-explore/mlx",
+  "api_base_url": "http://localhost:${MLX_QWEN_PORT}/v1",
+  "popular_models": [
+    "maglun/Qwen3.8-27B-MLX-Mixed-3.80bpw"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "No API key required. Runs mlx-lm server locally on port 11436. Requires uv and mlx-lm installed. Model: maglun/Qwen3.8-27B-MLX-Mixed-3.80bpw (~13.1GB peak memory).",
+  "models": [
+    "maglun/Qwen3.8-27B-MLX-Mixed-3.80bpw"
+  ]
+}

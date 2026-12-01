@@ -1,0 +1,29 @@
+{
+  "name": "ChatGPT Web (Clean Room)",
+  "slug": "chatgpt-web",
+  "aliases": [],
+  "category": "Web Cookie",
+  "website": "https://chatgpt.com",
+  "api_base_url": "https://chatgpt.com",
+  "popular_models": [
+    "gpt-5-6",
+    "gpt-5-6-thinking",
+    "gpt-5-6-pro",
+    "gpt-5.6-luna-free",
+    "gpt-5.6-luna-free-thinking",
+    "gpt-5-5-instant"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste Playwright-compatible storage-state JSON exported from a logged-in chatgpt.com browser context. Cookie headers and individual token values are not accepted.",
+  "models": [
+    "gpt-5-6",
+    "gpt-5-6-thinking",
+    "gpt-5-6-pro",
+    "gpt-5.6-luna-free",
+    "gpt-5.6-luna-free-thinking",
+    "gpt-5-5-instant",
+    "gpt-5-5-thinking",
+    "gpt-5-5-pro"
+  ]
+}

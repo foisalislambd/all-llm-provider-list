@@ -1,0 +1,14 @@
+{
+  "name": "Nimble Search",
+  "slug": "nimble-search",
+  "aliases": [
+    "nimble"
+  ],
+  "category": "Search",
+  "website": "https://docs.nimbleway.com/nimble-sdk/web-tools/search",
+  "api_base_url": "https://api.webit.live",
+  "popular_models": [],
+  "env_variable": "NIMBLE_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key from the Nimble dashboard"
+}

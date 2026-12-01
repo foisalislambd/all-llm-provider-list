@@ -1,0 +1,29 @@
+{
+  "name": "OrcaRouter",
+  "slug": "orcarouter",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://www.orcarouter.ai",
+  "api_base_url": "https://api.orcarouter.ai/v1",
+  "popular_models": [
+    "orcarouter/auto",
+    "openai/gpt-5.5",
+    "google/gemini-3.6-flash",
+    "anthropic/claude-opus-4.8",
+    "grok/grok-4.3",
+    "deepseek/deepseek-v4-pro"
+  ],
+  "env_variable": "ORCAROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Create an API key (starts with sk-orca-) at https://www.orcarouter.ai, then paste it as a Bearer token. OpenAI-compatible endpoint at https://api.orcarouter.ai/v1.",
+  "models": [
+    "orcarouter/auto",
+    "openai/gpt-5.5",
+    "google/gemini-3.6-flash",
+    "anthropic/claude-opus-4.8",
+    "grok/grok-4.3",
+    "deepseek/deepseek-v4-pro",
+    "minimax/minimax-m2.7",
+    "qwen/qwen3.7-max"
+  ]
+}

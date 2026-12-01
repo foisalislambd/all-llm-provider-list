@@ -1,0 +1,26 @@
+{
+  "name": "NLP Cloud",
+  "slug": "nlpcloud",
+  "aliases": [
+    "nlp-cloud",
+    "nlpc"
+  ],
+  "category": "Specialized",
+  "website": "https://nlpcloud.com",
+  "api_base_url": "https://api.nlpcloud.io/v1",
+  "popular_models": [
+    "finetuned-llama-3-70b",
+    "chatdolphin"
+  ],
+  "env_variable": "NLP_CLOUD_API_KEY",
+  "openai_compatible": false,
+  "notes": "NER, summarization, chat; custom API format",
+  "models": [
+    "finetuned-llama-3-70b",
+    "chatdolphin",
+    "bart-large-cnn",
+    "dolphin",
+    "llama-3-1-405b",
+    "llama-3-8b-instruct"
+  ]
+}

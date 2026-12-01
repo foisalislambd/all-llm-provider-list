@@ -1,0 +1,12 @@
+{
+  "name": "Free.ai",
+  "slug": "free-ai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://free.ai",
+  "api_base_url": "https://api.free.ai/v1/chat",
+  "popular_models": [],
+  "env_variable": "FREE_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "30,000 tokens/day cover self-hosted models after email verification. Usage beyond the pool can bill at raw cost, and premium external models are paid.; Create an sk-free- key, then use the nonstandard but OpenAI-shaped https://api.free.ai/v1/chat/ endpoint. Select a self-hosted zero-price model to stay within the free pool."
+}

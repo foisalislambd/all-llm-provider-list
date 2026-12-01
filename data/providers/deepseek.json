@@ -1,0 +1,25 @@
+{
+  "name": "DeepSeek",
+  "slug": "deepseek",
+  "aliases": [
+    "deep-seek",
+    "ds"
+  ],
+  "category": "Frontier",
+  "website": "https://platform.deepseek.com",
+  "api_base_url": "https://api.deepseek.com/v1",
+  "popular_models": [
+    "DeepSeek-V4-Pro",
+    "DeepSeek-V4-Flash",
+    "DeepSeek-R1"
+  ],
+  "env_variable": "DEEPSEEK_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI + Anthropic format; context caching",
+  "models": [
+    "deepseek-chat",
+    "deepseek-reasoner",
+    "deepseek-v4-pro",
+    "deepseek-v4-flash"
+  ]
+}

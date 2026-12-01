@@ -1,0 +1,20 @@
+{
+  "name": "OpenRouter",
+  "slug": "openrouter",
+  "aliases": [
+    "openrouter-ai",
+    "or"
+  ],
+  "category": "Gateway",
+  "website": "https://openrouter.ai",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "popular_models": [
+    "auto"
+  ],
+  "env_variable": "OPENROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Auto fallback & provider selection",
+  "models": [
+    "auto"
+  ]
+}

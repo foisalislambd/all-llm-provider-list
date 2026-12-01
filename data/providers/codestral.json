@@ -1,0 +1,12 @@
+{
+  "name": "Codestral",
+  "slug": "codestral",
+  "aliases": [],
+  "category": "Frontier",
+  "website": "https://mistral.ai",
+  "api_base_url": "https://codestral.mistral.ai/v1",
+  "popular_models": [],
+  "env_variable": "CODESTRAL_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

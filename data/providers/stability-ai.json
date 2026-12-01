@@ -1,0 +1,14 @@
+{
+  "name": "Stability AI",
+  "slug": "stability-ai",
+  "aliases": [
+    "stability"
+  ],
+  "category": "Image / Video",
+  "website": "https://stability.ai",
+  "api_base_url": "https://api.stability.ai",
+  "popular_models": [],
+  "env_variable": "STABILITY_AI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image or video generation API."
+}

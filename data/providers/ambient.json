@@ -1,0 +1,25 @@
+{
+  "name": "Ambient",
+  "slug": "ambient",
+  "aliases": [
+    "ambient-xyz"
+  ],
+  "category": "IaaS",
+  "website": "https://ambient.xyz",
+  "api_base_url": "https://api.ambient.xyz/v1",
+  "popular_models": [
+    "z-ai/glm-5.2",
+    "qwen/qwen3.6-27b",
+    "qwen/qwen3.8-27b",
+    "ambient/large"
+  ],
+  "env_variable": "AMBIENT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Ambient.xyz hosted inference.",
+  "models": [
+    "z-ai/glm-5.2",
+    "qwen/qwen3.6-27b",
+    "qwen/qwen3.8-27b",
+    "ambient/large"
+  ]
+}

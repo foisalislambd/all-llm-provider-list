@@ -1,0 +1,40 @@
+{
+  "name": "Vertex AI Partners",
+  "slug": "vertex-partner",
+  "aliases": [
+    "vp"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://cloud.google.com/vertex-ai",
+  "api_base_url": "https://us-central1-aiplatform.googleapis.com/v1/projects",
+  "popular_models": [
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4-Pro",
+    "Qwen3.6-35B-A3B",
+    "GLM-5.1-FP8",
+    "claude-fable-5-1",
+    "claude-fable-5"
+  ],
+  "env_variable": "VERTEX_PARTNER_API_KEY",
+  "openai_compatible": false,
+  "notes": "Provide the same Service Account JSON used for Vertex AI partner models.",
+  "models": [
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4-Pro",
+    "Qwen3.6-35B-A3B",
+    "GLM-5.1-FP8",
+    "claude-fable-5-1",
+    "claude-fable-5",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-6",
+    "claude-sonnet-4-5-v2",
+    "claude-sonnet-4-5",
+    "claude-sonnet-4",
+    "claude-opus-4-5",
+    "claude-haiku-4-5"
+  ]
+}

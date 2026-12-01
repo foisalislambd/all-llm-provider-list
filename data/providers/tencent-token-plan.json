@@ -1,0 +1,21 @@
+{
+  "name": "Tencent Token Plan",
+  "slug": "tencent-token-plan",
+  "aliases": [
+    "lkeap-token-plan"
+  ],
+  "category": "Frontier",
+  "website": "https://cloud.tencent.com/document/product/1823/130060",
+  "api_base_url": "https://api.lkeap.cloud.tencent.com/plan/v3",
+  "popular_models": [
+    "hy3",
+    "hy4-preview"
+  ],
+  "env_variable": "TENCENT_TOKEN_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Tencent Cloud token-plan endpoint (LKEAP).",
+  "models": [
+    "hy3",
+    "hy4-preview"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Parasail",
+  "slug": "parasail",
+  "aliases": [],
+  "category": "Sovereign / Cloud",
+  "website": "https://parasail.io",
+  "api_base_url": "https://api.saas.parasail.io/v1",
+  "popular_models": [
+    "DeepSeek-R1",
+    "QwenCoder 32B"
+  ],
+  "env_variable": "PARASAIL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Serverless + dedicated instances",
+  "models": [
+    "deepseek-r1",
+    "qwen-coder-32b"
+  ]
+}

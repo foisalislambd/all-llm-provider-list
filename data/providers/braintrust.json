@@ -1,0 +1,21 @@
+{
+  "name": "Braintrust AI Gateway",
+  "slug": "braintrust",
+  "aliases": [
+    "braintrust-gateway"
+  ],
+  "category": "Gateway",
+  "website": "https://www.braintrust.dev/docs/deploy/gateway",
+  "api_base_url": "https://gateway.braintrust.dev/v1",
+  "popular_models": [
+    "claude-haiku-4-5",
+    "claude-sonnet-4-5"
+  ],
+  "env_variable": "BRAINTRUST_API_KEY",
+  "openai_compatible": true,
+  "notes": "Hosted Braintrust gateway for multi-provider models, caching, and logs.",
+  "models": [
+    "claude-haiku-4-5",
+    "claude-sonnet-4-5"
+  ]
+}

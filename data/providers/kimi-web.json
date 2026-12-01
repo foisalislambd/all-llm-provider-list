@@ -1,0 +1,19 @@
+{
+  "name": "Kimi Web",
+  "slug": "kimi-web",
+  "aliases": [],
+  "category": "Web Cookie",
+  "website": "https://www.kimi.ai",
+  "api_base_url": "https://www.kimi.ai",
+  "popular_models": [
+    "k3",
+    "k2d6"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste access_token from www.kimi.ai DevTools → Application → Local Storage. A legacy kimi-auth cookie is also accepted.",
+  "models": [
+    "k3",
+    "k2d6"
+  ]
+}

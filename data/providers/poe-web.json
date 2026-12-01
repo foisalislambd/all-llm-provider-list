@@ -1,0 +1,12 @@
+{
+  "name": "Poe Web (Subscription)",
+  "slug": "poe-web",
+  "aliases": [],
+  "category": "Web Cookie",
+  "website": "https://poe.com",
+  "api_base_url": "Web cookie / browser session",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Paste your p-b cookie value from poe.com (DevTools → Application → Cookies → p-b)"
+}

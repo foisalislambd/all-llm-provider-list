@@ -1,0 +1,28 @@
+{
+  "name": "DInference",
+  "slug": "dinference",
+  "aliases": [
+    "d-inference"
+  ],
+  "category": "IaaS",
+  "website": "https://dinference.com",
+  "api_base_url": "https://api.dinference.com/v1",
+  "popular_models": [
+    "glm-5",
+    "minimax-m2.5",
+    "glm-4.7",
+    "glm-5.2",
+    "glm-5.1"
+  ],
+  "env_variable": "DINFERENCE_API_KEY",
+  "openai_compatible": true,
+  "notes": "DInference hosted chat models.",
+  "models": [
+    "glm-5",
+    "minimax-m2.5",
+    "glm-4.7",
+    "glm-5.2",
+    "glm-5.1",
+    "gpt-oss-120b"
+  ]
+}

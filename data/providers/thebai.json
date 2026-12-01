@@ -1,0 +1,12 @@
+{
+  "name": "TheB.AI",
+  "slug": "thebai",
+  "aliases": [],
+  "category": "Aggregator",
+  "website": "https://theb.ai",
+  "api_base_url": "https://api.theb.ai/v1",
+  "popular_models": [],
+  "env_variable": "THEBAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Bearer API key for the TheB.AI OpenAI-compatible gateway."
+}

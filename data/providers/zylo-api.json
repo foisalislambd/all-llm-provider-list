@@ -1,0 +1,14 @@
+{
+  "name": "Zylo API",
+  "slug": "zylo-api",
+  "aliases": [
+    "zylo"
+  ],
+  "category": "Gateway",
+  "website": "https://zyloai.net",
+  "api_base_url": "https://api.zyloai.net/v1",
+  "popular_models": [],
+  "env_variable": "ZYLO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Basic plan: 10 RPM, 7,200 requests/day and 200,000 tokens/day; limited to Basic text models.; Create a free Zylo API key at https://zyloai.net, then use https://api.zyloai.net/v1 as the OpenAI-compatible base URL."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Glhf.chat",
+  "slug": "glhf",
+  "aliases": [
+    "glhfchat"
+  ],
+  "category": "IaaS",
+  "website": "https://glhf.chat",
+  "api_base_url": "https://glhf.chat/api/openai/v1",
+  "popular_models": [
+    "hf:meta-llama/Llama-3.3-70B-Instruct",
+    "hf:Qwen/Qwen2.5-72B-Instruct"
+  ],
+  "env_variable": "GLHF_API_KEY",
+  "openai_compatible": true,
+  "notes": "vLLM-backed; run any HF model with hf: prefix",
+  "models": [
+    "hf:meta-llama/Llama-3.3-70B-Instruct",
+    "hf:Qwen/Qwen2.5-72B-Instruct",
+    "hf:deepseek-ai/DeepSeek-R1"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "FreeTheAi",
+  "slug": "freetheai",
+  "aliases": [
+    "fta"
+  ],
+  "category": "Gateway",
+  "website": "https://freetheai.xyz",
+  "api_base_url": "https://api.freetheai.xyz/v1",
+  "popular_models": [
+    "gpt-4o-mini",
+    "llama-3.3-70b-instruct",
+    "deepseek-chat"
+  ],
+  "env_variable": "FREETHEAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free OpenAI-compatible gateway — sign up via Discord for an API key.; Join the FreeTheAi Discord to get your free API key.",
+  "models": [
+    "gpt-4o-mini",
+    "llama-3.3-70b-instruct",
+    "deepseek-chat"
+  ]
+}

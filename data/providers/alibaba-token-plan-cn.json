@@ -1,0 +1,50 @@
+{
+  "name": "Alibaba Token Plan (China)",
+  "slug": "alibaba-token-plan-cn",
+  "aliases": [
+    "bailian-token-plan-cn"
+  ],
+  "category": "Frontier",
+  "website": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
+  "api_base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "popular_models": [
+    "qwen3.8-max",
+    "qwen3.7-max",
+    "deepseek-v4-flash-0731",
+    "glm-5",
+    "kimi-k2.6"
+  ],
+  "env_variable": "ALIBABA_TOKEN_PLAN_CN_API_KEY",
+  "openai_compatible": true,
+  "notes": "China-region Alibaba token plan (Beijing MaaS).",
+  "models": [
+    "happyhorse-1.1-r2v",
+    "qwen3.7-max",
+    "deepseek-v4-flash-0731",
+    "qwen3.8-max",
+    "happyhorse-1.1-t2v",
+    "qwen-image-2.0",
+    "glm-5",
+    "deepseek-v4.1-flash",
+    "qwen3.8-max-preview",
+    "qwen-image-2.0-pro",
+    "kimi-k2.6",
+    "wan2.7-image",
+    "wan2.7-image-pro",
+    "kimi-k2.5",
+    "happyhorse-1.1-i2v",
+    "qwen3.6-flash",
+    "deepseek-v4-pro-0813",
+    "MiniMax-M2.5",
+    "qwen3.8-flash",
+    "glm-5.2",
+    "glm-5.1",
+    "deepseek-v4-pro",
+    "qwen3.6-plus",
+    "deepseek-v3.2",
+    "glm-5.3",
+    "kimi-k2.7-code",
+    "qwen3.7-plus",
+    "deepseek-v4-flash"
+  ]
+}

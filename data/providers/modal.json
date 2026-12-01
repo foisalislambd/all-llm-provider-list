@@ -1,0 +1,19 @@
+{
+  "name": "Modal",
+  "slug": "modal",
+  "aliases": [
+    "mdl"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://modal.com",
+  "api_base_url": "https://<app>.modal.run/v1",
+  "popular_models": [
+    "google/gemini-2.0-flash"
+  ],
+  "env_variable": "MODAL_TOKEN_ID",
+  "openai_compatible": true,
+  "notes": "Serverless GPU; deploy your own models",
+  "models": [
+    "google/gemini-2.0-flash"
+  ]
+}

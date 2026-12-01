@@ -1,0 +1,19 @@
+{
+  "name": "CloudCode.ONE",
+  "slug": "cloudcode-one",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://cloudcode.one",
+  "api_base_url": "https://api.cloudcode.one/v1",
+  "popular_models": [
+    "glm-4.7-flash",
+    "glm-4.6v-flash"
+  ],
+  "env_variable": "CLOUDCODE_ONE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Published free models include glm-4.7-flash and glm-4.6v-flash; no numeric quota is published, and key creation may require credit or a coupon.; Create a CloudCode.ONE key, then use https://api.cloudcode.one/v1 as the OpenAI-compatible base URL. Key issuance may require credit or a coupon.",
+  "models": [
+    "glm-4.7-flash",
+    "glm-4.6v-flash"
+  ]
+}

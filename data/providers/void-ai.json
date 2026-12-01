@@ -1,0 +1,12 @@
+{
+  "name": "Void AI",
+  "slug": "void-ai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://voidai.app",
+  "api_base_url": "https://api.voidai.app/v1",
+  "popular_models": [],
+  "env_variable": "VOID_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "The public model catalog marks some models with a free plan requirement, but access is conditional and no numeric quota is confirmed.; Use https://api.voidai.app/v1 only after confirming authentication, account eligibility and terms. Treat this integration as experimental until the blocked documentation becomes public."
+}

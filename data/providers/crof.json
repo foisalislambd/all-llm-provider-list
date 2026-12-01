@@ -1,0 +1,36 @@
+{
+  "name": "CrofAI",
+  "slug": "crof",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://crof.ai",
+  "api_base_url": "https://crof.ai/v1",
+  "popular_models": [
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v3.2",
+    "kimi-k2.6",
+    "kimi-k2.7-code"
+  ],
+  "env_variable": "CROF_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy.",
+  "models": [
+    "deepseek-v4-pro",
+    "deepseek-v4-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v3.2",
+    "kimi-k2.6",
+    "kimi-k2.7-code",
+    "kimi-k3",
+    "kimi-k3-eco",
+    "glm-5.1",
+    "glm-5.2",
+    "mimo-v2.5-pro",
+    "gemma-4-31b-it",
+    "qwen3.6-27b",
+    "qwen3.5-397b-a17b",
+    "qwen3.5-9b"
+  ]
+}

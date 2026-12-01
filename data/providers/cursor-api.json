@@ -1,0 +1,14 @@
+{
+  "name": "Cursor API",
+  "slug": "cursor-api",
+  "aliases": [
+    "cua"
+  ],
+  "category": "Gateway",
+  "website": "https://cursor.com/dashboard/api",
+  "api_base_url": "https://api.cursor.com/v1",
+  "popular_models": [],
+  "env_variable": "CURSOR_API_KEY",
+  "openai_compatible": true,
+  "notes": "Paste a Cursor user API key (crsr_...) from cursor.com/dashboard/api.; no IDE or cursor-agent install is needed. Usage bills to the Cursor plan that owns the key.; Same agent protocol and model catalog as the Cursor IDE provider."
+}

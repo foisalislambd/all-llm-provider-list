@@ -1,0 +1,19 @@
+{
+  "name": "Dasha Compute",
+  "slug": "dasha-compute",
+  "aliases": [
+    "dasha",
+    "getdasha"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.getdasha.com/compute",
+  "api_base_url": "Open alpha",
+  "popular_models": [
+    "qwen3-8b",
+    "gemma3-12b",
+    "gemma3-27b"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "OpenAI-compatible API on a network of Apple-silicon Macs; providers paid per job in USDC."
+}

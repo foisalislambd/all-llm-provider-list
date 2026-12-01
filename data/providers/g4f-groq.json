@@ -1,0 +1,21 @@
+{
+  "name": "g4f.space — Groq",
+  "slug": "g4f-groq",
+  "aliases": [
+    "g4fgroq"
+  ],
+  "category": "Gateway",
+  "website": "https://g4f.space",
+  "api_base_url": "https://g4f.space/api/groq/v1",
+  "popular_models": [
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant"
+  ],
+  "env_variable": "G4F_GROQ_API_KEY",
+  "openai_compatible": true,
+  "notes": "Anonymous access to Groq requires proof-of-work cake credits from g4f.dev/chat; alternatively, use a g4f.dev member API key. Limits vary.; Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).; Its Terms and Privacy links were unavailable when last verified…",
+  "models": [
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant"
+  ]
+}

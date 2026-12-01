@@ -1,0 +1,21 @@
+{
+  "name": "g4f.space — Gemini",
+  "slug": "g4f-gemini",
+  "aliases": [
+    "g4fgem"
+  ],
+  "category": "Gateway",
+  "website": "https://g4f.space",
+  "api_base_url": "https://g4f.space/api/gemini/v1",
+  "popular_models": [
+    "models/gemini-2.5-flash",
+    "models/gemini-2.5-pro"
+  ],
+  "env_variable": "G4F_GEMINI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Anonymous access to Gemini requires proof-of-work cake credits from g4f.dev/chat; alternatively, use a g4f.dev member API key. Limits vary.; Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).; Its Terms and Privacy links were unavailable when last verifi…",
+  "models": [
+    "models/gemini-2.5-flash",
+    "models/gemini-2.5-pro"
+  ]
+}

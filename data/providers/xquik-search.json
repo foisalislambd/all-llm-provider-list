@@ -1,0 +1,14 @@
+{
+  "name": "Xquik X Search",
+  "slug": "xquik-search",
+  "aliases": [
+    "xquik"
+  ],
+  "category": "Search",
+  "website": "https://docs.xquik.com",
+  "api_base_url": "https://api.xquik.com",
+  "popular_models": [],
+  "env_variable": "XQUIK_SEARCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "Xquik API key (xq_...). Search is metered per returned post; the catalog estimate uses 5 results."
+}

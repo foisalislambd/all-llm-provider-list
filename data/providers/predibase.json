@@ -1,0 +1,12 @@
+{
+  "name": "Predibase",
+  "slug": "predibase",
+  "aliases": [],
+  "category": "IaaS",
+  "website": "https://predibase.com",
+  "api_base_url": "https://serving.app.predibase.com/v1",
+  "popular_models": [],
+  "env_variable": "PREDIBASE_API_KEY",
+  "openai_compatible": true,
+  "notes": "$25 free trial credits (30-day validity)"
+}

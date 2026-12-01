@@ -1,0 +1,19 @@
+{
+  "name": "xAI OAuth (Grok)",
+  "slug": "xai-oauth",
+  "aliases": [
+    "xao"
+  ],
+  "category": "OAuth",
+  "website": "https://x.ai",
+  "api_base_url": "OAuth (provider-specific)",
+  "popular_models": [
+    "grok-4.5"
+  ],
+  "env_variable": null,
+  "openai_compatible": false,
+  "notes": "Sign in with xAI to use api.x.ai models such as Grok 4.5. This is separate from Grok Build JWT sessions, which use cli-chat-proxy.grok.com and grok-build model aliases.",
+  "models": [
+    "grok-4.5"
+  ]
+}

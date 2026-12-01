@@ -1,0 +1,29 @@
+{
+  "name": "NaraRouter",
+  "slug": "nara",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://bynara.id",
+  "api_base_url": "https://router.bynara.id/v1",
+  "popular_models": [
+    "agnes-2.0-flash",
+    "agnes-2.5-flash",
+    "laguna-s-2.1",
+    "minimax-m3-free",
+    "mistral-large",
+    "mistral-medium-3-5"
+  ],
+  "env_variable": "NARA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free plan: one 7M tokens/day bucket per account (15 req/min) across the plan's 8 models; others need credit.; Create a free NaraRouter account, link your Telegram (required before /v1 answers), then paste the key here as a Bearer token.; OpenAI-compatible endpoint at https://router.bynara.id/v1. Free-tier models are pinned",
+  "models": [
+    "agnes-2.0-flash",
+    "agnes-2.5-flash",
+    "laguna-s-2.1",
+    "minimax-m3-free",
+    "mistral-large",
+    "mistral-medium-3-5",
+    "qwen3.8-27b",
+    "stepfun-3.7-flash"
+  ]
+}

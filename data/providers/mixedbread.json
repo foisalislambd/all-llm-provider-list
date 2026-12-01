@@ -1,0 +1,14 @@
+{
+  "name": "Mixedbread AI",
+  "slug": "mixedbread",
+  "aliases": [
+    "mxbai"
+  ],
+  "category": "Embeddings",
+  "website": "https://www.mixedbread.com",
+  "api_base_url": "https://api.mixedbread.com/v1",
+  "popular_models": [],
+  "env_variable": "MIXEDBREAD_API_KEY",
+  "openai_compatible": false,
+  "notes": "Free-tier API key via signup, no credit card required.; Bearer API key for the Mixedbread embeddings API."
+}

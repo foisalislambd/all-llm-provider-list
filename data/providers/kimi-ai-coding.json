@@ -1,0 +1,25 @@
+{
+  "name": "Kimi For Coding",
+  "slug": "kimi-ai-coding",
+  "aliases": [
+    "kimi-ai"
+  ],
+  "category": "Frontier",
+  "website": "https://www.kimi.ai/code",
+  "api_base_url": "https://api.kimi.ai/coding/v1",
+  "popular_models": [
+    "kimi-for-coding-highspeed",
+    "kimi-for-coding",
+    "k3-256k",
+    "k3"
+  ],
+  "env_variable": "KIMI_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Kimi coding plan on kimi.ai (distinct from api.kimi.com).",
+  "models": [
+    "kimi-for-coding-highspeed",
+    "kimi-for-coding",
+    "k3-256k",
+    "k3"
+  ]
+}

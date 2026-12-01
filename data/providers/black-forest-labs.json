@@ -1,0 +1,14 @@
+{
+  "name": "Black Forest Labs",
+  "slug": "black-forest-labs",
+  "aliases": [
+    "bfl"
+  ],
+  "category": "Image / Video",
+  "website": "https://blackforestlabs.ai",
+  "api_base_url": "https://api.bfl.ai",
+  "popular_models": [],
+  "env_variable": "BLACK_FOREST_LABS_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image or video generation API."
+}

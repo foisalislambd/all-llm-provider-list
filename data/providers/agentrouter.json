@@ -1,0 +1,21 @@
+{
+  "name": "AgentRouter",
+  "slug": "agentrouter",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://agentrouter.org",
+  "api_base_url": "https://agentrouter.org/v1",
+  "popular_models": [
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "gpt-5.6-sol"
+  ],
+  "env_variable": "AGENTROUTER_API_KEY",
+  "openai_compatible": false,
+  "notes": "$200 free credits on signup - multi-model routing gateway; Get $200 free credits at https://agentrouter.org/register — no credit card required.",
+  "models": [
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "gpt-5.6-sol"
+  ]
+}

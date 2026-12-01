@@ -1,0 +1,24 @@
+{
+  "name": "STACKIT AI Model Serving",
+  "slug": "stackit",
+  "aliases": [
+    "stackit-ai",
+    "stackit-model-serving"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.stackit.de/en/product/stackit-ai-model-serving",
+  "api_base_url": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
+  "popular_models": [
+    "qwen3-vl-235b",
+    "llama-3.3-70b",
+    "mistral-nemo-instruct"
+  ],
+  "env_variable": "STACKIT_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenCode-supported; EU sovereign hosting for Llama, Mistral, Qwen",
+  "models": [
+    "qwen3-vl-235b",
+    "llama-3.3-70b",
+    "neuralmagic/Mistral-Nemo-Instruct-2407-FP8"
+  ]
+}

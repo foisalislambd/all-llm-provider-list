@@ -1,0 +1,23 @@
+{
+  "name": "Eden AI",
+  "slug": "eden-ai",
+  "aliases": [
+    "edenai"
+  ],
+  "category": "Aggregator",
+  "website": "https://edenai.co",
+  "api_base_url": "https://api.edenai.co/v2",
+  "popular_models": [
+    "OpenAI",
+    "Google",
+    "Anthropic routes"
+  ],
+  "env_variable": "EDENAI_API_KEY",
+  "openai_compatible": false,
+  "notes": "Multi-provider under one API",
+  "models": [
+    "openai/gpt-4o",
+    "google/gemini-2.5-flash",
+    "anthropic/claude-3-5-sonnet"
+  ]
+}

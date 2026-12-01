@@ -1,0 +1,14 @@
+{
+  "name": "Alibaba (China)",
+  "slug": "alibaba-cn",
+  "aliases": [
+    "ali-cn"
+  ],
+  "category": "Frontier",
+  "website": "https://dashscope.console.aliyun.com",
+  "api_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "popular_models": [],
+  "env_variable": "ALIBABA_CN_API_KEY",
+  "openai_compatible": true,
+  "notes": "First-party model lab API."
+}

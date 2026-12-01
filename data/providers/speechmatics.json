@@ -1,0 +1,14 @@
+{
+  "name": "Speechmatics",
+  "slug": "speechmatics",
+  "aliases": [
+    "sm"
+  ],
+  "category": "Audio",
+  "website": "https://www.speechmatics.com",
+  "api_base_url": "https://asr.api.speechmatics.com/v2",
+  "popular_models": [],
+  "env_variable": "SPEECHMATICS_API_KEY",
+  "openai_compatible": false,
+  "notes": "Free tier — 8 hours/month, no credit card required. Batch (async) mode only."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Routeway",
+  "slug": "routeway",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://routeway.ai",
+  "api_base_url": "https://api.routeway.ai/v1",
+  "popular_models": [
+    "llama-3.3-70b-instruct:free",
+    "nemotron-3-nano-30b-a3b:free",
+    "nemotron-nano-9b-v2:free",
+    "step-3.7-flash:free",
+    "step-3.5-flash:free",
+    "laguna-m.1:free"
+  ],
+  "env_variable": "ROUTEWAY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free models (:free suffix) at ~5 RPM / 200 RPD across Llama, Nemotron, Step and Laguna.; Create a free API key at routeway.ai, then paste it here as a Bearer token.; OpenAI-compatible endpoint at https://api.routeway.ai/v1 with a public /models catalog (236 models). Cloudflare fronts the API and requires a browser-style User-Agent.",
+  "models": [
+    "llama-3.3-70b-instruct:free",
+    "nemotron-3-nano-30b-a3b:free",
+    "nemotron-nano-9b-v2:free",
+    "step-3.7-flash:free",
+    "step-3.5-flash:free",
+    "laguna-m.1:free",
+    "laguna-xs.2:free",
+    "llama-3.2-3b-instruct:free"
+  ]
+}

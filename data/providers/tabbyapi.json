@@ -1,0 +1,14 @@
+{
+  "name": "TabbyAPI",
+  "slug": "tabbyapi",
+  "aliases": [
+    "tabby-api"
+  ],
+  "category": "Local",
+  "website": "https://github.com/theroyallab/tabbyAPI",
+  "api_base_url": "http://localhost:5000/v1",
+  "popular_models": [],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Local exllama server. Default port 5000, the same port oobabooga uses."
+}

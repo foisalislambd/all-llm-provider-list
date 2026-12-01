@@ -1,0 +1,35 @@
+{
+  "name": "Fireworks AI",
+  "slug": "fireworks",
+  "aliases": [
+    "fireworks-ai",
+    "fireworksai"
+  ],
+  "category": "IaaS",
+  "website": "https://fireworks.ai",
+  "api_base_url": "https://api.fireworks.ai/inference/v1",
+  "popular_models": [
+    "Qwen 3.6 Plus",
+    "Kimi K2.6",
+    "Llama 4 Maverick"
+  ],
+  "env_variable": "FIREWORKS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Serverless low-latency serving",
+  "models": [
+    "accounts/fireworks/models/llama-v3p3-70b-instruct",
+    "accounts/fireworks/models/deepseek-v3",
+    "accounts/fireworks/models/qwen2p5-72b-instruct",
+    "accounts/fireworks/models/mixtral-8x22b-instruct",
+    "deepseek-v4-flash",
+    "deepseek-v4-pro",
+    "glm-5p1",
+    "gpt-oss-120b",
+    "gpt-oss-20b",
+    "kimi-k2p5",
+    "kimi-k2p6",
+    "minimax-m2p5",
+    "minimax-m2p7",
+    "qwen3p6-plus"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ChatGPT Web (Codex)",
+  "slug": "chatgpt-web-codex",
+  "aliases": [
+    "cgpt-codex"
+  ],
+  "category": "Web Cookie",
+  "website": "https://chatgpt.com",
+  "api_base_url": "https://chatgpt.com",
+  "popular_models": [
+    "luna",
+    "think",
+    "instant",
+    "medium",
+    "high",
+    "extra-high"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Paste the full ChatGPT Cookie header.",
+  "models": [
+    "luna",
+    "think",
+    "instant",
+    "medium",
+    "high",
+    "extra-high",
+    "pro"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Openference",
+  "slug": "openference",
+  "aliases": [
+    "of"
+  ],
+  "category": "OAuth",
+  "website": "https://openference.com",
+  "api_base_url": "https://api.openference.com/v1",
+  "popular_models": [
+    "GLM-5.2"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free plan: 3-day trial with open-source models — no credit card required; Sign in with your Openference account to route requests through api.openference.com. An active plan is required for inference — OAuth may authenticate but return 402 without one.",
+  "models": [
+    "GLM-5.2"
+  ]
+}

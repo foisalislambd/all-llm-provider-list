@@ -1,0 +1,23 @@
+{
+  "name": "UncloseAI",
+  "slug": "uncloseai",
+  "aliases": [
+    "unc"
+  ],
+  "category": "No-auth",
+  "website": "https://uncloseai.com",
+  "api_base_url": "https://hermes.ai.unturf.com/v1",
+  "popular_models": [
+    "adamo1139/Hermes-3-Llama-3.1-8B-FP8-Dynamic",
+    "qwen3.6:27b",
+    "gemma4:31b"
+  ],
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Free forever — no signup, no credit card. OpenAI-compatible endpoints.; No auth required. API accepts any non-empty string as key for identification. If older built-in models return 404, use Available Models → Import from /models or Auto-Sync; verified live model: solidrust/Hermes-3-Llama-3.1-8B-AWQ.; UncloseAI needs no API key. API accepts any non-empty string as key for identification. If older built-in models r…",
+  "models": [
+    "adamo1139/Hermes-3-Llama-3.1-8B-FP8-Dynamic",
+    "qwen3.6:27b",
+    "gemma4:31b"
+  ]
+}

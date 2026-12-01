@@ -1,0 +1,12 @@
+{
+  "name": "b.ai",
+  "slug": "bai",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://b.ai",
+  "api_base_url": "https://api.b.ai/v1",
+  "popular_models": [],
+  "env_variable": "BAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Bearer API key for the b.ai OpenAI-compatible LLM gateway (distinct from TheB.AI). Create a key at https://docs.b.ai, then use https://api.b.ai/v1 as the OpenAI-compatible base URL."
+}

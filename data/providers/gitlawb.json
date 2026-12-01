@@ -1,0 +1,27 @@
+{
+  "name": "Gitlawb Opengateway (MiMo)",
+  "slug": "gitlawb",
+  "aliases": [
+    "glb"
+  ],
+  "category": "Gateway",
+  "website": "https://opengateway.gitlawb.com",
+  "api_base_url": "https://opengateway.gitlawb.com/v1/xiaomi-mimo",
+  "popular_models": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5",
+    "mimo-v2-pro",
+    "mimo-v2-omni",
+    "mimo-v2-flash"
+  ],
+  "env_variable": "GITLAWB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Free MiMo (xiaomi/mimo-v2.5) revoked 2026-05 — Opengateway is now a pay-as-you-go credit gateway; no recurring free model.; Get your API key from Gitlawb Opengateway dashboard.",
+  "models": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5",
+    "mimo-v2-pro",
+    "mimo-v2-omni",
+    "mimo-v2-flash"
+  ]
+}

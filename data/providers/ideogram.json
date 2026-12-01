@@ -1,0 +1,21 @@
+{
+  "name": "Ideogram",
+  "slug": "ideogram",
+  "aliases": [
+    "ideo"
+  ],
+  "category": "Image / Video",
+  "website": "https://ideogram.ai",
+  "api_base_url": "https://api.ideogram.ai",
+  "popular_models": [
+    "V_3",
+    "V_2A"
+  ],
+  "env_variable": "IDEOGRAM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Get API key at ideogram.ai/docs/api",
+  "models": [
+    "V_3",
+    "V_2A"
+  ]
+}

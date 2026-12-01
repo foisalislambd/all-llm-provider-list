@@ -1,0 +1,23 @@
+{
+  "name": "AtlasCloud",
+  "slug": "atlascloud",
+  "aliases": [
+    "atlas"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://atlascloud.ai",
+  "api_base_url": "https://api.atlascloud.ai/v1",
+  "popular_models": [
+    "DeepSeek-V3",
+    "Seedance 2.0",
+    "Kling 3.0"
+  ],
+  "env_variable": "ATLASCLOUD_API_KEY",
+  "openai_compatible": true,
+  "notes": "Language + image + video APIs",
+  "models": [
+    "deepseek-v3",
+    "seedance-2.0",
+    "kling-3.0"
+  ]
+}

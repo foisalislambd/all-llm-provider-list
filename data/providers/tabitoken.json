@@ -1,0 +1,23 @@
+{
+  "name": "TabiToken",
+  "slug": "tabitoken",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://tabitoken.com",
+  "api_base_url": "https://tabitoken.com/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "claude-opus-5-thinking",
+    "claude-opus-4-8",
+    "claude-opus-4-8-thinking"
+  ],
+  "env_variable": "TABITOKEN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Create an sk- key at https://tabitoken.com and use https://tabitoken.com. The Anthropic-compatible /v1/messages endpoint (default) takes x-api-key; /v1/chat/completions takes Bearer.",
+  "models": [
+    "claude-opus-5",
+    "claude-opus-5-thinking",
+    "claude-opus-4-8",
+    "claude-opus-4-8-thinking"
+  ]
+}

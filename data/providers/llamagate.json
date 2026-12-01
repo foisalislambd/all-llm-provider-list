@@ -1,0 +1,12 @@
+{
+  "name": "LlamaGate",
+  "slug": "llamagate",
+  "aliases": [],
+  "category": "Gateway",
+  "website": "https://llamagate.ai",
+  "api_base_url": "https://llamagate.ai/v1",
+  "popular_models": [],
+  "env_variable": "LLAMAGATE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible multi-provider gateway or local proxy."
+}

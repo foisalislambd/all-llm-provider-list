@@ -1,0 +1,12 @@
+{
+  "name": "Inworld",
+  "slug": "inworld",
+  "aliases": [],
+  "category": "Audio",
+  "website": "https://inworld.ai",
+  "api_base_url": "https://api.inworld.ai",
+  "popular_models": [],
+  "env_variable": "INWORLD_API_KEY",
+  "openai_compatible": false,
+  "notes": "Speech-to-text or text-to-speech API. See official docs for keys and model IDs."
+}

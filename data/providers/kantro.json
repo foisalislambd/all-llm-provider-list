@@ -1,0 +1,53 @@
+{
+  "name": "Kantro",
+  "slug": "kantro",
+  "aliases": [
+    "sub-bridge"
+  ],
+  "category": "Gateway",
+  "website": "https://kantro.dev",
+  "api_base_url": "https://kantro.dev/v1",
+  "popular_models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5",
+    "gpt-6.1-sol",
+    "gpt-6-astra"
+  ],
+  "env_variable": "KANTRO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Hosted API gateway exposing native OpenAI Chat Completions (/v1/chat/completions), OpenAI Responses (/v1/responses), and Anthropic Messages (/v1/messages) behind one key with per-key spend limits, model allowlists, and prepaid token billing. Docs: https://kantro.dev/docs Pricing: https://kantro.dev/pricing",
+  "models": [
+    "claude-fable-5",
+    "claude-fable-5-1",
+    "claude-fable-5-2",
+    "claude-haiku-4-5-20251001",
+    "claude-haiku-5-5",
+    "claude-opus-4-5-20251101",
+    "claude-opus-4-6",
+    "claude-opus-4-7",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5",
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-sol-pro",
+    "gpt-6.1-terra",
+    "gpt-6.1-terra-pro",
+    "gpt-image-1.5",
+    "gpt-image-2",
+    "gpt-image-2.5",
+    "gpt-image-2.5-flare",
+    "gpt-image-2.5-sunburst",
+    "gpt-image-2.6-flare",
+    "gpt-image-2.6-sunburst"
+  ]
+}
