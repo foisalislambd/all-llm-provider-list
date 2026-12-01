@@ -1,6 +1,6 @@
 {
   "name": "all-ai-provider-list-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "MCP server for the All AI Provider List: search 700+ AI / LLM API providers, base URLs, env vars, model IDs, and get ready-to-run client code.",
   "license": "MIT",
   "author": "foisalislambd",
