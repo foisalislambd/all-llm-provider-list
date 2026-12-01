@@ -1,29 +1,134 @@
 name: Publish MCP server
 
-# Push a tag like mcp-v0.2.0 (must match mcp/package.json "version").
-# Publishes with npm Trusted Publishing (OIDC): no npm token or secret is used.
-# The trusted publisher on npmjs.com must point at this repo and this file name
-# (mcp-publish.yml).
+# Two entry points, both in this file so npm Trusted Publishing (OIDC) stays
+# pointed at mcp-publish.yml, and so a tag created with GITHUB_TOKEN (which
+# does not trigger other workflows) is still published in the same run.
+#
+# 1. Push / merge to main that changes mcp/** (or this workflow):
+#    if tag mcp-v<version> is missing, create the tag, a GitHub Release
+#    titled "MCP vX.Y.Z", and publish to npm. If the version is unchanged
+#    (tag and npm already exist), the job succeeds and skips that work.
+# 2. Manual push of a mcp-v* tag, or workflow_dispatch on main:
+#    create the GitHub Release if it is missing, then publish if needed.
+#
+# The trusted publisher on npmjs.com must be GitHub Actions, repository
+# foisalislambd/all-ai-provider-list, workflow mcp-publish.yml.
+# Do not rename this file.
 on:
   push:
+    branches:
+      - main
     tags:
       - "mcp-v*"
   workflow_dispatch:
 
+concurrency:
+  group: mcp-publish
+  cancel-in-progress: false
+
 permissions:
-  contents: read
+  contents: write
   id-token: write # OIDC for npm trusted publishing + provenance
 
 jobs:
   publish:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: mcp
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Decide whether this push needs the MCP release path
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF: ${{ github.ref }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] || [[ "$REF" == refs/tags/mcp-v* ]]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ -z "${BEFORE:-}" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git diff --name-only "$BEFORE" "$AFTER" | grep -Eq '^(mcp/|\.github/workflows/mcp-publish\.yml)'; then
+            echo "MCP-related files changed."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No MCP changes on this push; skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Resolve version and plan tag, release, publish
+        if: steps.gate.outputs.run == 'true'
+        id: plan
+        env:
+          REF: ${{ github.ref }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pkg="$(node -p "require('./mcp/package.json').version")"
+          name="$(node -p "require('./mcp/package.json').name")"
+          tag="mcp-v${pkg}"
+          echo "version=${pkg}" >> "$GITHUB_OUTPUT"
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "name=${name}" >> "$GITHUB_OUTPUT"
+          echo "Version ${name}@${pkg} (tag ${tag})"
+
+          if [[ "$REF" == refs/tags/mcp-v* ]]; then
+            pushed="${GITHUB_REF_NAME#mcp-v}"
+            if [ "$pushed" != "$pkg" ]; then
+              echo "::error::Tag $GITHUB_REF_NAME does not match mcp/package.json version $pkg"
+              exit 1
+            fi
+          fi
+
+          # Only mutate from main or from an mcp-v* tag (not a random branch dispatch).
+          can_mutate=false
+          if [[ "$REF" == refs/heads/main || "$REF" == refs/tags/mcp-v* ]]; then
+            can_mutate=true
+          fi
+
+          if git ls-remote --exit-code --tags origin "refs/tags/${tag}" >/dev/null 2>&1; then
+            echo "tag_exists=true" >> "$GITHUB_OUTPUT"
+            need_tag=false
+          else
+            echo "tag_exists=false" >> "$GITHUB_OUTPUT"
+            need_tag=true
+          fi
+
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            need_release=false
+          else
+            need_release=true
+          fi
+
+          if npm view "${name}@${pkg}" version >/dev/null 2>&1; then
+            echo "${name}@${pkg} is already on npm."
+            need_publish=false
+          else
+            need_publish=true
+          fi
+
+          if [ "$can_mutate" != true ]; then
+            echo "Ref $REF is not main or an mcp-v* tag; will not tag, release, or publish."
+            need_tag=false
+            need_release=false
+            need_publish=false
+          fi
+
+          echo "need_tag=${need_tag}" >> "$GITHUB_OUTPUT"
+          echo "need_release=${need_release}" >> "$GITHUB_OUTPUT"
+          echo "need_publish=${need_publish}" >> "$GITHUB_OUTPUT"
+          echo "Plan: need_tag=${need_tag} need_release=${need_release} need_publish=${need_publish}"
 
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true' && steps.plan.outputs.need_publish == 'true'
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
@@ -31,35 +136,65 @@ jobs:
           cache-dependency-path: mcp/package-lock.json
 
       - name: Upgrade npm (trusted publishing needs npm >= 11.5.1)
+        if: steps.gate.outputs.run == 'true' && steps.plan.outputs.need_publish == 'true'
         run: |
           npm install -g npm@latest
           npm --version
 
-      - name: Check tag matches package version
-        if: startsWith(github.ref, 'refs/tags/mcp-v')
-        run: |
-          tag="${GITHUB_REF_NAME#mcp-v}"
-          pkg="$(node -p "require('./package.json').version")"
-          if [ "$tag" != "$pkg" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME does not match mcp/package.json version $pkg"
-            exit 1
-          fi
-
-      - run: npm ci
-      - run: npm test
+      - name: Install and test
+        if: steps.gate.outputs.run == 'true' && steps.plan.outputs.need_publish == 'true'
+        working-directory: mcp
         env:
           LLM_PROVIDERS_OFFLINE: "1"
-
-      - name: Skip if this version is already on npm
-        id: exists
         run: |
-          name="$(node -p "require('./package.json').name")"
-          ver="$(node -p "require('./package.json').version")"
-          if npm view "$name@$ver" version >/dev/null 2>&1; then
-            echo "already=true" >> "$GITHUB_OUTPUT"
-            echo "$name@$ver is already published; skipping."
+          npm ci
+          npm test
+
+      - name: Create tag and GitHub Release
+        if: steps.gate.outputs.run == 'true' && (steps.plan.outputs.need_tag == 'true' || steps.plan.outputs.need_release == 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.plan.outputs.tag }}
+          VER: ${{ steps.plan.outputs.version }}
+          NEED_RELEASE: ${{ steps.plan.outputs.need_release }}
+        run: |
+          set -euo pipefail
+          prev="$(git tag -l 'mcp-v*' --sort=v:refname | grep -Fvx "$TAG" | tail -n 1 || true)"
+
+          if [ "$NEED_RELEASE" = true ]; then
+            args=(--title "MCP v${VER}" --generate-notes --target "${GITHUB_SHA}")
+            if [ -n "$prev" ]; then
+              args+=(--notes-start-tag "$prev")
+            fi
+            # After this tag is created, mark latest only if this is the newest mcp-v* tag.
+            # Include $TAG in the comparison by considering it as present.
+            newest="$(printf '%s\n%s\n' "$(git tag -l 'mcp-v*' --sort=v:refname)" "$TAG" | awk 'NF' | sort -V | tail -n 1)"
+            if [ "$newest" != "$TAG" ]; then
+              args+=(--latest=false)
+            fi
+            gh release create "$TAG" "${args[@]}"
+            echo "Created GitHub Release $TAG (previous tag: ${prev:-none})"
+          elif git ls-remote --exit-code --tags origin "refs/tags/${TAG}" >/dev/null 2>&1; then
+            echo "Tag $TAG already exists and a release is already present."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git tag -a "$TAG" -m "MCP v${VER}"
+            git push origin "$TAG"
+            echo "Created tag $TAG (release already existed)."
           fi
 
       - name: Publish to npm (OIDC trusted publishing, with provenance)
-        if: steps.exists.outputs.already != 'true'
+        if: steps.gate.outputs.run == 'true' && steps.plan.outputs.need_publish == 'true'
+        working-directory: mcp
         run: npm publish --provenance --access public
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "gate=${{ steps.gate.outputs.run }}"
+          echo "version=${{ steps.plan.outputs.version }}"
+          echo "tag=${{ steps.plan.outputs.tag }}"
+          echo "need_tag=${{ steps.plan.outputs.need_tag }}"
+          echo "need_release=${{ steps.plan.outputs.need_release }}"
+          echo "need_publish=${{ steps.plan.outputs.need_publish }}"
