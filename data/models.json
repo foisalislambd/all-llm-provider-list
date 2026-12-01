@@ -11445,7 +11445,7 @@
       ]
     },
     "unchain-ai": {
-      "provider_id": 503,
+      "provider_id": 504,
       "provider_name": "Unchain",
       "category": "Specialized",
       "api_base_url": "https://unchain-ai.com/v1",
