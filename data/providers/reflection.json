@@ -1,0 +1,16 @@
+{
+  "name": "Reflection",
+  "slug": "reflection",
+  "category": "Frontier",
+  "website": "https://reflection.ai",
+  "api_base_url": "https://api.reflection.ai/openai/v1",
+  "popular_models": [
+    "Beam-1.0-501B-A23B"
+  ],
+  "env_variable": "REFLECTION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Reflection AI first-party models. First-party model API. Docs: https://developers.reflection.ai/models",
+  "models": [
+    "Beam-1.0-501B-A23B"
+  ]
+}

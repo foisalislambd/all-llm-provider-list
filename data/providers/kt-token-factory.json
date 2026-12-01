@@ -1,0 +1,19 @@
+{
+  "name": "KT Token Factory",
+  "slug": "kt-token-factory",
+  "aliases": [
+    "kt"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://tokenfactory.kt.com",
+  "api_base_url": "https://api.tokenfactory.kt.com/v1",
+  "popular_models": [
+    "kt/midm-k-3.0-pro"
+  ],
+  "env_variable": "KT_TOKEN_FACTORY_API_KEY",
+  "openai_compatible": true,
+  "notes": "KT (Korea Telecom) model API, OpenAI-compatible. Docs: https://tokenfactory.kt.com/docs",
+  "models": [
+    "kt/midm-k-3.0-pro"
+  ]
+}

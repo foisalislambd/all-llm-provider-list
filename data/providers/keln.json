@@ -1,0 +1,30 @@
+{
+  "name": "Keln",
+  "slug": "keln",
+  "category": "IaaS",
+  "website": "https://keln.ai",
+  "api_base_url": "https://api.keln.ai/v1",
+  "popular_models": [
+    "openai/gpt-oss-120b",
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "deepseek-ai/deepseek-v4-pro-0813",
+    "deepseek-ai/deepseek-v4.1-flash"
+  ],
+  "env_variable": "KELN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.keln.ai/models-pricing/",
+  "models": [
+    "openai/gpt-oss-120b",
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "deepseek-ai/deepseek-v4-pro-0813",
+    "deepseek-ai/deepseek-v4.1-flash",
+    "deepseek-ai/deepseek-v4.1-flash-1017",
+    "zai-org/glm-5.3",
+    "zai-org/glm-5.2",
+    "zai-org/glm-5.3-flash",
+    "minimaxai/minimax-m3.1-flash",
+    "moonshotai/kimi-k3.1-pro",
+    "qwen/qwen3.8-27b",
+    "google/gemma-4-31b-it"
+  ]
+}

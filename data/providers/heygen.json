@@ -1,0 +1,16 @@
+{
+  "name": "HeyGen",
+  "slug": "heygen",
+  "category": "Image / Video",
+  "website": "https://www.heygen.com",
+  "api_base_url": "https://api.heygen.com/v3",
+  "popular_models": [
+    "avatar_iv"
+  ],
+  "env_variable": "HEYGEN_API_KEY",
+  "openai_compatible": false,
+  "notes": "Avatar video generation API (Avatar IV engine). Docs: https://developers.heygen.com",
+  "models": [
+    "avatar_iv"
+  ]
+}

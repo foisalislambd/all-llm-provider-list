@@ -1,0 +1,24 @@
+{
+  "name": "Bee by HEOSSI",
+  "slug": "bee",
+  "category": "Specialized",
+  "website": "https://bee.heossi.com",
+  "api_base_url": "https://api.bee.heossi.com/bee",
+  "popular_models": [
+    "bee-buzz",
+    "bee-cell",
+    "bee-brood",
+    "bee-swarm"
+  ],
+  "env_variable": "BEE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://bee.heossi.com/docs/sdks",
+  "models": [
+    "bee-buzz",
+    "bee-cell",
+    "bee-brood",
+    "bee-swarm",
+    "bee-hive",
+    "bee-comb"
+  ]
+}

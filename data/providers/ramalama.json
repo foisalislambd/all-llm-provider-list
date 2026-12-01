@@ -1,0 +1,10 @@
+{
+  "name": "RamaLama",
+  "slug": "ramalama",
+  "category": "Local",
+  "website": "https://ramalama.ai",
+  "api_base_url": "http://localhost:8080/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Container-based local model runner (`ramalama serve`), llama.cpp/vLLM backends, OpenAI-compatible."
+}

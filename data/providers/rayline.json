@@ -1,0 +1,18 @@
+{
+  "name": "Rayline",
+  "slug": "rayline",
+  "category": "Frontier",
+  "website": "https://rayline.ai",
+  "api_base_url": "https://api.rayline.ai/v1",
+  "popular_models": [
+    "arc-swift-1.0",
+    "arc-sage-1.0"
+  ],
+  "env_variable": "RAYLINE_API_KEY",
+  "openai_compatible": false,
+  "notes": "Anthropic Messages-compatible API. Docs: https://docs.rayline.ai/tools/opencode",
+  "models": [
+    "arc-swift-1.0",
+    "arc-sage-1.0"
+  ]
+}

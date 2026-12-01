@@ -1,0 +1,16 @@
+{
+  "name": "TokenWatt",
+  "slug": "tokenwatt",
+  "category": "IaaS",
+  "website": "https://tokenwatt.io",
+  "api_base_url": "https://api.tokenwatt.io/v1",
+  "popular_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "env_variable": "TOKENWATT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://www.tokenwatt.io/api.html",
+  "models": [
+    "qwen/qwen3.8-27b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ArliAI",
+  "slug": "arliai",
+  "aliases": [
+    "arli"
+  ],
+  "category": "IaaS",
+  "website": "https://www.arliai.com",
+  "api_base_url": "https://api.arliai.com/v1",
+  "popular_models": [
+    "Qwen3.8-27B-Derestricted"
+  ],
+  "env_variable": "ARLIAI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Flat-rate unlimited-token subscription for open models (incl. derestricted fine-tunes). Docs: https://www.arliai.com/docs/api",
+  "models": [
+    "Qwen3.8-27B-Derestricted"
+  ]
+}

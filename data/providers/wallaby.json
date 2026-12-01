@@ -1,0 +1,20 @@
+{
+  "name": "Wallaby",
+  "slug": "wallaby",
+  "category": "Gateway",
+  "website": "https://wallabytoken.com",
+  "api_base_url": "https://api.wallabytoken.com/v1",
+  "popular_models": [
+    "moonshotai/kimi-k3.1-pro",
+    "moonshotai/kimi-k3.1-pro-highspeed",
+    "moonshotai/kimi-k3"
+  ],
+  "env_variable": "WALLABY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://wallabytoken.com/docs",
+  "models": [
+    "moonshotai/kimi-k3.1-pro",
+    "moonshotai/kimi-k3.1-pro-highspeed",
+    "moonshotai/kimi-k3"
+  ]
+}

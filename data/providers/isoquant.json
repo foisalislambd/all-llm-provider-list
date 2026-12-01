@@ -1,0 +1,18 @@
+{
+  "name": "Isoquant",
+  "slug": "isoquant",
+  "category": "IaaS",
+  "website": "https://isoquant.ai",
+  "api_base_url": "https://api.isoquant.ai/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash-1017-fast",
+    "glm-5.3-flash"
+  ],
+  "env_variable": "ISOQUANT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://isoquant.ai/docs",
+  "models": [
+    "deepseek-v4.1-flash-1017-fast",
+    "glm-5.3-flash"
+  ]
+}

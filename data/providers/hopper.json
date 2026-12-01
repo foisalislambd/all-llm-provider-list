@@ -1,0 +1,18 @@
+{
+  "name": "Hopper",
+  "slug": "hopper",
+  "category": "Specialized",
+  "website": "https://withhopper.com",
+  "api_base_url": "https://api.withhopper.com/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash-1017-abliterated",
+    "deepseek-v4.1-flash-1017"
+  ],
+  "env_variable": "HOPPER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Includes abliterated models. Specialized model API. Docs: https://withhopper.com/agents/deepseek-v4.1-flash-1017",
+  "models": [
+    "deepseek-v4.1-flash-1017-abliterated",
+    "deepseek-v4.1-flash-1017"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Smallest.ai Waves",
+  "slug": "smallest-ai",
+  "aliases": [
+    "smallest",
+    "waves"
+  ],
+  "category": "Audio",
+  "website": "https://smallest.ai",
+  "api_base_url": "https://api.smallest.ai/waves/v1",
+  "popular_models": [
+    "lightning_v3.1_pro"
+  ],
+  "env_variable": "SMALLEST_API_KEY",
+  "openai_compatible": false,
+  "notes": "Low-latency TTS (Lightning) and voice agents. Docs: https://docs.smallest.ai",
+  "models": [
+    "lightning_v3.1_pro"
+  ]
+}

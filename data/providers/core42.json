@@ -1,0 +1,30 @@
+{
+  "name": "Core42 Compass",
+  "slug": "core42",
+  "aliases": [
+    "compass",
+    "g42"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://www.core42.ai/compass",
+  "api_base_url": "https://api.core42.ai/v1",
+  "popular_models": [
+    "gpt-5.5",
+    "gpt-4.1",
+    "gpt-oss-120b-core42",
+    "k2-think-core42"
+  ],
+  "env_variable": "CORE42_API_KEY",
+  "openai_compatible": true,
+  "notes": "G42 / Core42 (UAE) Compass sovereign model API; also Azure-style deployments path. Docs: https://www.core42.ai/compass/documentation/compass-api-reference",
+  "models": [
+    "gpt-5.5",
+    "gpt-4.1",
+    "gpt-oss-120b-core42",
+    "k2-think-core42",
+    "Llama-3.3-70B",
+    "qwen3-14b",
+    "command-a-03-2025",
+    "Kimi-K2.5"
+  ]
+}

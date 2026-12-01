@@ -1,0 +1,19 @@
+{
+  "name": "Ant Digital MaaS",
+  "slug": "antdigital",
+  "aliases": [
+    "ant-digital"
+  ],
+  "category": "Sovereign / Cloud",
+  "website": "https://maas.antdigital.com",
+  "api_base_url": "https://maas-api.antdigital.com/v1",
+  "popular_models": [
+    "qwen3.6-plus"
+  ],
+  "env_variable": "ANTDIGITAL_MAAS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Ant Digital Technologies model-as-a-service (OpenAI-compatible). Docs: https://maas.antdigital.com/dt-maas-docs/quick-access",
+  "models": [
+    "qwen3.6-plus"
+  ]
+}

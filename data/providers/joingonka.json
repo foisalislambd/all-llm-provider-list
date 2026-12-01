@@ -1,0 +1,20 @@
+{
+  "name": "JoinGonka",
+  "slug": "joingonka",
+  "category": "IaaS",
+  "website": "https://gate.joingonka.ai",
+  "api_base_url": "https://gate.joingonka.ai/v1",
+  "popular_models": [
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M2.7"
+  ],
+  "env_variable": "JOINGONKA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://gate.joingonka.ai/docs/models",
+  "models": [
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M2.7"
+  ]
+}

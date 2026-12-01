@@ -1,0 +1,10 @@
+{
+  "name": "Spitch",
+  "slug": "spitch",
+  "category": "Audio",
+  "website": "https://spitch.app",
+  "api_base_url": "https://api.spitch.app/v1",
+  "env_variable": "SPITCH_API_KEY",
+  "openai_compatible": false,
+  "notes": "African-language speech API (Yoruba, Hausa, Igbo, Amharic, ...): STT, TTS, translation. Docs: https://spitch.app/docs/api-reference"
+}

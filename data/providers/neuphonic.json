@@ -1,0 +1,16 @@
+{
+  "name": "Neuphonic",
+  "slug": "neuphonic",
+  "category": "Audio",
+  "website": "https://www.neuphonic.com",
+  "api_base_url": "https://api.neuphonic.com",
+  "popular_models": [
+    "NeuTTS-Max"
+  ],
+  "env_variable": "NEUPHONIC_API_KEY",
+  "openai_compatible": false,
+  "notes": "Real-time TTS (POST /sse/speak/{lang}). Docs: https://docs.neuphonic.com",
+  "models": [
+    "NeuTTS-Max"
+  ]
+}

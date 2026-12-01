@@ -1,0 +1,16 @@
+{
+  "name": "Tencent Coding Plan (China)",
+  "slug": "tencent-coding-plan",
+  "category": "Frontier",
+  "website": "https://cloud.tencent.com",
+  "api_base_url": "https://api.lkeap.cloud.tencent.com/coding/v3",
+  "popular_models": [
+    "tc-code-latest"
+  ],
+  "env_variable": "TENCENT_CODING_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Tencent Cloud coding plan (China, lkeap). First-party model API. Docs: https://cloud.tencent.com/document/product/1772/128947",
+  "models": [
+    "tc-code-latest"
+  ]
+}

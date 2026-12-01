@@ -1,0 +1,16 @@
+{
+  "name": "ainetcafe",
+  "slug": "ainetcafe",
+  "category": "Gateway",
+  "website": "https://ainetcafe.com",
+  "api_base_url": "https://microquickjs.com/v1",
+  "popular_models": [
+    "Kimi-K3"
+  ],
+  "env_variable": "AINETCAFE_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ainetcafe.com/k3/guides/",
+  "models": [
+    "Kimi-K3"
+  ]
+}

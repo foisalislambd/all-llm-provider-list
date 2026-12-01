@@ -1,0 +1,20 @@
+{
+  "name": "nokeep",
+  "slug": "nokeep",
+  "category": "Specialized",
+  "website": "https://nokeep.ai",
+  "api_base_url": "https://nokeep.ai/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash-uncensored",
+    "glm-5.3-flash-uncensored",
+    "deepseek-v4.1-flash-1017-uncensored"
+  ],
+  "env_variable": "NOKEEP_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored, no-log models. Specialized model API. Docs: https://nokeep.ai/docs",
+  "models": [
+    "deepseek-v4.1-flash-uncensored",
+    "glm-5.3-flash-uncensored",
+    "deepseek-v4.1-flash-1017-uncensored"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "AIGROW",
+  "slug": "aigrow",
+  "category": "Gateway",
+  "website": "https://aigrow.gg",
+  "api_base_url": "https://aigrow.gg/v1",
+  "popular_models": [
+    "claude-sonnet-5.5",
+    "claude-opus-5.5",
+    "grok-4.7",
+    "gpt-6-astra"
+  ],
+  "env_variable": "AIGROW_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://aigrow.gg/ai-api/guide",
+  "models": [
+    "claude-sonnet-5.5",
+    "claude-opus-5.5",
+    "grok-4.7",
+    "gpt-6-astra",
+    "gemini-4-argon",
+    "claude-fable-5.1",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "claude-fable-5.2"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Augure",
+  "slug": "augure",
+  "category": "Sovereign / Cloud",
+  "website": "https://augureai.ca",
+  "api_base_url": "https://api.augureai.ca/v1",
+  "popular_models": [
+    "tofino-3",
+    "open-qwen-3.8-flash-next",
+    "ossington-5",
+    "open-glm-5-3"
+  ],
+  "env_variable": "AUGURE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Regional cloud model-as-a-service endpoint. Docs: https://augureai.ca/docs/api",
+  "models": [
+    "tofino-3",
+    "open-qwen-3.8-flash-next",
+    "ossington-5",
+    "open-glm-5-3",
+    "ossington-4-1",
+    "rosedale-1"
+  ]
+}

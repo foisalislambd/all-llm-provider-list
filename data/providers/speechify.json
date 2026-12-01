@@ -1,0 +1,18 @@
+{
+  "name": "Speechify API",
+  "slug": "speechify",
+  "category": "Audio",
+  "website": "https://speechify.ai",
+  "api_base_url": "https://api.speechify.ai/v1",
+  "popular_models": [
+    "simba-3.2",
+    "simba-3.5"
+  ],
+  "env_variable": "SPEECHIFY_API_KEY",
+  "openai_compatible": false,
+  "notes": "TTS API (Simba models). Old host api.sws.speechify.com stops on 2027-01-19. Docs: https://docs.speechify.ai/build/text-to-speech-api",
+  "models": [
+    "simba-3.2",
+    "simba-3.5"
+  ]
+}

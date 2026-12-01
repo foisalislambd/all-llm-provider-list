@@ -1,0 +1,16 @@
+{
+  "name": "Blue Claw",
+  "slug": "blueclaw",
+  "category": "IaaS",
+  "website": "https://blueclaw.network",
+  "api_base_url": "https://openai.blueclaw.network/v1",
+  "popular_models": [
+    "Qwen3.8-27B"
+  ],
+  "env_variable": "BLUECLAW_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://blueclaw.network",
+  "models": [
+    "Qwen3.8-27B"
+  ]
+}

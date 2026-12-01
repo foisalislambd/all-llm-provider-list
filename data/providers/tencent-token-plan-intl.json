@@ -1,0 +1,31 @@
+{
+  "name": "Tencent Token Plan (International)",
+  "slug": "tencent-token-plan-intl",
+  "category": "Frontier",
+  "website": "https://intl.cloud.tencent.com",
+  "api_base_url": "https://tokenhub-intl.tencentcloudmaas.com/plan/v3",
+  "popular_models": [
+    "hy4-flash",
+    "minimax-m3",
+    "kimi-k3.1-pro",
+    "glm-5.4"
+  ],
+  "env_variable": "TENCENT_TOKEN_PLAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Tencent Cloud Token Plan, international endpoint. First-party model API. Docs: https://intl.cloud.tencent.com/document/product/1300/81315",
+  "models": [
+    "hy4-flash",
+    "minimax-m3",
+    "kimi-k3.1-pro",
+    "glm-5.4",
+    "minimax-m3.1-flash",
+    "hy4",
+    "kimi-k3",
+    "glm-5.2",
+    "glm-5.3-flash",
+    "mimo-v2.6-flash",
+    "kimi-k2.6",
+    "deepseek/deepseek-flash",
+    "deepseek/deepseek-v4-pro"
+  ]
+}

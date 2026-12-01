@@ -1,0 +1,22 @@
+{
+  "name": "InferAll",
+  "slug": "inferall",
+  "category": "IaaS",
+  "website": "https://inferall.ai",
+  "api_base_url": "https://api.inferall.ai/v1",
+  "popular_models": [
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "z-ai/glm-5.3-flash"
+  ],
+  "env_variable": "INFERALL_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://inferall.ai/docs",
+  "models": [
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "z-ai/glm-5.3-flash"
+  ]
+}

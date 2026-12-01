@@ -1,0 +1,16 @@
+{
+  "name": "50X",
+  "slug": "fiftyx",
+  "category": "IaaS",
+  "website": "https://ai.50x.energy",
+  "api_base_url": "https://api.ai.50x.energy/v1",
+  "popular_models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ],
+  "env_variable": "FIFTYX_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://ai.50x.energy/docs",
+  "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ]
+}

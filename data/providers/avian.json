@@ -1,0 +1,37 @@
+{
+  "name": "Avian",
+  "slug": "avian",
+  "category": "IaaS",
+  "website": "https://avian.io",
+  "api_base_url": "https://api.avian.io/v1",
+  "popular_models": [
+    "deepseek/deepseek-v4.1-flash",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+    "deepseek/deepseek-v4-pro-0813"
+  ],
+  "env_variable": "AVIAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Fast OpenAI-compatible inference for open-weight models. Docs: https://avian.io/docs",
+  "models": [
+    "deepseek/deepseek-v4.1-flash",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+    "deepseek/deepseek-v4-pro-0813",
+    "deepseek/deepseek-v3.2",
+    "minimax/minimax-m3",
+    "minimax/minimax-m2.5",
+    "z-ai/glm-5.3",
+    "z-ai/glm-5.3-flash",
+    "z-ai/glm-4.7",
+    "z-ai/glm-5",
+    "z-ai/glm-5.1",
+    "z-ai/glm-5.2",
+    "moonshotai/kimi-k3",
+    "moonshotai/kimi-k2.5",
+    "moonshotai/kimi-k2.6",
+    "xiaomi/mimo-v2.6-flash",
+    "xiaomi/mimo-v2.6-pro",
+    "xiaomi/mimo-v2.5-pro"
+  ]
+}

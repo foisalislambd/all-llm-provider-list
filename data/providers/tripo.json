@@ -1,0 +1,21 @@
+{
+  "name": "Tripo AI",
+  "slug": "tripo",
+  "aliases": [
+    "tripo3d"
+  ],
+  "category": "Image / Video",
+  "website": "https://www.tripo3d.ai",
+  "api_base_url": "https://api.tripo3d.ai/v2/openapi",
+  "popular_models": [
+    "v3.1-20260211",
+    "v3.0-20250812"
+  ],
+  "env_variable": "TRIPO_API_KEY",
+  "openai_compatible": false,
+  "notes": "Text/image-to-3D model API. Docs: https://docs.tripo3d.ai",
+  "models": [
+    "v3.1-20260211",
+    "v3.0-20250812"
+  ]
+}

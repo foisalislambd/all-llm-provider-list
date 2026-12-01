@@ -1,0 +1,19 @@
+{
+  "name": "Cirrascale AI Inference Suite",
+  "slug": "cirrascale",
+  "aliases": [
+    "qualcomm-ai-inference-suite"
+  ],
+  "category": "IaaS",
+  "website": "https://www.cirrascale.com",
+  "api_base_url": "https://aisuite.cirrascale.com/apis/v2",
+  "popular_models": [
+    "Llama-3.1-8B"
+  ],
+  "env_variable": "CIRRASCALE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Qualcomm AI Inference Suite hosted by Cirrascale; OpenAI-style chat at /apis/v2/chat.",
+  "models": [
+    "Llama-3.1-8B"
+  ]
+}

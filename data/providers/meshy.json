@@ -1,0 +1,16 @@
+{
+  "name": "Meshy",
+  "slug": "meshy",
+  "category": "Image / Video",
+  "website": "https://www.meshy.ai",
+  "api_base_url": "https://api.meshy.ai/openapi/v2",
+  "popular_models": [
+    "meshy-6-lite"
+  ],
+  "env_variable": "MESHY_API_KEY",
+  "openai_compatible": false,
+  "notes": "Text/image-to-3D generation API. Docs: https://docs.meshy.ai/en/api",
+  "models": [
+    "meshy-6-lite"
+  ]
+}

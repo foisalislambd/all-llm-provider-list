@@ -1,0 +1,27 @@
+{
+  "name": "Modelis",
+  "slug": "modelis",
+  "category": "Gateway",
+  "website": "https://modelishub.com",
+  "api_base_url": "https://modelishub.com/v1",
+  "popular_models": [
+    "gemini-2.5-pro",
+    "claude-sonnet-4-6",
+    "deepseek-v4-flash",
+    "gemini-2.5-flash"
+  ],
+  "env_variable": "MODELIS_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://modelishub.com/pricing",
+  "models": [
+    "gemini-2.5-pro",
+    "claude-sonnet-4-6",
+    "deepseek-v4-flash",
+    "gemini-2.5-flash",
+    "claude-opus-4-8",
+    "deepseek-v4-pro",
+    "claude-fable-5",
+    "qwen/qwen3.7-plus",
+    "qwen/qwen3.7-max"
+  ]
+}

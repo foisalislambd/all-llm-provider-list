@@ -1,0 +1,16 @@
+{
+  "name": "Hedra",
+  "slug": "hedra",
+  "category": "Image / Video",
+  "website": "https://www.hedra.com",
+  "api_base_url": "https://api.hedra.com/v3",
+  "popular_models": [
+    "hedra-character-3"
+  ],
+  "env_variable": "HEDRA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Character/avatar video generation API. Docs: https://www.hedra.com/docs",
+  "models": [
+    "hedra-character-3"
+  ]
+}

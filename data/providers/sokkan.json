@@ -1,0 +1,22 @@
+{
+  "name": "SOKKAN Router",
+  "slug": "sokkan",
+  "category": "Gateway",
+  "website": "https://router.sokkan.ch",
+  "api_base_url": "https://router.sokkan.ch/v1",
+  "popular_models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b",
+    "qwen/qwen3.5-397b-a17b",
+    "qwen/qwen3.6-35b-a3b-eu"
+  ],
+  "env_variable": "SOKKAN_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://router.sokkan.ch/docs",
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b",
+    "qwen/qwen3.5-397b-a17b",
+    "qwen/qwen3.6-35b-a3b-eu"
+  ]
+}

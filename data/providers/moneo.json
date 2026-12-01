@@ -1,0 +1,27 @@
+{
+  "name": "Moneo",
+  "slug": "moneo",
+  "category": "Gateway",
+  "website": "https://moneo.one",
+  "api_base_url": "https://api.moneo.one/v1",
+  "popular_models": [
+    "z-ai-glm-5-3-flash",
+    "qwen3-235b:web",
+    "kimi-k2.7-code:web",
+    "MiniMax-M2.7:web"
+  ],
+  "env_variable": "MONEO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://moneo.one/api.html",
+  "models": [
+    "z-ai-glm-5-3-flash",
+    "qwen3-235b:web",
+    "kimi-k2.7-code:web",
+    "MiniMax-M2.7:web",
+    "gpt-oss-120b",
+    "qwen3-coder-480b-a35b-instruct",
+    "gpt-5-6-luna",
+    "gemma-4-31b:web",
+    "deepseek-v4-flash:web"
+  ]
+}

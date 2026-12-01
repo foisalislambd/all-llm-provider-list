@@ -1,0 +1,20 @@
+{
+  "name": "ToAPIs",
+  "slug": "toapis",
+  "category": "Gateway",
+  "website": "https://toapis.com",
+  "api_base_url": "https://toapis.com/v1",
+  "popular_models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra"
+  ],
+  "env_variable": "TOAPIS_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.toapis.com",
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra"
+  ]
+}

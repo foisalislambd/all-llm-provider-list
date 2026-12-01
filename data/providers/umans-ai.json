@@ -1,0 +1,30 @@
+{
+  "name": "Umans AI",
+  "slug": "umans-ai",
+  "category": "Gateway",
+  "website": "https://umans.ai",
+  "api_base_url": "https://api.code.umans.ai/v1",
+  "popular_models": [
+    "umans-coder",
+    "umans-kimi-k3",
+    "umans-deepseek-v4.1-flash-1017",
+    "umans-flash"
+  ],
+  "env_variable": "UMANS_AI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Also sells a coding plan on the same endpoint. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://app.umans.ai/offers/code/docs/orgs",
+  "models": [
+    "umans-coder",
+    "umans-kimi-k3",
+    "umans-deepseek-v4.1-flash-1017",
+    "umans-flash",
+    "umans-kimi-k3.1-pro",
+    "umans-glm-5.3-flash",
+    "umans-deepseek-v4-flash-0731",
+    "umans-glm-5.3",
+    "umans-deepseek-v4.1-flash"
+  ],
+  "aliases": [
+    "umans-ai-coding-plan"
+  ]
+}

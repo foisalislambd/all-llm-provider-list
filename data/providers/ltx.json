@@ -1,0 +1,26 @@
+{
+  "name": "LTX API",
+  "slug": "ltx",
+  "aliases": [
+    "ltx-video",
+    "lightricks"
+  ],
+  "category": "Image / Video",
+  "website": "https://ltx.io",
+  "api_base_url": "https://api.ltx.io/v2",
+  "popular_models": [
+    "ltx-2-5-pro",
+    "ltx-2-5-fast",
+    "ltx-2-3-pro",
+    "ltx-2-3-fast"
+  ],
+  "env_variable": "LTX_API_KEY",
+  "openai_compatible": false,
+  "notes": "Lightricks LTX video generation API (v1 retired). Docs: https://docs.ltx.io",
+  "models": [
+    "ltx-2-5-pro",
+    "ltx-2-5-fast",
+    "ltx-2-3-pro",
+    "ltx-2-3-fast"
+  ]
+}

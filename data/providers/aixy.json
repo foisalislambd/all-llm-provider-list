@@ -1,0 +1,31 @@
+{
+  "name": "Aixy",
+  "slug": "aixy",
+  "category": "Gateway",
+  "website": "https://aixy-gateway.com",
+  "api_base_url": "https://api.aixy-gateway.com/v1",
+  "popular_models": [
+    "openai/gpt-6-luna",
+    "openai/gpt-6-astra",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-5.6-sol"
+  ],
+  "env_variable": "AIXY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://docs.aixy-gateway.com/integrations/overview",
+  "models": [
+    "openai/gpt-6-luna",
+    "openai/gpt-6-astra",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-5.6-sol",
+    "openai/gpt-6-sol",
+    "openai/gpt-5.6-luna",
+    "openai/gpt-5.6-terra",
+    "gemini/gemini-3.8-flash",
+    "gemini/gemini-4-argon",
+    "anthropic/claude-fable-5-1",
+    "anthropic/claude-haiku-5-5",
+    "anthropic/claude-opus-5-5",
+    "anthropic/claude-sonnet-5-5"
+  ]
+}

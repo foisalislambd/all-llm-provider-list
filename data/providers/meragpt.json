@@ -1,0 +1,16 @@
+{
+  "name": "meraGPT",
+  "slug": "meragpt",
+  "category": "Specialized",
+  "website": "https://meragpt.com",
+  "api_base_url": "https://meragpt.com/v1",
+  "popular_models": [
+    "restyler-1"
+  ],
+  "env_variable": "MERAGPT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://meragpt.com/docs/models",
+  "models": [
+    "restyler-1"
+  ]
+}

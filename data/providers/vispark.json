@@ -1,0 +1,20 @@
+{
+  "name": "Vispark",
+  "slug": "vispark",
+  "category": "Specialized",
+  "website": "https://lab.vispark.in",
+  "api_base_url": "https://api.lab.vispark.in/v1",
+  "popular_models": [
+    "vispark/vision-large",
+    "vispark/vision-medium",
+    "vispark/vision-small"
+  ],
+  "env_variable": "VISPARK_LAB_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://lab.vispark.in/#vision",
+  "models": [
+    "vispark/vision-large",
+    "vispark/vision-medium",
+    "vispark/vision-small"
+  ]
+}

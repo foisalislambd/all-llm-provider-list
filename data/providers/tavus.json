@@ -1,0 +1,10 @@
+{
+  "name": "Tavus",
+  "slug": "tavus",
+  "category": "Image / Video",
+  "website": "https://www.tavus.io",
+  "api_base_url": "https://tavusapi.com/v2",
+  "env_variable": "TAVUS_API_KEY",
+  "openai_compatible": false,
+  "notes": "Conversational video interface (real-time avatars, Phoenix face models). Docs: https://docs.tavus.io"
+}

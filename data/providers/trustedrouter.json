@@ -1,0 +1,25 @@
+{
+  "name": "TrustedRouter",
+  "slug": "trustedrouter",
+  "category": "Gateway",
+  "website": "https://trustedrouter.com",
+  "api_base_url": "https://api.trustedrouter.com/v1",
+  "popular_models": [
+    "trustedrouter/auto",
+    "trustedrouter/synth",
+    "trustedrouter/zdr",
+    "trustedrouter/cheap"
+  ],
+  "env_variable": "TRUSTEDROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Privacy-focused router (ZDR). OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://trustedrouter.com/docs",
+  "models": [
+    "trustedrouter/auto",
+    "trustedrouter/synth",
+    "trustedrouter/zdr",
+    "trustedrouter/cheap",
+    "trustedrouter/fast",
+    "trustedrouter/synth-code",
+    "trustedrouter/e2e"
+  ]
+}

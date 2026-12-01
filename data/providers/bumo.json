@@ -1,0 +1,38 @@
+{
+  "name": "Bumo Router",
+  "slug": "bumo",
+  "category": "Gateway",
+  "website": "https://bumo.ai",
+  "api_base_url": "https://router.bumo.ai/v1",
+  "popular_models": [
+    "gpt-6-luna",
+    "gpt-5.5",
+    "claude-sonnet-4-6",
+    "claude-opus-4-6"
+  ],
+  "env_variable": "BUMO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://bumo.ai/docs/api",
+  "models": [
+    "gpt-6-luna",
+    "gpt-5.5",
+    "claude-sonnet-4-6",
+    "claude-opus-4-6",
+    "gemini-3.8-flash",
+    "gpt-6-astra",
+    "claude-haiku-4-5",
+    "gemini-3.1-pro-preview",
+    "claude-fable-5-1",
+    "gpt-6.1-sol",
+    "claude-opus-4-8",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.3-codex",
+    "claude-fable-5",
+    "gpt-5.6-terra",
+    "claude-sonnet-5",
+    "claude-sonnet-5-5"
+  ]
+}

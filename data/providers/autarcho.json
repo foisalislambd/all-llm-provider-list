@@ -1,0 +1,16 @@
+{
+  "name": "Autarcho",
+  "slug": "autarcho",
+  "category": "Specialized",
+  "website": "https://autarcho.com",
+  "api_base_url": "https://api.autarcho.com/v1",
+  "popular_models": [
+    "llama-32-3b-uncensored"
+  ],
+  "env_variable": "AUTARCHO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored small model. Specialized model API. Docs: https://autarcho.com/use/",
+  "models": [
+    "llama-32-3b-uncensored"
+  ]
+}

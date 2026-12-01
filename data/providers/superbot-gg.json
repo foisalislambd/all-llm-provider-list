@@ -1,0 +1,18 @@
+{
+  "name": "superbot",
+  "slug": "superbot-gg",
+  "category": "Specialized",
+  "website": "https://superbot.gg",
+  "api_base_url": "https://api.superbot.gg/v1",
+  "popular_models": [
+    "superbot",
+    "superbot-fast"
+  ],
+  "env_variable": "SUPERBOT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://superbot.gg/api",
+  "models": [
+    "superbot",
+    "superbot-fast"
+  ]
+}

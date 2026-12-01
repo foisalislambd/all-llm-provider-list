@@ -1,0 +1,16 @@
+{
+  "name": "DMXAPI",
+  "slug": "dmxapi",
+  "category": "Aggregator",
+  "website": "https://www.dmxapi.cn",
+  "api_base_url": "https://www.dmxapi.cn/v1",
+  "popular_models": [
+    "gpt-5-mini"
+  ],
+  "env_variable": "DMXAPI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Chinese multi-vendor relay, OpenAI-compatible plus native vendor SDK paths. Docs: https://doc.dmxapi.cn/baseurl.html",
+  "models": [
+    "gpt-5-mini"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "CedarLLM",
+  "slug": "cedarllm",
+  "category": "IaaS",
+  "website": "https://cedarllm.com",
+  "api_base_url": "https://api.cedarllm.com/v1",
+  "popular_models": [
+    "qwen3.8-27b"
+  ],
+  "env_variable": "CEDARLLM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://cedarllm.com/docs",
+  "models": [
+    "qwen3.8-27b"
+  ]
+}

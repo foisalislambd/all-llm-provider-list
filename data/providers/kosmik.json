@@ -1,0 +1,16 @@
+{
+  "name": "Kosmik Compute",
+  "slug": "kosmik",
+  "category": "IaaS",
+  "website": "https://koscompute.com",
+  "api_base_url": "https://api.koscompute.com/v1",
+  "popular_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "env_variable": "KOSMIK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://api.koscompute.com/docs/",
+  "models": [
+    "qwen/qwen3.8-27b"
+  ]
+}

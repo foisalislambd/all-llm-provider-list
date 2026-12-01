@@ -1,0 +1,13 @@
+{
+  "name": "Text Embeddings Inference (TEI)",
+  "slug": "tei",
+  "aliases": [
+    "text-embeddings-inference"
+  ],
+  "category": "Local",
+  "website": "https://huggingface.co/docs/text-embeddings-inference",
+  "api_base_url": "http://localhost:8080/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Hugging Face embeddings/rerank server; OpenAI-compatible /v1/embeddings."
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Melious",
+  "slug": "melious",
+  "category": "IaaS",
+  "website": "https://melious.ai",
+  "api_base_url": "https://api.melious.ai/v1",
+  "popular_models": [
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash-1017"
+  ],
+  "env_variable": "MELIOUS_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://melious.ai/docs/reference/models",
+  "models": [
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash-1017",
+    "kimi-k2.7-code",
+    "kimi-k3",
+    "glm-5.3-flash",
+    "kimi-k2.6"
+  ]
+}

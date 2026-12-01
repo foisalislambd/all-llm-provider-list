@@ -1,0 +1,16 @@
+{
+  "name": "Echo",
+  "slug": "echo",
+  "category": "Specialized",
+  "website": "https://tracerml.ai",
+  "api_base_url": "https://echo.tracerml.ai/v1",
+  "popular_models": [
+    "echo"
+  ],
+  "env_variable": "ECHO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Specialized model API. Docs: https://app.tracerml.ai/docs",
+  "models": [
+    "echo"
+  ]
+}

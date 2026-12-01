@@ -1,0 +1,23 @@
+{
+  "name": "Zro",
+  "slug": "zro",
+  "category": "Gateway",
+  "website": "https://zro.moonmath.ai",
+  "api_base_url": "https://zro.moonmath.ai/v1",
+  "popular_models": [
+    "dolly1-security",
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "dolly2-security"
+  ],
+  "env_variable": "ZRO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://zro.moonmath.ai/",
+  "models": [
+    "dolly1-security",
+    "glm-5.3",
+    "deepseek-v4.1-flash",
+    "dolly2-security",
+    "glm-5.3-flash"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Adaption",
+  "slug": "adaption",
+  "category": "IaaS",
+  "website": "https://adaptionlabs.ai",
+  "api_base_url": "https://api.prod.adaptionlabs.ai/api/v1",
+  "popular_models": [
+    "gemma-4-31b-it",
+    "qwen3.5-397b",
+    "qwen3.8-27b",
+    "deepseek-v4-flash"
+  ],
+  "env_variable": "ADAPTION_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.adaptionlabs.ai",
+  "models": [
+    "gemma-4-31b-it",
+    "qwen3.5-397b",
+    "qwen3.8-27b",
+    "deepseek-v4-flash",
+    "gemma-4-26b-a4b-it",
+    "glm-5.2",
+    "glm-5.3-flash"
+  ]
+}

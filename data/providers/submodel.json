@@ -1,0 +1,27 @@
+{
+  "name": "submodel",
+  "slug": "submodel",
+  "category": "IaaS",
+  "website": "https://submodel.gitbook.io",
+  "api_base_url": "https://llm.submodel.ai/v1",
+  "popular_models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/DeepSeek-R1-0528",
+    "deepseek-ai/DeepSeek-V3-0324",
+    "deepseek-ai/DeepSeek-V3.1"
+  ],
+  "env_variable": "SUBMODEL_INSTAGEN_ACCESS_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://submodel.gitbook.io",
+  "models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/DeepSeek-R1-0528",
+    "deepseek-ai/DeepSeek-V3-0324",
+    "deepseek-ai/DeepSeek-V3.1",
+    "zai-org/GLM-4.5-Air",
+    "zai-org/GLM-4.5-FP8",
+    "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
+    "Qwen/Qwen3-235B-A22B-Thinking-2507"
+  ]
+}

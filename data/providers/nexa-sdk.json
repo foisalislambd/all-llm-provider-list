@@ -1,0 +1,14 @@
+{
+  "name": "Nexa SDK",
+  "slug": "nexa-sdk",
+  "aliases": [
+    "nexa",
+    "nexa-ai"
+  ],
+  "category": "Local",
+  "website": "https://nexa.ai",
+  "api_base_url": "http://127.0.0.1:18181/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "`nexa serve` on-device server for GGUF/MLX/NPU models, OpenAI-compatible. Docs: https://docs.nexa.ai"
+}

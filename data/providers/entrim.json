@@ -1,0 +1,22 @@
+{
+  "name": "Entrim",
+  "slug": "entrim",
+  "category": "IaaS",
+  "website": "https://entrim.ai",
+  "api_base_url": "https://api.entrim.ai/v1",
+  "popular_models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "Qwen/Qwen3.8-27B"
+  ],
+  "env_variable": "ENTRIM_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.entrim.ai/model-api/",
+  "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "Qwen/Qwen3.8-27B"
+  ]
+}

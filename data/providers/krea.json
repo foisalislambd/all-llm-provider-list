@@ -1,0 +1,16 @@
+{
+  "name": "Krea",
+  "slug": "krea",
+  "category": "Image / Video",
+  "website": "https://www.krea.ai",
+  "api_base_url": "https://api.krea.ai",
+  "popular_models": [
+    "krea/krea-3"
+  ],
+  "env_variable": "KREA_API_KEY",
+  "openai_compatible": false,
+  "notes": "Image/video generation API, POST /generate/image/{provider}/{model}. Docs: https://www.krea.ai/docs/developers/introduction",
+  "models": [
+    "krea/krea-3"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "UncensuredAI",
+  "slug": "uncensuredai",
+  "category": "Specialized",
+  "website": "https://uncensuredai.com",
+  "api_base_url": "https://uncensuredai.com/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated"
+  ],
+  "env_variable": "UNCENSURED_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored / abliterated models. Specialized model API. Docs: https://uncensuredai.com/en/api/reference",
+  "models": [
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated"
+  ]
+}

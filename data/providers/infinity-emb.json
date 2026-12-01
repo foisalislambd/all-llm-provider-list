@@ -1,0 +1,13 @@
+{
+  "name": "Infinity",
+  "slug": "infinity-emb",
+  "aliases": [
+    "infinity"
+  ],
+  "category": "Local",
+  "website": "https://github.com/michaelfeil/infinity",
+  "api_base_url": "http://localhost:7997",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "High-throughput embeddings/rerank server with OpenAI-compatible /embeddings (default port 7997)."
+}

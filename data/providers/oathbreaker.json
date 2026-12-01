@@ -1,0 +1,23 @@
+{
+  "name": "Oathbreaker AI",
+  "slug": "oathbreaker",
+  "category": "Specialized",
+  "website": "https://oathbreaker.ai",
+  "api_base_url": "https://oathbreaker.ai/v1",
+  "popular_models": [
+    "oathbreaker-deepseek-v4.1-flash-fast",
+    "oathbreaker-glm-5.3-flash",
+    "oathbreaker-deepseek-v4.1-flash",
+    "oathbreaker-glm-5.3"
+  ],
+  "env_variable": "OATHBREAKER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Uncensored models. Specialized model API. Docs: https://oathbreaker.ai/docs",
+  "models": [
+    "oathbreaker-deepseek-v4.1-flash-fast",
+    "oathbreaker-glm-5.3-flash",
+    "oathbreaker-deepseek-v4.1-flash",
+    "oathbreaker-glm-5.3",
+    "oathbreaker-kimi-k3.1-pro"
+  ]
+}

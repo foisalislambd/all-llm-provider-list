@@ -1,0 +1,29 @@
+{
+  "name": "Kling AI",
+  "slug": "kling",
+  "aliases": [
+    "klingai",
+    "kling-ai"
+  ],
+  "category": "Image / Video",
+  "website": "https://klingai.com",
+  "api_base_url": "https://api-singapore.klingai.com/v1",
+  "popular_models": [
+    "kling-v3",
+    "kling-v2-6",
+    "kling-v2-5-turbo",
+    "kling-v2-1-master"
+  ],
+  "env_variable": "KLING_ACCESS_KEY",
+  "openai_compatible": false,
+  "notes": "Kuaishou Kling video/image generation API (JWT from access key + secret key). Docs: https://kling.ai/document-api",
+  "models": [
+    "kling-v3",
+    "kling-v2-6",
+    "kling-v2-5-turbo",
+    "kling-v2-1-master",
+    "kling-v2-master",
+    "kling-v1-6",
+    "kling-v1"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AI-ROUTER",
+  "slug": "ai-router",
+  "category": "Gateway",
+  "website": "https://ai-router.dev",
+  "api_base_url": "https://api.ai-router.dev/v1",
+  "popular_models": [
+    "gpt-5.5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra"
+  ],
+  "env_variable": "AI_ROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://ai-router.dev/openai-compatible-api-gateway/",
+  "models": [
+    "gpt-5.5",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra",
+    "gpt-5.4"
+  ]
+}

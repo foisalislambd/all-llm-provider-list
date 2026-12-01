@@ -1,0 +1,21 @@
+{
+  "name": "Verda",
+  "slug": "verda",
+  "category": "IaaS",
+  "website": "https://verda.com",
+  "api_base_url": "https://inference.verda.com/v1",
+  "popular_models": [
+    "deepseek-4-1-flash-1017",
+    "kimi-k3-1-pro"
+  ],
+  "env_variable": "VERDA_INFERENCE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Verda (formerly DataCrunch), EU GPU cloud with serverless inference. Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.verda.com/inference/quickstart/",
+  "models": [
+    "deepseek-4-1-flash-1017",
+    "kimi-k3-1-pro"
+  ],
+  "aliases": [
+    "datacrunch"
+  ]
+}

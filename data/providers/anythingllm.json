@@ -1,0 +1,10 @@
+{
+  "name": "AnythingLLM",
+  "slug": "anythingllm",
+  "category": "Local",
+  "website": "https://anythingllm.com",
+  "api_base_url": "http://localhost:3001/api/v1/openai",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Desktop/self-hosted RAG app with an OpenAI-compatible endpoint (developer API key from settings)."
+}

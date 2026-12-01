@@ -1,0 +1,22 @@
+{
+  "name": "ProxyStacks Relay",
+  "slug": "proxystacks",
+  "category": "Gateway",
+  "website": "https://proxystacks.com",
+  "api_base_url": "https://proxystacks.com/v1",
+  "popular_models": [
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "deepseek-v4.1-flash",
+    "glm-5.3-flash"
+  ],
+  "env_variable": "RELAY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://proxystacks.com/en/docs/opencode",
+  "models": [
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "deepseek-v4.1-flash",
+    "glm-5.3-flash"
+  ]
+}

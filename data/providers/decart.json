@@ -1,0 +1,16 @@
+{
+  "name": "Decart",
+  "slug": "decart",
+  "category": "Image / Video",
+  "website": "https://decart.ai",
+  "api_base_url": "https://api.decart.ai/v1",
+  "popular_models": [
+    "lucy-pro-t2v"
+  ],
+  "env_variable": "DECART_API_KEY",
+  "openai_compatible": false,
+  "notes": "Real-time and async video generation/editing (Lucy models); header X-API-KEY. Docs: https://docs.platform.decart.ai",
+  "models": [
+    "lucy-pro-t2v"
+  ]
+}

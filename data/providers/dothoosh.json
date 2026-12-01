@@ -1,0 +1,34 @@
+{
+  "name": "DotHoosh",
+  "slug": "dothoosh",
+  "category": "Gateway",
+  "website": "https://gateway.dothoosh.com",
+  "api_base_url": "https://gateway.dothoosh.com/v1",
+  "popular_models": [
+    "gpt-6-luna",
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "kimi-k3.1-pro"
+  ],
+  "env_variable": "DOTHOOSH_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://gateway.dothoosh.com/docs",
+  "models": [
+    "gpt-6-luna",
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "kimi-k3.1-pro",
+    "gpt-6-astra",
+    "claude-fable-5-1",
+    "gemini-4-argon",
+    "deepseek-flash",
+    "gpt-6.1-sol",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "kimi-k2.7-code",
+    "kimi-k3",
+    "deepseek-v4-pro",
+    "kimi-k2.6",
+    "claude-sonnet-5-5"
+  ]
+}

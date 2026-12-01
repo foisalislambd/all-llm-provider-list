@@ -1,0 +1,27 @@
+{
+  "name": "Wally",
+  "slug": "wally",
+  "category": "IaaS",
+  "website": "https://runanywhere.ai",
+  "api_base_url": "https://inference.runanywhere.ai/v1",
+  "popular_models": [
+    "minimax-m3",
+    "glm-5.3-fast",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash-0731"
+  ],
+  "env_variable": "WALLY_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.runanywhere.ai/wally-cloud/api",
+  "models": [
+    "minimax-m3",
+    "glm-5.3-fast",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash-fast",
+    "deepseek-v4-pro-fast",
+    "deepseek-v4.1-flash-1017",
+    "kimi-k3",
+    "glm-5.3-flash"
+  ]
+}

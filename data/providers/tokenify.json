@@ -1,0 +1,23 @@
+{
+  "name": "Tokenify",
+  "slug": "tokenify",
+  "category": "Gateway",
+  "website": "https://tokenify.dev",
+  "api_base_url": "https://api.tokenify.dev/v1",
+  "popular_models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4.1-flash",
+    "deepseek/deepseek-v4-pro",
+    "z-ai/glm-5.2"
+  ],
+  "env_variable": "TOKENIFY_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.tokenify.dev/docs/",
+  "models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4.1-flash",
+    "deepseek/deepseek-v4-pro",
+    "z-ai/glm-5.2",
+    "z-ai/glm-5.3-flash"
+  ]
+}

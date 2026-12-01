@@ -1,0 +1,20 @@
+{
+  "name": "APIKO",
+  "slug": "apiko",
+  "category": "Gateway",
+  "website": "https://apiko.app",
+  "api_base_url": "https://api.apiko.app/v1",
+  "popular_models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "claude-sonnet-5-5"
+  ],
+  "env_variable": "APIKO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://apiko.app/docs/introduction",
+  "models": [
+    "claude-opus-5-5",
+    "deepseek-v4-pro",
+    "claude-sonnet-5-5"
+  ]
+}

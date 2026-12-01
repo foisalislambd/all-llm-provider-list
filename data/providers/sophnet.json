@@ -1,0 +1,18 @@
+{
+  "name": "SophNet",
+  "slug": "sophnet",
+  "category": "Sovereign / Cloud",
+  "website": "https://www.sophnet.com",
+  "api_base_url": "https://www.sophnet.com/api/open-apis/v1",
+  "popular_models": [
+    "DeepSeek-v3",
+    "DeepSeek-R1-0528"
+  ],
+  "env_variable": "SOPHNET_API_KEY",
+  "openai_compatible": true,
+  "notes": "SophNet (算能 / Sophgo) China MaaS on TPU hardware.",
+  "models": [
+    "DeepSeek-v3",
+    "DeepSeek-R1-0528"
+  ]
+}

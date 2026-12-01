@@ -1,0 +1,13 @@
+{
+  "name": "OpenLLM",
+  "slug": "openllm",
+  "aliases": [
+    "bentoml-openllm"
+  ],
+  "category": "Local",
+  "website": "https://github.com/bentoml/OpenLLM",
+  "api_base_url": "http://localhost:3000/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "BentoML OpenLLM: `openllm serve` exposes an OpenAI-compatible API (port 3000)."
+}

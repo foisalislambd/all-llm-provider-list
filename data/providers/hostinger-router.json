@@ -1,0 +1,25 @@
+{
+  "name": "Hostinger Router",
+  "slug": "hostinger-router",
+  "category": "Gateway",
+  "website": "https://hostinger.com",
+  "api_base_url": "https://router.hostinger.com/v1",
+  "popular_models": [
+    "claude-opus-5",
+    "claude-haiku-4.5",
+    "deepseek-v4.1-flash",
+    "claude-sonnet-4.6"
+  ],
+  "env_variable": "HOSTINGER_ROUTER_API_KEY",
+  "openai_compatible": true,
+  "notes": "Hostinger AI Router. OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.hostinger.com/ai-router",
+  "models": [
+    "claude-opus-5",
+    "claude-haiku-4.5",
+    "deepseek-v4.1-flash",
+    "claude-sonnet-4.6",
+    "kimi-k3",
+    "claude-fable-5",
+    "claude-sonnet-5"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "KUAE Cloud Coding Plan",
+  "slug": "kuae-cloud-coding-plan",
+  "category": "Sovereign / Cloud",
+  "website": "https://mthreads.com",
+  "api_base_url": "https://coding-plan-endpoint.kuaecloud.net/v1",
+  "popular_models": [
+    "GLM-4.7"
+  ],
+  "env_variable": "KUAE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Moore Threads KUAE Cloud coding plan. Regional cloud model-as-a-service endpoint. Docs: https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/",
+  "models": [
+    "GLM-4.7"
+  ]
+}

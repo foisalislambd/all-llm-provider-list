@@ -1,0 +1,13 @@
+{
+  "name": "Text Generation Inference (TGI)",
+  "slug": "tgi",
+  "aliases": [
+    "text-generation-inference"
+  ],
+  "category": "Local",
+  "website": "https://huggingface.co/docs/text-generation-inference",
+  "api_base_url": "http://localhost:8080/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Hugging Face inference server with an OpenAI-compatible Messages API (docker default -p 8080:80)."
+}

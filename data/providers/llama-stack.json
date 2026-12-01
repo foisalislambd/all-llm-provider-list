@@ -1,0 +1,10 @@
+{
+  "name": "Llama Stack",
+  "slug": "llama-stack",
+  "category": "Local",
+  "website": "https://github.com/llamastack/llama-stack",
+  "api_base_url": "http://localhost:8321/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "Meta Llama Stack server; OpenAI-compatible endpoints (default port 8321)."
+}

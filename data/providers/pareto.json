@@ -1,0 +1,18 @@
+{
+  "name": "Pareto Inference",
+  "slug": "pareto",
+  "category": "IaaS",
+  "website": "https://paretoinference.com",
+  "api_base_url": "https://api.paretoinference.com/v1",
+  "popular_models": [
+    "deepseek/deepseek-v4.1-flash",
+    "z-ai/glm-5.3-flash"
+  ],
+  "env_variable": "PARETO_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://docs.paretoinference.com/",
+  "models": [
+    "deepseek/deepseek-v4.1-flash",
+    "z-ai/glm-5.3-flash"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "OpenReason",
+  "slug": "openreason",
+  "category": "IaaS",
+  "website": "https://openreason.app",
+  "api_base_url": "https://api.openreason.app/v1",
+  "popular_models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/deepseek-v4-flash-0731",
+    "moonshotai/kimi-k2.7-code"
+  ],
+  "env_variable": "OPENREASON_API_KEY",
+  "openai_compatible": true,
+  "notes": "Inference provider serving open-weight models behind an OpenAI-compatible API. Docs: https://openreason.app",
+  "models": [
+    "openai/gpt-oss-120b",
+    "deepseek-ai/deepseek-v4-flash-0731",
+    "moonshotai/kimi-k2.7-code"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Murf AI",
+  "slug": "murf",
+  "category": "Audio",
+  "website": "https://murf.ai",
+  "api_base_url": "https://api.murf.ai/v1",
+  "popular_models": [
+    "GEN2",
+    "falcon-2.1"
+  ],
+  "env_variable": "MURF_API_KEY",
+  "openai_compatible": false,
+  "notes": "TTS API; GEN2 for studio quality, Falcon for low-latency streaming (global.api.murf.ai). Docs: https://murf.ai/api/docs",
+  "models": [
+    "GEN2",
+    "falcon-2.1"
+  ]
+}

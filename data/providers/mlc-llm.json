@@ -1,0 +1,13 @@
+{
+  "name": "MLC LLM",
+  "slug": "mlc-llm",
+  "aliases": [
+    "mlc"
+  ],
+  "category": "Local",
+  "website": "https://llm.mlc.ai",
+  "api_base_url": "http://127.0.0.1:8000/v1",
+  "env_variable": null,
+  "openai_compatible": true,
+  "notes": "`mlc_llm serve` OpenAI-compatible server (default port 8000). Docs: https://llm.mlc.ai/docs/deploy/rest.html"
+}

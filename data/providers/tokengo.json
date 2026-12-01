@@ -1,0 +1,31 @@
+{
+  "name": "TokenGo",
+  "slug": "tokengo",
+  "category": "Gateway",
+  "website": "https://tokengo.com",
+  "api_base_url": "https://api.tokengo.com/v1",
+  "popular_models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v3.1",
+    "deepseek/deepseek-v4-pro",
+    "deepseek/deepseek-v3.2"
+  ],
+  "env_variable": "TOKENGO_API_KEY",
+  "openai_compatible": true,
+  "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://www.tokengo.com/docs",
+  "models": [
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v3.1",
+    "deepseek/deepseek-v4-pro",
+    "deepseek/deepseek-v3.2",
+    "z-ai/glm-5.1",
+    "z-ai/glm-5.3",
+    "z-ai/glm-5",
+    "z-ai/glm-5.2",
+    "z-ai/glm-5.3-flash",
+    "moonshotai/kimi-k3",
+    "moonshotai/kimi-k2.6",
+    "minimax/minimax-m2.5",
+    "qwen/qwen3.5-397b-a17b"
+  ]
+}
