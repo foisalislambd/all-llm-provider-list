@@ -347,7 +347,7 @@ Test a published build: `node test/smoke.mjs npx -y all-llm-provider-list-mcp`.
 
 1. Bump `version` in `package.json` and `src/version.ts` (a test checks that they match).
 2. Merge to `main`, then push a tag: `git tag mcp-v0.2.0 && git push origin mcp-v0.2.0`.
-3. The **Publish MCP server** workflow tests and publishes to npm. It needs the `NPM_TOKEN` repository secret.
+3. The **Publish MCP server** workflow (`.github/workflows/mcp-publish.yml`) tests and publishes to npm with [Trusted Publishing](https://docs.npmjs.com/trusted-publishers) (OIDC) and provenance. It needs no npm token or repository secret. The package's trusted publisher on npmjs.com must be GitHub Actions, repository `foisalislambd/all-llm-provider-list`, workflow `mcp-publish.yml`.
 
 ## License
 
