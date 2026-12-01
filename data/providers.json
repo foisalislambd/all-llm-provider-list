@@ -8854,5 +8854,25 @@
     "env_variable": "OPENUNCENSORED_API_KEY",
     "openai_compatible": true,
     "notes": "Uncensored and abliterated open-weight models (text, image, video) on one OpenAI and Anthropic compatible key, routed across hosts by measured refusals, reliability and speed. Prepaid credits from $5, no account."
+  },
+  {
+    "id": 503,
+    "name": "OpenCheap",
+    "slug": "opencheap",
+    "aliases": [
+      "open-cheap"
+    ],
+    "category": "Gateway",
+    "website": "https://opencheap.si",
+    "api_base_url": "https://api.opencheap.si/v1",
+    "popular_models": [
+      "gpt-5-mini",
+      "deepseek-v4.1-flash-1017",
+      "claude-haiku-4.5",
+      "gemini-2.5-flash"
+    ],
+    "env_variable": "OPENCHEAP_API_KEY",
+    "openai_compatible": true,
+    "notes": "Routes each request to the cheapest healthy provider of the named model; automatic failover"
   }
 ]
