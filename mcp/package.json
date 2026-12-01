@@ -1,6 +1,6 @@
 {
   "name": "all-llm-provider-list-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for the All LLM Provider List: search 700+ LLM/AI API providers, base URLs, env vars, model IDs, and get ready-to-run client code.",
   "license": "MIT",
   "author": "foisalislambd",
