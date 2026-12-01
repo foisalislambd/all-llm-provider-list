@@ -14,6 +14,7 @@ PROVIDERS_FILE = ROOT / "data" / "providers.json"
 STATIC_FILE = ROOT / "data" / "static_models.json"
 README_FILE = ROOT / "README.md"
 MCP_SECTION_FILE = ROOT / "scripts" / "templates" / "mcp_section.md"
+STAR_HISTORY_FILE = ROOT / "scripts" / "templates" / "star_history.md"
 MCP_TOOL_COUNT = 13
 
 PLACEHOLDER_URLS = {
@@ -107,6 +108,14 @@ def load_mcp_section() -> str:
     return text.replace("{{TOOL_COUNT}}", str(MCP_TOOL_COUNT)) + "\n\n"
 
 
+def load_star_history_section() -> str:
+    """Star History chart at the bottom of the README."""
+    if not STAR_HISTORY_FILE.exists():
+        return ""
+    text = STAR_HISTORY_FILE.read_text(encoding="utf-8").strip()
+    return "\n" + text + "\n"
+
+
 def generate_readme(providers: list[dict], model_count: int) -> str:
     counts: dict[str, int] = defaultdict(int)
     by_cat: dict[str, list[dict]] = defaultdict(list)
@@ -143,6 +152,7 @@ def generate_readme(providers: list[dict], model_count: int) -> str:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     models_bit = f"{model_count:,} model IDs · " if model_count else ""
     mcp_section = load_mcp_section()
+    star_history_section = load_star_history_section()
 
     return f"""# All AI providers
 
@@ -257,7 +267,7 @@ python llm_lookup.py <slug> --models
 ## License
 
 MIT. Not affiliated with any listed provider.
-"""
+{star_history_section}"""
 
 
 def load_static() -> dict[str, list[str]]:
