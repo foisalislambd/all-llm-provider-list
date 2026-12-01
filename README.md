@@ -324,6 +324,10 @@ Load order: `LLM_PROVIDERS_DATA_DIR`, then the fresh cache, then GitHub `main`, 
 - "Set up DeepSeek in my Next.js app with the Vercel AI SDK."
 - "Is my `OPENROUTER_API_KEY` working? Check the endpoint."
 
+### MCP releases
+
+Merging a version bump in `mcp/package.json` and `mcp/src/version.ts` to `main` creates the `mcp-vX.Y.Z` tag, a [GitHub Release](https://github.com/foisalislambd/all-ai-provider-list/releases) titled `MCP vX.Y.Z`, and publishes [`all-ai-provider-list-mcp`](https://www.npmjs.com/package/all-ai-provider-list-mcp). You can also push a `mcp-v*` tag by hand. Details: [mcp/README.md](mcp/README.md#releasing).
+
 ## Quick start
 
 Most APIs are OpenAI-compatible. You only change `base_url` and `api_key`:
