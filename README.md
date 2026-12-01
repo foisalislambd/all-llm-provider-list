@@ -1,8 +1,8 @@
 # All LLM providers
 
-**503 providers** · 4,730 model IDs · API URLs, env vars, and model names in one place.
+**505 providers** · 4,735 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-11-30.
+Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-01.
 
 ## Quick start
 
@@ -85,7 +85,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 74 |
 | [Inference platforms](#inference-platforms) | 65 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 43 |
-| [Gateways and routers](#gateways-and-routers) | 138 |
+| [Gateways and routers](#gateways-and-routers) | 139 |
 | [Aggregators](#aggregators) | 22 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -94,10 +94,10 @@ print(client.chat.completions.create(
 | [Image and video](#image-and-video) | 20 |
 | [Cloud agents](#cloud-agents) | 3 |
 | [Embeddings](#embeddings) | 5 |
-| [Specialized](#specialized) | 6 |
+| [Specialized](#specialized) | 7 |
 | [Local and self-hosted](#local-and-self-hosted) | 27 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **503** |
+| **Total** | **505** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -448,6 +448,7 @@ One key, many upstream providers.
 | [Kantro](https://kantro.dev) | `https://kantro.dev/v1` | claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5 | `KANTRO_API_KEY` |
 | [Plugsky](https://plugsky.com) | `https://api.plugsky.com/v1` | plugsky-pro, plugsky-max, plugsky-coder | `PLUGSKY_API_KEY` |
 | [OpenUncensored](https://openuncensored.com) | `https://api.openuncensored.com/v1` | deepseek-v4.1-flash-1017-uncensored, glm-5.3-flash-uncensored, kimi-k3.1-pro-uncensored | `OPENUNCENSORED_API_KEY` |
+| [OpenCheap](https://opencheap.si) | `https://api.opencheap.si/v1` | gpt-5-mini, deepseek-v4.1-flash-1017, claude-haiku-4.5 | `OPENCHEAP_API_KEY` |
 
 ## Aggregators
 
@@ -633,6 +634,7 @@ Task-specific APIs that do not fit the groups above.
 | [Dify](https://dify.ai) | `https://api.dify.ai` | auto | `DIFY_API_KEY` |
 | [Jev API Pro](https://jevapi.pro) | `https://jevapi.pro/api/v1` | typesafe/jev-1.13 | `JEV_API_PRO_API_KEY` |
 | [Jev Agent](https://jev-agent.com/api-access) | `https://jev-agent.com/api/v1` | jev-latest, jev-1.13.0, jev-preview | `JEV_AGENT_KEY` |
+| [Unchain](https://unchain-ai.com) | `https://unchain-ai.com/v1` | unchain-ai | `UNCHAIN_AI_API_KEY` |
 
 ## Local and self-hosted
 

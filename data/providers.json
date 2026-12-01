@@ -8857,9 +8857,49 @@
   },
   {
     "id": 503,
+    "name": "OpenCheap",
+    "slug": "opencheap",
+    "aliases": [
+      "open-cheap"
+    ],
+    "category": "Gateway",
+    "website": "https://opencheap.si",
+    "api_base_url": "https://api.opencheap.si/v1",
+    "popular_models": [
+      "gpt-5-mini",
+      "deepseek-v4.1-flash-1017",
+      "claude-haiku-4.5",
+      "gemini-2.5-flash"
+    ],
+    "env_variable": "OPENCHEAP_API_KEY",
+    "openai_compatible": true,
+    "notes": "Routes each request to the cheapest healthy provider of the named model; automatic failover"
+  },
+  {
+    "id": 504,
+    "name": "Unchain",
+    "slug": "unchain-ai",
+    "aliases": [
+      "unchain"
+    ],
+    "category": "Specialized",
+    "website": "https://unchain-ai.com",
+    "api_base_url": "https://unchain-ai.com/v1",
+    "popular_models": [
+      "unchain-ai"
+    ],
+    "env_variable": "UNCHAIN_AI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Single uncensored chat model behind an OpenAI-compatible endpoint with streaming and tool calls. The key is issued in the Telegram bot @unchain_uncensored_ai_bot; prepaid pay-as-you-go balance. Docs in Russian."
+  },
+  {
+    "id": 505,
     "name": "Seb AI",
     "slug": "seb-ai",
-    "aliases": ["sebai", "seb"],
+    "aliases": [
+      "sebai",
+      "seb"
+    ],
     "category": "Frontier",
     "website": "https://sebaioffical.lovable.app",
     "api_base_url": "https://sebaioffical.lovable.app/api/sebaiapi",
