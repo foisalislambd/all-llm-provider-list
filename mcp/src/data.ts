@@ -7,7 +7,7 @@ import { Catalog } from "./catalog.js";
 import type { CatalogSource, LiveModelsEntry, RawProvider } from "./types.js";
 
 export const DEFAULT_DATA_URL =
-  "https://raw.githubusercontent.com/foisalislambd/all-llm-provider-list/main/data";
+  "https://raw.githubusercontent.com/foisalislambd/all-ai-provider-list/main/data";
 
 const FILES = {
   providers: "providers.json",
@@ -52,7 +52,7 @@ export function optionsFromEnv(overrides: LoaderOptions = {}): Required<Omit<Loa
   const disableDisk = cacheEnv === "" || cacheEnv === "0" || cacheEnv === "off";
   const defaultCache = join(
     process.env.XDG_CACHE_HOME || (homedir() ? join(homedir(), ".cache") : tmpdir()),
-    "all-llm-provider-list-mcp",
+    "all-ai-provider-list-mcp",
   );
   return {
     dataUrl: overrides.dataUrl ?? process.env.LLM_PROVIDERS_DATA_URL ?? DEFAULT_DATA_URL,
@@ -119,7 +119,7 @@ async function fetchJson(url: string, timeoutMs: number, required: boolean): Pro
   try {
     const res = await fetch(url, {
       signal: ctrl.signal,
-      headers: { "user-agent": "all-llm-provider-list-mcp", accept: "application/json" },
+      headers: { "user-agent": "all-ai-provider-list-mcp", accept: "application/json" },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
     return await res.json();

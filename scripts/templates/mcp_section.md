@@ -1,12 +1,14 @@
 ## MCP server
 
-Ask your AI agent about any provider in this catalog. The [MCP server](mcp/) ([`all-llm-provider-list-mcp`](https://www.npmjs.com/package/all-llm-provider-list-mcp)) gives Cursor, Claude, VS Code, Codex, Windsurf, Cline, Gemini CLI, Zed, Continue and any other MCP client {{TOOL_COUNT}} tools: fuzzy provider search, which providers serve a model, side-by-side comparisons, recommendations, ready-to-run client code, `.env` lines, and live endpoint checks. It reads the latest `data/*.json` from this repo's `main` branch, so newly merged providers show up on their own. A bundled snapshot keeps it working offline.
+Ask your AI agent about any provider in this catalog. The [MCP server](mcp/) ([`all-ai-provider-list-mcp`](https://www.npmjs.com/package/all-ai-provider-list-mcp)) gives Cursor, Claude, VS Code, Codex, Windsurf, Cline, Gemini CLI, Zed, Continue and any other MCP client {{TOOL_COUNT}} tools: fuzzy provider search, which providers serve a model, side-by-side comparisons, recommendations, ready-to-run client code, `.env` lines, and live endpoint checks. It reads the latest `data/*.json` from this repo's `main` branch, so newly merged providers show up on their own. A bundled snapshot keeps it working offline.
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=llm-providers&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImFsbC1sbG0tcHJvdmlkZXItbGlzdC1tY3AiXX0%3D)
+The package was formerly `all-llm-provider-list-mcp`. Switch existing configs to `all-ai-provider-list-mcp`.
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=ai-providers&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImFsbC1haS1wcm92aWRlci1saXN0LW1jcCJdfQ%3D%3D)
 
 ```bash
-npx -y all-llm-provider-list-mcp          # stdio server (what MCP clients launch)
-npx -y all-llm-provider-list-mcp --help   # options
+npx -y all-ai-provider-list-mcp          # stdio server (what MCP clients launch)
+npx -y all-ai-provider-list-mcp --help   # options
 ```
 
 Needs Node.js 18 or newer. No API key is required.
@@ -16,51 +18,51 @@ Needs Node.js 18 or newer. No API key is required.
 Copy this block into Cursor, Claude Code, Codex, Windsurf, Cline, VS Code Copilot, Gemini CLI or any other coding agent. It installs and checks the server for whichever client the agent runs in.
 
 ````text
-Install the "llm-providers" MCP server for the MCP client you are running in, then verify it.
+Install the "ai-providers" MCP server for the MCP client you are running in, then verify it.
 
 Server facts:
-- npm package: all-llm-provider-list-mcp (Node.js 18+), stdio transport, no API key needed.
-- Launch command: npx -y all-llm-provider-list-mcp
-- Server name to use: llm-providers
-- Docs: https://github.com/foisalislambd/all-llm-provider-list/tree/main/mcp
+- npm package: all-ai-provider-list-mcp (Node.js 18+), stdio transport, no API key needed.
+- Launch command: npx -y all-ai-provider-list-mcp
+- Server name to use: ai-providers
+- Docs: https://github.com/foisalislambd/all-ai-provider-list/tree/main/mcp
 
 Steps:
 1. Check `node --version` is 18 or newer. If not, tell me and stop.
-2. Run `npx -y all-llm-provider-list-mcp --version` to confirm the package downloads.
-3. Work out which client you are (Cursor, Claude Code, Claude Desktop, VS Code / Copilot, Windsurf, Cline, Codex CLI, Gemini CLI, Zed, Continue, or other). `npx -y all-llm-provider-list-mcp --print-config <client>` prints the exact snippet and file path. Clients: cursor, claude-desktop, claude-code, vscode, windsurf, cline, codex, gemini, zed, continue.
+2. Run `npx -y all-ai-provider-list-mcp --version` to confirm the package downloads.
+3. Work out which client you are (Cursor, Claude Code, Claude Desktop, VS Code / Copilot, Windsurf, Cline, Codex CLI, Gemini CLI, Zed, Continue, or other). `npx -y all-ai-provider-list-mcp --print-config <client>` prints the exact snippet and file path. Clients: cursor, claude-desktop, claude-code, vscode, windsurf, cline, codex, gemini, zed, continue.
 4. Add the server to that client's config WITHOUT removing existing servers (merge into the existing JSON/TOML; create the file if missing):
-   - Cursor: ~/.cursor/mcp.json → {"mcpServers":{"llm-providers":{"command":"npx","args":["-y","all-llm-provider-list-mcp"]}}}
-   - Claude Code: run `claude mcp add --scope user llm-providers -- npx -y all-llm-provider-list-mcp`
+   - Cursor: ~/.cursor/mcp.json → {"mcpServers":{"ai-providers":{"command":"npx","args":["-y","all-ai-provider-list-mcp"]}}}
+   - Claude Code: run `claude mcp add --scope user ai-providers -- npx -y all-ai-provider-list-mcp`
    - Claude Desktop: claude_desktop_config.json (macOS ~/Library/Application Support/Claude/, Windows %APPDATA%\Claude\) → same "mcpServers" JSON as Cursor
-   - VS Code: run `code --add-mcp '{"name":"llm-providers","command":"npx","args":["-y","all-llm-provider-list-mcp"]}'` or add {"servers":{"llm-providers":{"type":"stdio","command":"npx","args":["-y","all-llm-provider-list-mcp"]}}} to .vscode/mcp.json
+   - VS Code: run `code --add-mcp '{"name":"ai-providers","command":"npx","args":["-y","all-ai-provider-list-mcp"]}'` or add {"servers":{"ai-providers":{"type":"stdio","command":"npx","args":["-y","all-ai-provider-list-mcp"]}}} to .vscode/mcp.json
    - Windsurf: ~/.codeium/windsurf/mcp_config.json → "mcpServers" JSON
    - Cline: cline_mcp_settings.json (Cline → MCP Servers → Configure) → "mcpServers" JSON
-   - Codex CLI: ~/.codex/config.toml → [mcp_servers.llm-providers] command = "npx", args = ["-y", "all-llm-provider-list-mcp"]
+   - Codex CLI: ~/.codex/config.toml → [mcp_servers.ai-providers] command = "npx", args = ["-y", "all-ai-provider-list-mcp"]
    - Gemini CLI: ~/.gemini/settings.json → "mcpServers" JSON
-   - Zed: ~/.config/zed/settings.json → {"context_servers":{"llm-providers":{"source":"custom","command":"npx","args":["-y","all-llm-provider-list-mcp"],"env":{}}}}
-   - Continue: .continue/mcpServers/llm-providers.yaml (see --print-config continue)
-   - Any other client: use command `npx` with args `["-y","all-llm-provider-list-mcp"]`.
-   On Windows, if the client cannot spawn `npx`, use command "cmd" with args ["/c","npx","-y","all-llm-provider-list-mcp"].
+   - Zed: ~/.config/zed/settings.json → {"context_servers":{"ai-providers":{"source":"custom","command":"npx","args":["-y","all-ai-provider-list-mcp"],"env":{}}}}
+   - Continue: .continue/mcpServers/ai-providers.yaml (see --print-config continue)
+   - Any other client: use command `npx` with args `["-y","all-ai-provider-list-mcp"]`.
+   On Windows, if the client cannot spawn `npx`, use command "cmd" with args ["/c","npx","-y","all-ai-provider-list-mcp"].
 5. Reload or restart the client's MCP servers if needed (Claude Desktop needs a full restart).
-6. Verify: call the `catalog_stats` tool, then `search_models` with query "llama-3.3-70b". If you cannot call tools yet, run `npx -y @modelcontextprotocol/inspector --cli npx -y all-llm-provider-list-mcp --method tools/list` and confirm about {{TOOL_COUNT}} tools are listed.
+6. Verify: call the `catalog_stats` tool, then `search_models` with query "llama-3.3-70b". If you cannot call tools yet, run `npx -y @modelcontextprotocol/inspector --cli npx -y all-ai-provider-list-mcp --method tools/list` and confirm about {{TOOL_COUNT}} tools are listed.
 7. Report the config file you changed, and the provider count from catalog_stats.
 ````
 
 ### Manual install
 
-The server name is `llm-providers` everywhere. Any name works.
+The server name is `ai-providers` everywhere. Any name works.
 
 <details open>
 <summary><b>Cursor</b></summary>
 
-Click **Add to Cursor** above (or open `cursor://anysphere.cursor-deeplink/mcp/install?name=llm-providers&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImFsbC1sbG0tcHJvdmlkZXItbGlzdC1tY3AiXX0%3D`), or add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
+Click **Add to Cursor** above (or open `cursor://anysphere.cursor-deeplink/mcp/install?name=ai-providers&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImFsbC1haS1wcm92aWRlci1saXN0LW1jcCJdfQ%3D%3D`), or add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
 
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"]
+      "args": ["-y", "all-ai-provider-list-mcp"]
     }
   }
 }
@@ -71,7 +73,7 @@ Click **Add to Cursor** above (or open `cursor://anysphere.cursor-deeplink/mcp/i
 <summary><b>Claude Code</b></summary>
 
 ```bash
-claude mcp add --scope user llm-providers -- npx -y all-llm-provider-list-mcp
+claude mcp add --scope user ai-providers -- npx -y all-ai-provider-list-mcp
 claude mcp list
 ```
 </details>
@@ -84,9 +86,9 @@ Edit `claude_desktop_config.json`. On macOS it is in `~/Library/Application Supp
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"]
+      "args": ["-y", "all-ai-provider-list-mcp"]
     }
   }
 }
@@ -97,7 +99,7 @@ Edit `claude_desktop_config.json`. On macOS it is in `~/Library/Application Supp
 <summary><b>VS Code (GitHub Copilot)</b></summary>
 
 ```bash
-code --add-mcp '{"name":"llm-providers","command":"npx","args":["-y","all-llm-provider-list-mcp"]}'
+code --add-mcp '{"name":"ai-providers","command":"npx","args":["-y","all-ai-provider-list-mcp"]}'
 ```
 
 Or add it to `.vscode/mcp.json` in a workspace (or run **MCP: Open User Configuration** for all workspaces):
@@ -105,10 +107,10 @@ Or add it to `.vscode/mcp.json` in a workspace (or run **MCP: Open User Configur
 ```json
 {
   "servers": {
-    "llm-providers": {
+    "ai-providers": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"]
+      "args": ["-y", "all-ai-provider-list-mcp"]
     }
   }
 }
@@ -123,9 +125,9 @@ Add to `~/.codeium/windsurf/mcp_config.json`:
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"]
+      "args": ["-y", "all-ai-provider-list-mcp"]
     }
   }
 }
@@ -140,9 +142,9 @@ Cline → **MCP Servers** → **Configure MCP Servers** opens `cline_mcp_setting
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"],
+      "args": ["-y", "all-ai-provider-list-mcp"],
       "disabled": false
     }
   }
@@ -156,12 +158,12 @@ Cline → **MCP Servers** → **Configure MCP Servers** opens `cline_mcp_setting
 Add to `~/.codex/config.toml`:
 
 ```toml
-[mcp_servers.llm-providers]
+[mcp_servers.ai-providers]
 command = "npx"
-args = ["-y", "all-llm-provider-list-mcp"]
+args = ["-y", "all-ai-provider-list-mcp"]
 ```
 
-Or run `codex mcp add llm-providers -- npx -y all-llm-provider-list-mcp`.
+Or run `codex mcp add ai-providers -- npx -y all-ai-provider-list-mcp`.
 </details>
 
 <details>
@@ -172,9 +174,9 @@ Add to `~/.gemini/settings.json` (or `.gemini/settings.json` in a project):
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"]
+      "args": ["-y", "all-ai-provider-list-mcp"]
     }
   }
 }
@@ -189,10 +191,10 @@ Add to `~/.config/zed/settings.json`:
 ```json
 {
   "context_servers": {
-    "llm-providers": {
+    "ai-providers": {
       "source": "custom",
       "command": "npx",
-      "args": ["-y", "all-llm-provider-list-mcp"],
+      "args": ["-y", "all-ai-provider-list-mcp"],
       "env": {}
     }
   }
@@ -203,18 +205,18 @@ Add to `~/.config/zed/settings.json`:
 <details>
 <summary><b>Continue</b></summary>
 
-Create `.continue/mcpServers/llm-providers.yaml` in your workspace:
+Create `.continue/mcpServers/ai-providers.yaml` in your workspace:
 
 ```yaml
-name: LLM Providers
+name: AI Providers
 version: 0.0.1
 schema: v1
 mcpServers:
-  - name: llm-providers
+  - name: ai-providers
     command: npx
     args:
       - "-y"
-      - "all-llm-provider-list-mcp"
+      - "all-ai-provider-list-mcp"
 ```
 </details>
 
@@ -222,9 +224,9 @@ mcpServers:
 <summary><b>Docker</b></summary>
 
 ```bash
-git clone https://github.com/foisalislambd/all-llm-provider-list
-cd all-llm-provider-list
-docker build -t all-llm-provider-list-mcp -f mcp/Dockerfile .
+git clone https://github.com/foisalislambd/all-ai-provider-list
+cd all-ai-provider-list
+docker build -t all-ai-provider-list-mcp -f mcp/Dockerfile .
 ```
 
 Client config (stdio):
@@ -232,39 +234,39 @@ Client config (stdio):
 ```json
 {
   "mcpServers": {
-    "llm-providers": {
+    "ai-providers": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "all-llm-provider-list-mcp"]
+      "args": ["run", "-i", "--rm", "all-ai-provider-list-mcp"]
     }
   }
 }
 ```
 
-Streamable HTTP instead: `docker run --rm -p 3333:3333 all-llm-provider-list-mcp --http --host 0.0.0.0`, then point the client at `http://127.0.0.1:3333/mcp`.
+Streamable HTTP instead: `docker run --rm -p 3333:3333 all-ai-provider-list-mcp --http --host 0.0.0.0`, then point the client at `http://127.0.0.1:3333/mcp`.
 </details>
 
 <details>
 <summary><b>From source</b></summary>
 
 ```bash
-git clone https://github.com/foisalislambd/all-llm-provider-list
-cd all-llm-provider-list/mcp
+git clone https://github.com/foisalislambd/all-ai-provider-list
+cd all-ai-provider-list/mcp
 npm ci && npm run build
 node dist/index.js --help
 ```
 
-Use `"command": "node", "args": ["/absolute/path/to/all-llm-provider-list/mcp/dist/index.js", "--data-dir", "/absolute/path/to/all-llm-provider-list/data"]` in any client config to serve your local checkout.
+Use `"command": "node", "args": ["/absolute/path/to/all-ai-provider-list/mcp/dist/index.js", "--data-dir", "/absolute/path/to/all-ai-provider-list/data"]` in any client config to serve your local checkout.
 </details>
 
 <details>
 <summary><b>Streamable HTTP</b></summary>
 
 ```bash
-npx -y all-llm-provider-list-mcp --http --port 3333
+npx -y all-ai-provider-list-mcp --http --port 3333
 # MCP endpoint: http://127.0.0.1:3333/mcp   health: http://127.0.0.1:3333/health
 ```
 
-For clients that take a URL: `{"mcpServers": {"llm-providers": {"url": "http://127.0.0.1:3333/mcp"}}}`. Set `MCP_HTTP_TOKEN` to require `Authorization: Bearer <token>`.
+For clients that take a URL: `{"mcpServers": {"ai-providers": {"url": "http://127.0.0.1:3333/mcp"}}}`. Set `MCP_HTTP_TOKEN` to require `Authorization: Bearer <token>`.
 </details>
 
 ### Tools
@@ -291,11 +293,11 @@ Resources: `provider://{slug}`, `catalog://stats`, `catalog://categories`, `cata
 
 | Variable | Default | Purpose |
 |----------|---------|---------|
-| `LLM_PROVIDERS_DATA_URL` | `https://raw.githubusercontent.com/foisalislambd/all-llm-provider-list/main/data` | Where to fetch `providers.json`, `static_models.json`, `models.json` (e.g. a fork). |
+| `LLM_PROVIDERS_DATA_URL` | `https://raw.githubusercontent.com/foisalislambd/all-ai-provider-list/main/data` | Where to fetch `providers.json`, `static_models.json`, `models.json` (e.g. a fork). |
 | `LLM_PROVIDERS_DATA_DIR` | — | Read the catalog from a local folder instead, e.g. this repo's `data/`. |
 | `LLM_PROVIDERS_OFFLINE` | `0` | `1` = only use the bundled snapshot, no network. |
 | `LLM_PROVIDERS_CACHE_TTL` | `3600` | Seconds before the in-memory and disk cache is refreshed. |
-| `LLM_PROVIDERS_CACHE_DIR` | `~/.cache/all-llm-provider-list-mcp` | Disk cache folder. `off` disables it. |
+| `LLM_PROVIDERS_CACHE_DIR` | `~/.cache/all-ai-provider-list-mcp` | Disk cache folder. `off` disables it. |
 | `LLM_PROVIDERS_FETCH_TIMEOUT_MS` | `10000` | Timeout for catalog downloads. |
 | `MCP_HTTP_TOKEN` | — | With `--http`, require this bearer token. |
 | `<PROVIDER>_API_KEY` | — | Optional, only for `check_endpoint`, e.g. `GROQ_API_KEY`. Pass it in the client config's `env` block. |

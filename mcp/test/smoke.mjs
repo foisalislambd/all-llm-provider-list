@@ -1,7 +1,7 @@
 // End-to-end smoke test over a real MCP client connection.
 // Usage:
 //   node test/smoke.mjs                      # runs node dist/index.js --offline
-//   node test/smoke.mjs npx -y all-llm-provider-list-mcp   # test a published package
+//   node test/smoke.mjs npx -y all-ai-provider-list-mcp   # test a published package
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import { fileURLToPath } from "node:url";

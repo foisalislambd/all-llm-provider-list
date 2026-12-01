@@ -13,13 +13,13 @@ if (!(globalThis as { crypto?: unknown }).crypto) {
   Object.defineProperty(globalThis, "crypto", { value: webcrypto, configurable: true });
 }
 
-const HELP = `all-llm-provider-list-mcp v${VERSION}
-MCP server for 700+ LLM / AI API providers (github.com/foisalislambd/all-llm-provider-list)
+const HELP = `all-ai-provider-list-mcp v${VERSION}
+MCP server for 700+ LLM / AI API providers (github.com/foisalislambd/all-ai-provider-list)
 
 Usage:
-  npx -y all-llm-provider-list-mcp                 # stdio (default; what MCP clients run)
-  npx -y all-llm-provider-list-mcp --http          # Streamable HTTP on http://127.0.0.1:3333/mcp
-  npx -y all-llm-provider-list-mcp --print-config cursor
+  npx -y all-ai-provider-list-mcp                 # stdio (default; what MCP clients run)
+  npx -y all-ai-provider-list-mcp --http          # Streamable HTTP on http://127.0.0.1:3333/mcp
+  npx -y all-ai-provider-list-mcp --print-config cursor
 
 Options:
   --http                 Serve Streamable HTTP instead of stdio
@@ -122,7 +122,7 @@ async function runHttp(cli: Cli) {
     }
   });
   http.listen(cli.port, cli.host, () => {
-    process.stderr.write(`all-llm-provider-list-mcp v${VERSION} listening on http://${cli.host}:${cli.port}/mcp\n`);
+    process.stderr.write(`all-ai-provider-list-mcp v${VERSION} listening on http://${cli.host}:${cli.port}/mcp\n`);
   });
   // Warm the cache in the background.
   store.get().catch((e) => process.stderr.write(`catalog load failed: ${(e as Error).message}\n`));
@@ -137,7 +137,7 @@ async function runStdio(cli: Cli) {
   await server.connect(transport);
   // Warm the cache without blocking the handshake. Errors surface on first tool call.
   store.get().catch(() => {});
-  process.stderr.write(`all-llm-provider-list-mcp v${VERSION} running on stdio\n`);
+  process.stderr.write(`all-ai-provider-list-mcp v${VERSION} running on stdio\n`);
 }
 
 async function main() {

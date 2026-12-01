@@ -51,7 +51,7 @@ export async function checkEndpoint(
     result.error = `No callable base URL in the catalog for ${p.slug} ("${p.api_base_url}").`;
     return result;
   }
-  const headers: Record<string, string> = { accept: "application/json", "user-agent": "all-llm-provider-list-mcp" };
+  const headers: Record<string, string> = { accept: "application/json", "user-agent": "all-ai-provider-list-mcp" };
   if (key) {
     if (p.slug === "anthropic") {
       headers["x-api-key"] = key;

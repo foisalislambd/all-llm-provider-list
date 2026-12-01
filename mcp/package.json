@@ -1,11 +1,12 @@
 {
-  "name": "all-llm-provider-list-mcp",
+  "name": "all-ai-provider-list-mcp",
   "version": "0.1.2",
-  "description": "MCP server for the All LLM Provider List: search 700+ LLM/AI API providers, base URLs, env vars, model IDs, and get ready-to-run client code.",
+  "description": "MCP server for the All AI Provider List: search 700+ AI / LLM API providers, base URLs, env vars, model IDs, and get ready-to-run client code.",
   "license": "MIT",
   "author": "foisalislambd",
   "type": "module",
   "bin": {
+    "all-ai-provider-list-mcp": "dist/index.js",
     "all-llm-provider-list-mcp": "dist/index.js"
   },
   "main": "dist/server.js",
@@ -42,18 +43,21 @@
     "catalog",
     "openrouter",
     "groq",
-    "litellm"
+    "litellm",
+    "ai-providers",
+    "llm-providers",
+    "all-ai-provider-list"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/foisalislambd/all-llm-provider-list.git",
+    "url": "git+https://github.com/foisalislambd/all-ai-provider-list.git",
     "directory": "mcp"
   },
-  "homepage": "https://github.com/foisalislambd/all-llm-provider-list/tree/main/mcp#readme",
+  "homepage": "https://github.com/foisalislambd/all-ai-provider-list/tree/main/mcp#readme",
   "bugs": {
-    "url": "https://github.com/foisalislambd/all-llm-provider-list/issues"
+    "url": "https://github.com/foisalislambd/all-ai-provider-list/issues"
   },
-  "mcpName": "io.github.foisalislambd/all-llm-provider-list",
+  "mcpName": "io.github.foisalislambd/all-ai-provider-list",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^3.25.76"
