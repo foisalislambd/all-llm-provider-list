@@ -8869,7 +8869,7 @@
       "gpt-5-mini",
       "deepseek-v4.1-flash-1017",
       "claude-haiku-4.5",
-      "gemini-2.5-flash"
+      "gemini-3.5-flash"
     ],
     "env_variable": "OPENCHEAP_API_KEY",
     "openai_compatible": true,

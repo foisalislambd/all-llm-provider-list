@@ -1,6 +1,6 @@
 # All AI providers
 
-**720 providers** · 7,869 model IDs · API URLs, env vars, and model names in one place.
+**720 providers** · 8,758 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-02.
 
