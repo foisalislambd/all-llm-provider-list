@@ -1,0 +1,16 @@
+{
+  "name": "11book",
+  "slug": "11book",
+  "aliases": [
+    "11book.ai"
+  ],
+  "category": "Aggregator",
+  "website": "https://11book.ai/",
+  "api_base_url": "https://api.11book.ai/v1",
+  "popular_models": [
+    "claude-sonnet-5-5"
+  ],
+  "env_variable": "BOOK_API_KEY",
+  "openai_compatible": true,
+  "notes": "Independent commercial API aggregator with an OpenAI-compatible endpoint. Account, API key and credits required. Submitted by an operator of 11book; not an official model-vendor service. Documentation: https://11book.ai/docs/api ; current model availability and pricing: https://11book.ai/pricing ."
+}
