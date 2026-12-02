@@ -12387,5 +12387,22 @@
     "env_variable": "QORA_API_KEY",
     "openai_compatible": true,
     "notes": "Third-party relay (reseller), not a first-party provider. One OpenAI-compatible key for Claude, GPT, Gemini, Grok, DeepSeek, GLM and Qwen; Claude also via the Anthropic Messages endpoint. Pay-as-you-go in USD, $50 minimum top-up. Public price list: https://qoraapi.com/api/pricing. Not available from mainland China."
+  },
+  {
+    "id": 721,
+    "name": "11book",
+    "slug": "11book",
+    "aliases": [
+      "11book.ai"
+    ],
+    "category": "Aggregator",
+    "website": "https://11book.ai/",
+    "api_base_url": "https://api.11book.ai/v1",
+    "popular_models": [
+      "claude-sonnet-5-5"
+    ],
+    "env_variable": "BOOK_API_KEY",
+    "openai_compatible": true,
+    "notes": "Independent commercial API aggregator with an OpenAI-compatible endpoint. Account, API key and credits required. Submitted by an operator of 11book; not an official model-vendor service. Documentation: https://11book.ai/docs/api ; current model availability and pricing: https://11book.ai/pricing ."
   }
 ]
