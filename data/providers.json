@@ -12363,5 +12363,29 @@
     "env_variable": "ZRO_API_KEY",
     "openai_compatible": true,
     "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://zro.moonmath.ai/"
+  },
+  {
+    "id": 720,
+    "name": "Qora API",
+    "slug": "qora-api",
+    "aliases": [
+      "qoraapi",
+      "qora"
+    ],
+    "category": "Gateway",
+    "website": "https://qoraapi.com",
+    "api_base_url": "https://qoraapi.com/v1",
+    "popular_models": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5",
+      "gpt-6.1-sol",
+      "gemini-4-argon",
+      "deepseek-v4.1-flash",
+      "grok-4.7",
+      "glm-5.2"
+    ],
+    "env_variable": "QORA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Third-party relay (reseller), not a first-party provider. One OpenAI-compatible key for Claude, GPT, Gemini, Grok, DeepSeek, GLM and Qwen; Claude also via the Anthropic Messages endpoint. Pay-as-you-go in USD, $50 minimum top-up. Public price list: https://qoraapi.com/api/pricing. Not available from mainland China."
   }
 ]

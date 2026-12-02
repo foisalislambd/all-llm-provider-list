@@ -1,8 +1,8 @@
 # All AI providers
 
-**719 providers** · 7,630 model IDs · API URLs, env vars, and model names in one place.
+**720 providers** · 7,869 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-01.
+Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-12-02.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 107 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 206 |
+| [Gateways and routers](#gateways-and-routers) | 207 |
 | [Aggregators](#aggregators) | 27 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 31 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **719** |
+| **Total** | **720** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -908,6 +908,7 @@ One key, many upstream providers.
 | [xxapi](https://xxapi.ai) | `https://xxapi.ai/v1` | claude-opus-5, gpt-6-astra, claude-haiku-4-5 | `XXAPI_API_KEY` |
 | [Zenifra](https://zenifra.com) | `https://ai.zenifra.com/v1` | zenifra/qwen3.7-plus, zenifra/glm-5.1, zenifra/qwen3.8-max | `ZENIFRA_AI_API_KEY` |
 | [Zro](https://zro.moonmath.ai) | `https://zro.moonmath.ai/v1` | dolly1-security, glm-5.3, deepseek-v4.1-flash | `ZRO_API_KEY` |
+| [Qora API](https://qoraapi.com) | `https://qoraapi.com/v1` | claude-opus-5-5, claude-sonnet-5-5, gpt-6.1-sol | `QORA_API_KEY` |
 
 ## Aggregators
 
