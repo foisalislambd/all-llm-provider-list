@@ -1,0 +1,30 @@
+{
+  "name": "Impact Relay",
+  "slug": "impact-relay",
+  "aliases": [
+    "impact-relay.com"
+  ],
+  "category": "Gateway",
+  "website": "https://impact-relay.com",
+  "api_base_url": "https://api.impact-relay.com/v1",
+  "popular_models": [
+    "gpt-6.2-sol",
+    "claude-fable-5-2",
+    "gemini-4-carbon",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "env_variable": "IMPACT_API_KEY",
+  "openai_compatible": true,
+  "notes": "Commercial multi-model gateway: one key and one balance for GPT, Claude, Gemini, Grok and other models. Same base URL also serves Anthropic Messages and Gemini formats. Pay per token; top-up by card, SBP or crypto. Docs: https://impact-relay.com/docs/quickstart ; models and prices: https://impact-relay.com/models",
+  "models": [
+    "gpt-6.2-sol",
+    "claude-fable-5-2",
+    "gemini-4-carbon",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "grok-4.7",
+    "gpt-6.2-astra",
+    "auto"
+  ]
+}
