@@ -1,0 +1,23 @@
+{
+  "name": "ThruAPI",
+  "slug": "thruapi",
+  "aliases": [
+    "thru-api"
+  ],
+  "category": "Gateway",
+  "website": "https://thruapi.com",
+  "api_base_url": "https://thruapi.com/v1",
+  "popular_models": [
+    "deepseek-v4.1-flash",
+    "glm-5.3",
+    "kimi-k3.1-pro",
+    "qwen3.8-27b",
+    "MiniMax-M3.1-Flash",
+    "gpt-5.6-sol",
+    "claude-sonnet-5-5",
+    "gemini-4-neon"
+  ],
+  "env_variable": "THRUAPI_API_KEY",
+  "openai_compatible": true,
+  "notes": "Pay-as-you-go OpenAI-compatible gateway focused on DeepSeek, GLM, Kimi, Qwen and MiniMax, with GPT, Claude and Gemini on the same endpoint. Public model catalog and pricing."
+}
